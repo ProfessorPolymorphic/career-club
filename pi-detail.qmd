@@ -1,0 +1,447 @@
+---
+title: "PI Detail View"
+subtitle: "Individual Principal Investigator Analysis"
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 2
+    page-layout: full
+execute:
+  warning: false
+  message: false
+---
+
+```{r setup, include=FALSE}
+# Load required libraries
+library(tidyverse)
+library(plotly)
+library(DT)
+library(knitr)
+library(htmltools)
+
+# Source custom functions
+source("R/meter_logic.R")
+source("R/meter_visual.R")
+
+# Load PI data
+pi_data <- read_csv("data/sample_pi_data.csv", show_col_types = FALSE)
+
+# Calculate results for all PIs
+all_pi_results <- pi_data %>%
+  rowwise() %>%
+  mutate(
+    meter_position = calculate_meter_position(cur_data())$position,
+    meter_weight = calculate_meter_position(cur_data())$weight,
+    status_zone = calculate_meter_position(cur_data())$color_name,
+    status_color = calculate_meter_position(cur_data())$color
+  ) %>%
+  ungroup()
+```
+
+## Select Principal Investigator
+
+<div style="margin: 20px 0;">
+  <label for="pi-selector" style="font-weight: bold; font-size: 16px;">Choose PI:</label>
+  <select id="pi-selector" style="width: 100%; max-width: 400px; padding: 8px; font-size: 16px; margin-top: 5px;">
+  </select>
+</div>
+
+<div id="pi-content"></div>
+
+```{r generate-pi-content, results='asis', echo=FALSE}
+# Generate content for each PI
+for (i in seq_len(nrow(all_pi_results))) {
+  pi <- all_pi_results[i, ]
+  
+  # Create div for this PI (hidden by default)
+  cat(sprintf('<div class="pi-section" data-pi-name="%s" style="display: none;">\n\n', pi$pi_name))
+  
+  # Progress Meter
+  cat('<div class="meter-container">\n')
+  print(htmltools::tagList(
+    create_meter_visual(pi$meter_position, pi$pi_name)
+  ))
+  cat('</div>\n\n')
+  
+  # Status Summary
+  cat('---\n\n')
+  cat('## Current Status Summary\n\n')
+  cat('<div style="padding: 20px; background-color: #f8f9fa; border-radius: 5px; margin: 20px 0;">\n')
+  cat(sprintf('<h4>%s</h4>\n', pi$pi_name))
+  cat(sprintf('<p><strong>Meter Position:</strong> %d / 16 segments</p>\n', pi$meter_position))
+  cat(sprintf('<p><strong>Total Weight:</strong> %d</p>\n', pi$meter_weight))
+  cat(sprintf('<p><strong>Status Zone:</strong> <span style="color: white; background-color: %s; padding: 3px 10px; border-radius: 3px; font-weight: bold;">%s</span></p>\n', 
+              pi$status_color, pi$status_zone))
+  cat('</div>\n\n')
+  
+  # Detailed Metrics Section
+  cat('---\n\n')
+  cat('## Detailed Metrics Breakdown\n\n')
+  
+  metrics <- create_metrics_table(pi)
+  
+  # Create HTML table with styling
+  cat('<div style="overflow-x: auto;">\n')
+  print(htmltools::tagList(
+    datatable(metrics, 
+              options = list(
+                pageLength = 20, 
+                dom = 'ft',
+                columnDefs = list(
+                  list(className = 'dt-center', targets = 1:4)
+                )
+              ),
+              rownames = FALSE,
+              class = 'cell-border stripe') %>%
+      formatStyle(
+        'Weight_Impact',
+        backgroundColor = styleInterval(
+          c(0.5, 2, 4, 8), 
+          c('lightgreen', 'yellow', 'orange', 'red', 'purple')
+        ),
+        fontWeight = 'bold'
+      ) %>%
+      formatStyle(
+        'Status',
+        color = styleEqual(c('✓', '✗'), c('green', 'red')),
+        fontWeight = 'bold'
+      ) %>%
+      formatStyle(
+        'Active',
+        backgroundColor = styleEqual(c(TRUE, FALSE), c('#e8f5e9', '#f5f5f5'))
+      )
+  ))
+  cat('</div>\n\n')
+  
+  # Key Milestones Section
+  cat('---\n\n')
+  cat('## Key Milestones\n\n')
+  cat('::: {.panel-tabset}\n\n')
+  
+  # Critical Deadlines Tab
+  cat('### Critical Deadlines\n\n')
+  
+  milestones <- list(
+    list(
+      name = "Kickoff Meeting / Watched Recording",
+      status = if (!pi$missed_kickoff || pi$watched_recording) "✓ Complete" else "✗ Incomplete",
+      color = if (!pi$missed_kickoff || pi$watched_recording) "green" else "red",
+      due = "Dec 18, 2025",
+      critical = FALSE
+    ),
+    list(
+      name = "Getting Started 1:1",
+      status = if (pi$completed_getting_started) "✓ Complete" else "✗ Incomplete",
+      color = if (pi$completed_getting_started) "green" else "red",
+      due = "Jan 9, 2026",
+      critical = FALSE
+    ),
+    list(
+      name = "Project Overview",
+      status = if (pi$project_overview_complete) "✓ Complete" else "✗ Incomplete",
+      color = if (pi$project_overview_complete) "green" else "red",
+      due = "Feb 27, 2026",
+      critical = FALSE
+    ),
+    list(
+      name = "Program Officer Meeting",
+      status = if (pi$met_with_po) "✓ Complete" else "✗ Incomplete",
+      color = if (pi$met_with_po) "green" else "red",
+      due = "Mar 27, 2026",
+      critical = TRUE
+    ),
+    list(
+      name = "Collaborators Confirmed",
+      status = if (pi$collaborators_onboard) "✓ Complete" else "✗ Incomplete",
+      color = if (pi$collaborators_onboard) "green" else "red",
+      due = "Apr 6, 2026",
+      critical = FALSE
+    ),
+    list(
+      name = "Education Plan Draft",
+      status = if (pi$edu_plan_new_activities) "✓ Complete" else "✗ Incomplete",
+      color = if (pi$edu_plan_new_activities) "green" else "red",
+      due = "Apr 24, 2026",
+      critical = FALSE
+    ),
+    list(
+      name = "SME Review (2nd Draft)",
+      status = if (pi$sme_reviewed_2nd_draft) "✓ Complete" else "✗ Incomplete",
+      color = if (pi$sme_reviewed_2nd_draft) "green" else "red",
+      due = "May 29, 2026",
+      critical = FALSE
+    )
+  )
+  
+  for (m in milestones) {
+    bg_color <- if (m$color == "green") "#e8f5e9" else "#ffebee"
+    cat(sprintf('<div style="padding: 15px; margin: 10px 0; border-left: 5px solid %s; background-color: %s;">\n', m$color, bg_color))
+    cat(sprintf('<h5>%s%s</h5>\n', m$name, if (m$critical) ' <span style="color: red; font-weight: bold;">(CRITICAL)</span>' else ''))
+    cat(sprintf('<p><strong>Due:</strong> %s</p>\n', m$due))
+    cat(sprintf('<p><strong>Status:</strong> <span style="color: %s; font-weight: bold;">%s</span></p>\n', m$color, m$status))
+    cat('</div>\n\n')
+  }
+  
+  # Rubric Scores Tab
+  cat('### Rubric Scores\n\n')
+  
+  # Education Plan
+  edu_status <- if (pi$edu_plan_score >= 50) {
+    list(text = "Meets/Exceeds Expectations", color = "#28a745")
+  } else {
+    list(text = "Does Not Meet Expectations", color = "#dc3545")
+  }
+  edu_weight <- if (pi$edu_plan_score < 50) "8 segments" else "0 segments"
+  
+  cat('<div style="padding: 20px; background-color: #f8f9fa; border-radius: 5px; margin: 10px 0;">\n')
+  cat('<h4>Education Plan Rubric</h4>\n')
+  cat(sprintf('<p><strong>Score:</strong> %d%%</p>\n', pi$edu_plan_score))
+  cat(sprintf('<p><strong>Status:</strong> <span style="color: %s; font-weight: bold;">%s</span></p>\n', edu_status$color, edu_status$text))
+  cat(sprintf('<p><strong>Weight Impact:</strong> %s</p>\n', edu_weight))
+  cat('<p><em>Threshold: 50%% (24 points out of 48) meets expectations</em></p>\n')
+  cat('</div>\n\n')
+  
+  # BI Plan
+  bi_status <- if (pi$bi_plan_score >= 75) {
+    list(text = "Meets/Exceeds Expectations", color = "#28a745")
+  } else if (pi$bi_plan_score >= 50) {
+    list(text = "Meets Some Expectations", color = "#ffc107")
+  } else {
+    list(text = "Does Not Meet Expectations", color = "#dc3545")
+  }
+  
+  bi_weight <- if (pi$bi_plan_score < 50) {
+    "4 segments"
+  } else if (pi$bi_plan_score < 75) {
+    "2 segments"
+  } else {
+    "0 segments"
+  }
+  
+  cat('<div style="padding: 20px; background-color: #f8f9fa; border-radius: 5px; margin: 10px 0;">\n')
+  cat('<h4>Broader Impacts (BI) Plan Rubric</h4>\n')
+  cat(sprintf('<p><strong>Score:</strong> %d%%</p>\n', pi$bi_plan_score))
+  cat(sprintf('<p><strong>Status:</strong> <span style="color: %s; font-weight: bold;">%s</span></p>\n', bi_status$color, bi_status$text))
+  cat(sprintf('<p><strong>Weight Impact:</strong> %s</p>\n', bi_weight))
+  cat('<p><em>Thresholds: &lt;50%% does not meet (4 seg), 50-74%% meets some (2 seg), ≥75%% meets (0 seg)</em></p>\n')
+  cat('</div>\n\n')
+  
+  # Engagement Metrics Tab
+  cat('### Engagement Metrics\n\n')
+  
+  # Calculate weight contributions
+  workshop_weight <- if (pi$workshops_missed >= 2) { 1 + (pi$workshops_missed - 2) } else { 0 }
+  deadline_weight <- if (pi$deadlines_missed >= 2) { 1 + (pi$deadlines_missed - 2) } else { 0 }
+  meeting_weight <- if (pi$meetings_missed >= 2) { 2 + ((pi$meetings_missed - 2) * 2) } else { 0 }
+  reschedule_weight <- if (pi$reschedules >= 3) { floor(pi$reschedules / 3) } else { 0 }
+  total_quantity_weight <- workshop_weight + deadline_weight + meeting_weight + reschedule_weight
+  
+  cat('<div style="padding: 20px; background-color: #f8f9fa; border-radius: 5px; margin: 10px 0;">\n')
+  cat('<h4>Engagement Summary</h4>\n')
+  cat('<table style="width: 100%; margin-top: 10px;">\n')
+  cat('<tr><th style="text-align: left; padding: 8px; border-bottom: 2px solid #dee2e6;">Metric</th>')
+  cat('<th style="text-align: center; padding: 8px; border-bottom: 2px solid #dee2e6;">Count</th>')
+  cat('<th style="text-align: center; padding: 8px; border-bottom: 2px solid #dee2e6;">Weight Impact</th></tr>\n')
+  
+  cat(sprintf('<tr><td style="padding: 8px;">Workshops Missed</td><td style="text-align: center; padding: 8px;">%d</td><td style="text-align: center; padding: 8px; font-weight: bold; color: %s;">%d segments</td></tr>\n',
+              pi$workshops_missed, if(workshop_weight > 0) "red" else "green", workshop_weight))
+  
+  cat(sprintf('<tr><td style="padding: 8px; background-color: #f8f9fa;">Deadlines Missed</td><td style="text-align: center; padding: 8px; background-color: #f8f9fa;">%d</td><td style="text-align: center; padding: 8px; background-color: #f8f9fa; font-weight: bold; color: %s;">%d segments</td></tr>\n',
+              pi$deadlines_missed, if(deadline_weight > 0) "red" else "green", deadline_weight))
+  
+  cat(sprintf('<tr><td style="padding: 8px;">1:1 Meetings Missed</td><td style="text-align: center; padding: 8px;">%d</td><td style="text-align: center; padding: 8px; font-weight: bold; color: %s;">%d segments</td></tr>\n',
+              pi$meetings_missed, if(meeting_weight > 0) "red" else "green", meeting_weight))
+  
+  cat(sprintf('<tr><td style="padding: 8px; background-color: #f8f9fa;">Meetings Rescheduled</td><td style="text-align: center; padding: 8px; background-color: #f8f9fa;">%d</td><td style="text-align: center; padding: 8px; background-color: #f8f9fa; font-weight: bold; color: %s;">%d segments</td></tr>\n',
+              pi$reschedules, if(reschedule_weight > 0) "red" else "green", reschedule_weight))
+  
+  cat(sprintf('<tr><td style="padding: 8px; border-top: 2px solid #dee2e6;"><strong>Total from Quantity Triggers</strong></td><td style="padding: 8px; border-top: 2px solid #dee2e6;"></td><td style="text-align: center; padding: 8px; border-top: 2px solid #dee2e6; font-weight: bold; color: %s;"><strong>%d segments</strong></td></tr>\n',
+              if(total_quantity_weight > 0) "red" else "green", total_quantity_weight))
+  
+  cat('</table>\n')
+  cat('</div>\n\n')
+  
+  cat(':::\n\n')
+  
+  # Recommendations Section
+  cat('---\n\n')
+  cat('## Recommendations\n\n')
+  
+  # Zone-based recommendations
+  if (pi$meter_position >= 13) {
+    cat('<div style="padding: 15px; margin: 10px 0; border-left: 5px solid #dc3545; background-color: #f8d7da;">\n')
+    cat('<h4>⚠️ CRITICAL SITUATION</h4>\n')
+    cat('<p>This PI is in the Purple zone and at risk of removal from the cohort.</p>\n')
+    cat('<ul>\n')
+    cat('<li>Immediate meeting with PI required</li>\n')
+    cat('<li>Review all outstanding requirements</li>\n')
+    cat('<li>Develop emergency action plan</li>\n')
+    cat('<li>Consult with RFD CAREER Club leadership</li>\n')
+    cat('</ul>\n')
+    cat('</div>\n\n')
+  } else if (pi$meter_position >= 9) {
+    cat('<div style="padding: 15px; margin: 10px 0; border-left: 5px solid #dc3545; background-color: #f8d7da;">\n')
+    cat('<h4>⚠️ SERIOUS CONCERNS</h4>\n')
+    cat('<p>This PI is in the Red zone and needs immediate intervention.</p>\n')
+    cat('<ul>\n')
+    cat('<li>Schedule urgent 1:1 meeting</li>\n')
+    cat('<li>Identify specific barriers to progress</li>\n')
+    cat('<li>Create detailed correction plan with deadlines</li>\n')
+    cat('</ul>\n')
+    cat('</div>\n\n')
+  } else if (pi$meter_position >= 5) {
+    cat('<div style="padding: 15px; margin: 10px 0; border-left: 5px solid #ffc107; background-color: #fff3cd;">\n')
+    cat('<h4>⚠️ NEEDS ATTENTION</h4>\n')
+    cat('<p>This PI is in the Yellow zone. Early intervention recommended.</p>\n')
+    cat('<ul>\n')
+    cat('<li>Check in during next scheduled 1:1</li>\n')
+    cat('<li>Review upcoming deadlines</li>\n')
+    cat('<li>Address specific incomplete items</li>\n')
+    cat('</ul>\n')
+    cat('</div>\n\n')
+  }
+  
+  # Specific criterion recommendations
+  if (!pi$met_with_po && Sys.Date() >= as.Date("2026-02-01")) {
+    cat('<div style="padding: 15px; margin: 10px 0; background-color: #fff3cd; border-left: 5px solid #ffc107;">\n')
+    cat('<h5>Program Officer Meeting - URGENT</h5>\n')
+    cat('<p><strong>Deadline: March 27, 2026</strong></p>\n')
+    cat('<p>Missing this deadline results in automatic removal consideration. Help PI:</p>\n')
+    cat('<ul>\n')
+    cat('<li>Identify appropriate NSF program</li>\n')
+    cat('<li>Find PO contact information</li>\n')
+    cat('<li>Schedule meeting ASAP</li>\n')
+    cat('</ul>\n')
+    cat('</div>\n\n')
+  }
+  
+  if (!pi$project_overview_complete && Sys.Date() >= as.Date("2026-02-01")) {
+    cat('<div style="padding: 15px; margin: 10px 0; background-color: #fff3cd; border-left: 5px solid #ffc107;">\n')
+    cat('<h5>Project Overview</h5>\n')
+    cat('<p><strong>Deadline: February 27, 2026</strong></p>\n')
+    cat('<p>Ensure all required OPG elements are included:</p>\n')
+    cat('<ul>\n')
+    cat('<li>Long-term Career Problem</li>\n')
+    cat('<li>CAREER Project Primary Goal</li>\n')
+    cat('<li>Objectives/Activities</li>\n')
+    cat('<li>Outputs and Impacts</li>\n')
+    cat('</ul>\n')
+    cat('</div>\n\n')
+  }
+  
+  if (pi$edu_plan_score < 50) {
+    cat('<div style="padding: 15px; margin: 10px 0; background-color: #ffebee; border-left: 5px solid #dc3545;">\n')
+    cat('<h5>Education Plan Score Below Threshold</h5>\n')
+    cat(sprintf('<p>Current score: %d%% (need 50%%+)</p>\n', pi$edu_plan_score))
+    cat('<p>Focus on ensuring activities are:</p>\n')
+    cat('<ul>\n')
+    cat('<li>New to the PI</li>\n')
+    cat('<li>Outside normal faculty obligations</li>\n')
+    cat('<li>Clearly connected to career development</li>\n')
+    cat('</ul>\n')
+    cat('</div>\n\n')
+  }
+  
+  if (pi$bi_plan_score < 75) {
+    threshold_text <- if (pi$bi_plan_score < 50) {
+      sprintf("Current score: %d%% (need 50%%+ to meet some expectations, 75%%+ to meet expectations)", pi$bi_plan_score)
+    } else {
+      sprintf("Current score: %d%% (need 75%%+ to fully meet expectations)", pi$bi_plan_score)
+    }
+    
+    cat('<div style="padding: 15px; margin: 10px 0; background-color: #fff3cd; border-left: 5px solid #ffc107;">\n')
+    cat('<h5>BI Plan Needs Improvement</h5>\n')
+    cat(sprintf('<p>%s</p>\n', threshold_text))
+    cat('<p>Work with PI to strengthen broader impacts through ARIS standards</p>\n')
+    cat('</div>\n\n')
+  }
+  
+  # Engagement recommendations
+  if (pi$workshops_missed >= 2) {
+    cat('<div style="padding: 15px; margin: 10px 0; background-color: #e3f2fd; border-left: 5px solid #2196f3;">\n')
+    cat('<h5>Workshop Attendance</h5>\n')
+    cat(sprintf('<p>PI has missed %d workshops</p>\n', pi$workshops_missed))
+    cat('<p>Encourage consistent attendance and provide recordings for missed sessions</p>\n')
+    cat('</div>\n\n')
+  }
+  
+  if (pi$meetings_missed >= 2) {
+    cat('<div style="padding: 15px; margin: 10px 0; background-color: #e3f2fd; border-left: 5px solid #2196f3;">\n')
+    cat('<h5>1:1 Meeting Attendance</h5>\n')
+    cat(sprintf('<p>PI has missed %d 1:1 meetings</p>\n', pi$meetings_missed))
+    cat('<p>Schedule more frequent check-ins to maintain engagement</p>\n')
+    cat('</div>\n\n')
+  }
+  
+  # If no recommendations
+  if (pi$meter_position < 5 && pi$edu_plan_score >= 50 && pi$bi_plan_score >= 75 && 
+      pi$workshops_missed < 2 && pi$meetings_missed < 2) {
+    cat('<div style="padding: 15px; margin: 10px 0; border-left: 5px solid #28a745; background-color: #d4edda;">\n')
+    cat('<h4>✓ On Track</h4>\n')
+    cat('<p>This PI is meeting all current expectations. Continue current support level.</p>\n')
+    cat('</div>\n\n')
+  }
+  
+  cat('</div>\n\n')  # Close pi-section div
+}
+```
+
+<script>
+// JavaScript for PI selection
+document.addEventListener('DOMContentLoaded', function() {
+  const selector = document.getElementById('pi-selector');
+  const piSections = document.querySelectorAll('.pi-section');
+  
+  // Populate selector with PI names
+  piSections.forEach((section, index) => {
+    const piName = section.getAttribute('data-pi-name');
+    const option = document.createElement('option');
+    option.value = piName;
+    option.textContent = piName;
+    selector.appendChild(option);
+  });
+  
+  // Show first PI by default
+  if (piSections.length > 0) {
+    piSections[0].style.display = 'block';
+    selector.value = piSections[0].getAttribute('data-pi-name');
+  }
+  
+  // Handle selection changes
+  selector.addEventListener('change', function() {
+    const selectedName = this.value;
+    
+    // Hide all sections
+    piSections.forEach(section => {
+      section.style.display = 'none';
+    });
+    
+    // Show selected section
+    const selectedSection = document.querySelector(`.pi-section[data-pi-name="${selectedName}"]`);
+    if (selectedSection) {
+      selectedSection.style.display = 'block';
+      
+      // Scroll to top of content
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  });
+});
+</script>
+
+---
+
+::: {.callout-note}
+## Note on Historical Tracking
+
+Future versions of this dashboard will include:
+- Meter position over time
+- Trend analysis
+- Predictive analytics
+
+Currently showing point-in-time status as of `r format(Sys.Date(), "%B %d, %Y")`.
+:::
+
+---
+
+*Use the dropdown at the top to view details for other PIs, or return to [Cohort Overview](cohort-overview.html) for comparative analysis.*

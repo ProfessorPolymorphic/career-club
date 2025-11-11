@@ -1,0 +1,469 @@
+---
+title: "Cohort Overview"
+subtitle: "All Principal Investigators - Progress Summary"
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 2
+    page-layout: full
+execute:
+  warning: false
+  message: false
+---
+
+```{r setup, include=FALSE}
+# Load required libraries
+library(tidyverse)
+library(plotly)
+library(DT)
+library(knitr)
+
+# Source custom functions
+source("R/meter_logic.R")
+source("R/meter_visual.R")
+
+# Load PI data
+pi_data <- read_csv("data/sample_pi_data.csv", show_col_types = FALSE)
+
+# Calculate metrics for all PIs
+cohort_results <- pi_data %>%
+  rowwise() %>%
+  mutate(
+    meter_position = calculate_meter_position(cur_data())$position,
+    meter_weight = calculate_meter_position(cur_data())$weight,
+    status_zone = calculate_meter_position(cur_data())$color_name
+  ) %>%
+  ungroup()
+```
+
+## Cohort Summary Statistics
+
+**Total PIs:** `r nrow(pi_data)`  
+**Date:** `r format(Sys.Date(), "%B %d, %Y")`
+
+```{r zone-statistics}
+#| echo: false
+
+zone_summary <- cohort_results %>%
+  count(status_zone) %>%
+  arrange(factor(status_zone, levels = c("Green", "Yellow", "Red", "Purple")))
+
+kable(zone_summary,
+      col.names = c("Status Zone", "Number of PIs"),
+      align = c("l", "c")) %>%
+  kableExtra::kable_styling(bootstrap_options = c("striped", "hover"))
+```
+
+---
+
+## All PIs - Meter Positions
+
+```{r all-meters}
+#| echo: false
+#| fig-height: 12
+#| fig-width: 10
+
+# Create individual meters for each PI in a grid
+plots_list <- list()
+
+for (i in seq_len(nrow(cohort_results))) {
+  pi <- cohort_results[i, ]
+  
+  plots_list[[i]] <- plot_ly(
+    type = "indicator",
+    mode = "gauge+number",
+    value = pi$meter_position,
+    title = list(text = pi$pi_name, font = list(size = 16)),
+    number = list(suffix = " / 16", font = list(size = 14)),
+    gauge = list(
+      axis = list(
+        range = list(0, 16), 
+        tickwidth = 1, 
+        tickcolor = "darkgray",
+        tickmode = "linear",
+        tick0 = 0,
+        dtick = 4
+      ),
+      bar = list(color = "black", thickness = 0.25),
+      bgcolor = "white",
+      borderwidth = 2,
+      bordercolor = "gray",
+      steps = list(
+        list(range = c(0, 4), color = "#90EE90"),
+        list(range = c(4, 8), color = "#FFD700"),
+        list(range = c(8, 12), color = "#FF6B6B"),
+        list(range = c(12, 16), color = "#9370DB")
+      ),
+      threshold = list(
+        line = list(color = "red", width = 3),
+        thickness = 0.75,
+        value = pi$meter_position
+      )
+    )
+  ) %>%
+    layout(
+      margin = list(l = 10, r = 10, t = 60, b = 10),
+      height = 250
+    )
+}
+
+# Arrange in grid
+subplot(plots_list, nrows = ceiling(nrow(cohort_results) / 2), 
+        margin = 0.05, shareX = FALSE, shareY = FALSE)
+```
+
+---
+
+## Detailed PI Comparison
+
+```{r comparison-table}
+#| echo: false
+
+# Create comprehensive comparison table
+comparison_data <- cohort_results %>%
+  select(
+    pi_name,
+    meter_position,
+    status_zone,
+    completed_getting_started,
+    has_home_program,
+    met_with_po,
+    project_overview_complete,
+    edu_plan_score,
+    bi_plan_score,
+    workshops_missed,
+    deadlines_missed,
+    meetings_missed
+  )
+
+datatable(comparison_data,
+          colnames = c(
+            "PI Name",
+            "Position",
+            "Zone",
+            "Getting Started",
+            "Home Program",
+            "Met PO",
+            "Project Overview",
+            "Edu Plan %",
+            "BI Plan %",
+            "Workshops Missed",
+            "Deadlines Missed",
+            "Meetings Missed"
+          ),
+          options = list(
+            pageLength = 20,
+            dom = 'Bfrtip',
+            scrollX = TRUE,
+            columnDefs = list(
+              list(className = 'dt-center', targets = 1:11)
+            )
+          ),
+          rownames = FALSE,
+          class = 'cell-border stripe compact') %>%
+  formatStyle(
+    'status_zone',
+    backgroundColor = styleEqual(
+      c('Green', 'Yellow', 'Red', 'Purple'),
+      c('#90EE90', '#FFD700', '#FF6B6B', '#9370DB')
+    ),
+    fontWeight = 'bold'
+  ) %>%
+  formatStyle(
+    'meter_position',
+    backgroundColor = styleInterval(
+      c(4, 8, 12),
+      c('#90EE90', '#FFD700', '#FF6B6B', '#9370DB')
+    ),
+    fontWeight = 'bold'
+  ) %>%
+  formatStyle(
+    c('completed_getting_started', 'has_home_program', 'met_with_po', 'project_overview_complete'),
+    color = styleEqual(c(TRUE, FALSE), c('green', 'red')),
+    fontWeight = 'bold'
+  ) %>%
+  formatStyle(
+    'edu_plan_score',
+    backgroundColor = styleInterval(
+      c(50, 75),
+      c('#ffcccc', '#fff3cd', '#d4edda')
+    )
+  ) %>%
+  formatStyle(
+    'bi_plan_score',
+    backgroundColor = styleInterval(
+      c(50, 75),
+      c('#ffcccc', '#fff3cd', '#d4edda')
+    )
+  )
+```
+
+---
+
+## Zone Distribution
+
+```{r zone-distribution}
+#| echo: false
+#| fig-width: 8
+#| fig-height: 4
+
+zone_counts <- cohort_results %>%
+  count(status_zone) %>%
+  arrange(factor(status_zone, levels = c("Green", "Yellow", "Red", "Purple")))
+
+color_map <- c(
+  "Green" = "#90EE90",
+  "Yellow" = "#FFD700",
+  "Red" = "#FF6B6B",
+  "Purple" = "#9370DB"
+)
+
+plot_ly(zone_counts,
+        x = ~status_zone,
+        y = ~n,
+        type = "bar",
+        marker = list(color = color_map[zone_counts$status_zone]),
+        text = ~n,
+        textposition = "outside",
+        hoverinfo = "text",
+        hovertext = ~paste0(status_zone, " Zone<br>", n, " PIs")) %>%
+  layout(
+    title = "PIs by Status Zone",
+    xaxis = list(
+      title = "Status Zone",
+      categoryorder = "array",
+      categoryarray = c("Green", "Yellow", "Red", "Purple")
+    ),
+    yaxis = list(title = "Number of PIs"),
+    showlegend = FALSE
+  )
+```
+
+---
+
+## Critical Metrics Summary
+
+### Program Officer Meetings
+
+```{r po-meetings}
+#| echo: false
+
+po_summary <- cohort_results %>%
+  count(met_with_po) %>%
+  mutate(status = ifelse(met_with_po, "Completed", "Not Completed"))
+
+kable(po_summary %>% select(status, n),
+      col.names = c("Status", "Number of PIs"),
+      align = c("l", "c"))
+```
+
+::: {.callout-warning}
+**PIs who have not met with a Program Officer by March 27, 2026 will be moved to position 16 (purple zone) and considered for removal.**
+:::
+
+---
+
+### Project Overview Completion
+
+```{r project-overview}
+#| echo: false
+
+po_summary <- cohort_results %>%
+  count(project_overview_complete) %>%
+  mutate(status = ifelse(project_overview_complete, "Complete", "Incomplete"))
+
+kable(po_summary %>% select(status, n),
+      col.names = c("Status", "Number of PIs"),
+      align = c("l", "c"))
+```
+
+---
+
+### Rubric Score Distribution
+
+```{r rubric-scores}
+#| echo: false
+#| fig-width: 10
+#| fig-height: 5
+
+# Education Plan scores
+edu_plot <- plot_ly(cohort_results,
+                    x = ~pi_name,
+                    y = ~edu_plan_score,
+                    type = "bar",
+                    name = "Education Plan",
+                    marker = list(
+                      color = ~ifelse(edu_plan_score >= 50, "#90EE90", "#FF6B6B")
+                    ),
+                    hoverinfo = "text",
+                    hovertext = ~paste0(pi_name, "<br>Education Plan: ", edu_plan_score, "%")) %>%
+  add_trace(
+    y = ~bi_plan_score,
+    name = "BI Plan",
+    marker = list(
+      color = ~ifelse(bi_plan_score >= 75, "#90EE90", 
+                     ifelse(bi_plan_score >= 50, "#FFD700", "#FF6B6B"))
+    ),
+    hovertext = ~paste0(pi_name, "<br>BI Plan: ", bi_plan_score, "%")
+  ) %>%
+  layout(
+    title = "Rubric Scores by PI",
+    xaxis = list(title = "PI Name"),
+    yaxis = list(title = "Score (%)", range = c(0, 100)),
+    barmode = "group",
+    hovermode = "x unified",
+    shapes = list(
+      # Education Plan threshold
+      list(
+        type = "line",
+        x0 = -0.5, x1 = nrow(cohort_results) - 0.5,
+        y0 = 50, y1 = 50,
+        line = list(color = "red", dash = "dash", width = 2)
+      ),
+      # BI Plan threshold
+      list(
+        type = "line",
+        x0 = -0.5, x1 = nrow(cohort_results) - 0.5,
+        y0 = 75, y1 = 75,
+        line = list(color = "orange", dash = "dash", width = 2)
+      )
+    ),
+    annotations = list(
+      list(
+        x = nrow(cohort_results) - 1,
+        y = 50,
+        text = "Edu Plan Threshold (50%)",
+        showarrow = FALSE,
+        xanchor = "left",
+        yanchor = "bottom"
+      ),
+      list(
+        x = nrow(cohort_results) - 1,
+        y = 75,
+        text = "BI Plan Threshold (75%)",
+        showarrow = FALSE,
+        xanchor = "left",
+        yanchor = "bottom"
+      )
+    )
+  )
+
+edu_plot
+```
+
+---
+
+## Engagement Metrics
+
+### Average Metrics by Zone
+
+```{r engagement-by-zone}
+#| echo: false
+
+engagement_summary <- cohort_results %>%
+  group_by(status_zone) %>%
+  summarise(
+    `Avg Workshops Missed` = mean(workshops_missed, na.rm = TRUE),
+    `Avg Deadlines Missed` = mean(deadlines_missed, na.rm = TRUE),
+    `Avg Meetings Missed` = mean(meetings_missed, na.rm = TRUE),
+    `Avg Reschedules` = mean(reschedules, na.rm = TRUE)
+  ) %>%
+  arrange(factor(status_zone, levels = c("Green", "Yellow", "Red", "Purple")))
+
+kable(engagement_summary,
+      digits = 1,
+      col.names = c("Zone", "Workshops", "Deadlines", "Meetings", "Reschedules"),
+      align = c("l", "c", "c", "c", "c"))
+```
+
+---
+
+## PIs Requiring Immediate Attention
+
+::: {.panel-tabset}
+
+### Red Zone
+
+```{r red-zone}
+#| echo: false
+
+red_pis <- cohort_results %>%
+  filter(status_zone == "Red") %>%
+  select(pi_name, meter_position, meter_weight)
+
+if (nrow(red_pis) > 0) {
+  kable(red_pis,
+        col.names = c("PI Name", "Meter Position", "Total Weight"),
+        align = c("l", "c", "c"))
+} else {
+  cat("No PIs currently in the Red zone.")
+}
+```
+
+### Purple Zone
+
+```{r purple-zone}
+#| echo: false
+
+purple_pis <- cohort_results %>%
+  filter(status_zone == "Purple") %>%
+  select(pi_name, meter_position, meter_weight)
+
+if (nrow(purple_pis) > 0) {
+  kable(purple_pis,
+        col.names = c("PI Name", "Meter Position", "Total Weight"),
+        align = c("l", "c", "c"))
+  
+  cat("\n\n**These PIs are at critical risk and require immediate intervention.**")
+} else {
+  cat("No PIs currently in the Purple zone.")
+}
+```
+
+### Yellow Zone
+
+```{r yellow-zone}
+#| echo: false
+
+yellow_pis <- cohort_results %>%
+  filter(status_zone == "Yellow") %>%
+  select(pi_name, meter_position, meter_weight)
+
+if (nrow(yellow_pis) > 0) {
+  kable(yellow_pis,
+        col.names = c("PI Name", "Meter Position", "Total Weight"),
+        align = c("l", "c", "c"))
+} else {
+  cat("No PIs currently in the Yellow zone.")
+}
+```
+
+:::
+
+---
+
+## Action Items
+
+### For RFD Partners
+
+Based on the current cohort status:
+
+1. **Immediate Priority:** Schedule meetings with all PIs in Red or Purple zones
+2. **Monitor Closely:** Check in with Yellow zone PIs before next deadline
+3. **Critical Deadline:** Ensure all PIs have Program Officer meetings scheduled before Mar 27
+4. **Rubric Focus:** Work with PIs scoring below 50% on Education Plans and below 75% on BI Plans
+
+### Data Quality Check
+
+Last updated: `r format(Sys.Date(), "%B %d, %Y")`
+
+Ensure PI data is current by reviewing:
+- Recent workshop attendance
+- Deadline completion status  
+- Scheduled 1:1 meetings
+- Latest rubric scores from draft reviews
+
+---
+
+*For detailed analysis of individual PIs, use the [PI Detail](pi-detail.html) page.*

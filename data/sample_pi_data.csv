@@ -1,0 +1,6 @@
+pi_name,missed_kickoff,watched_recording,completed_getting_started,has_home_program,met_with_po,project_overview_complete,collaborators_onboard,edu_plan_new_activities,sme_reviewed_2nd_draft,edu_plan_score,bi_plan_score,workshops_missed,deadlines_missed,meetings_missed,reschedules
+Dr. Sarah Johnson,FALSE,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,TRUE,FALSE,65,70,1,2,0,1
+Dr. Michael Chen,TRUE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,TRUE,FALSE,45,55,3,4,2,5
+Dr. Emily Rodriguez,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,85,90,0,0,0,0
+Dr. James Wilson,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,55,48,2,1,1,2
+Dr. Lisa Patel,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,40,60,4,3,3,6

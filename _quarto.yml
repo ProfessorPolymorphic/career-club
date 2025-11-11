@@ -1,0 +1,25 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "CAREER Progress Meter"
+  navbar:
+    background: primary
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Cohort Overview"
+        href: cohort-overview.qmd
+      - text: "PI Detail"
+        href: pi-detail.qmd
+      - text: "About"
+        href: about.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: www/custom.css
+    toc: true
+    code-tools: true
+    link-external-newwindow: true

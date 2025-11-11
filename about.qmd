@@ -1,0 +1,215 @@
+---
+title: "About the Progress Meter"
+format:
+  html:
+    theme: cosmo
+---
+
+## Overview
+
+The CAREER Proposal Progress Meter is a data-driven tool developed by the Institute for Interdisciplinary Data Sciences (IIDS) at the University of Idaho to support the RFD CAREER Club program.
+
+## Purpose
+
+This dashboard provides:
+
+- **Objective Assessment:** Standardized evaluation of PI progress across 14 key criteria
+- **Early Warning System:** Visual identification of PIs who need additional support
+- **Transparent Tracking:** Clear communication of expectations and deadlines
+- **Data-Driven Decisions:** Evidence-based approach to cohort management
+
+## Dashboard Structure
+
+The Progress Meter dashboard is organized into four main pages:
+
+### Home Page
+- Overview of the meter system and scoring methodology
+- Timeline of key deadlines throughout the program
+- Detailed explanation of Education Plan and BI Plan rubrics
+- Quantity-based trigger thresholds
+- General navigation and getting started information
+
+### Cohort Overview
+- Summary statistics for all PIs in the cohort
+- Visual gauges showing each PI's current meter position
+- Comparative table with key metrics across all PIs
+- Zone distribution charts and rubric score comparisons
+- Identification of PIs requiring immediate attention
+
+### PI Detail
+- Interactive dropdown to select individual PIs
+- Comprehensive progress meter for selected PI
+- Detailed metrics breakdown table
+- Critical deadline status tracking
+- Rubric scores with specific thresholds
+- Engagement metrics summary
+- Personalized recommendations based on current status
+
+### About (This Page)
+- Technical documentation
+- System design details
+- Usage instructions
+
+## Meter Design
+
+### Four-Zone System
+
+The meter uses color-coded zones to indicate PI status:
+
+- **Green (Segments 1-4):** On track - meeting all expectations
+- **Yellow (Segments 5-8):** Needs attention - some delays or missing items
+- **Red (Segments 9-12):** Serious concerns - multiple issues requiring immediate action
+- **Purple (Segments 13-16):** Critical problems - at risk of removal from cohort
+
+### Weighted Criteria
+
+Each criterion is assigned a weight based on its importance:
+
+- **16 segments:** Missing Program Officer meeting (automatic removal consideration)
+- **8 segments:** Incomplete Project Overview, Low Education Plan score
+- **4 segments:** Missed Kickoff, Missing Getting Started 1:1, Low BI score
+- **2 segments:** Missing home program, collaborators not confirmed, multiple quantity triggers
+- **1 segment:** Minor quantity triggers, SME review
+
+## Implementation
+
+### Technology Stack
+
+- **R:** Core programming language for calculations and analysis
+- **Quarto:** Multi-page document and dashboard creation
+- **JavaScript:** Interactive components (PI selection dropdown)
+- **plotly:** Interactive visualizations
+- **DT:** Interactive data tables
+- **tidyverse:** Data manipulation and workflow
+- **htmltools:** HTML generation for dynamic content
+
+### Data Structure
+
+PI progress is tracked through a CSV file containing:
+- Binary indicators (TRUE/FALSE) for milestone completion
+- Percentage scores for rubric evaluations
+- Count variables for quantity-based triggers
+
+### Date Awareness
+
+The system automatically activates criteria based on trigger dates, ensuring PIs are only evaluated on requirements that are currently due.
+
+## Using the Dashboard
+
+### For RFD Partners
+
+**Workflow:**
+
+1. **Update PI Data:** Edit `data/sample_pi_data.csv` with current information
+2. **Review Cohort:** Start with [Cohort Overview](cohort-overview.html) to identify PIs needing attention
+3. **Deep Dive:** Use [PI Detail](pi-detail.html) to examine specific PIs and generate recommendations
+4. **Plan Interventions:** Focus on high-weight criteria in yellow/red/purple zones
+5. **Track Progress:** Update data after PIs complete correction paths
+
+**Navigation Tips:**
+
+- Use Cohort Overview for weekly team meetings
+- Reference Home page when explaining system to new PIs
+- Bookmark PI Detail page for individual PI check-ins
+- Export tables and charts for reports and presentations
+
+### For PIs
+
+This dashboard provides transparency about:
+- Current standing in the program
+- Specific criteria affecting your status
+- Upcoming deadlines and their relative importance
+- Steps needed to improve your position
+
+**Your RFD partner will:**
+- Share your current meter position regularly
+- Walk you through the metrics table
+- Develop correction plans for incomplete items
+- Celebrate your progress as you move toward the green zone
+
+## Correction Paths
+
+Most criteria include correction paths that allow PIs to remove penalty weights by completing overdue requirements within specified timeframes. The PI Detail page provides specific recommendations based on each PI's status.
+
+## Interactive Features
+
+### JavaScript-Based Interactivity
+
+The PI Detail page uses JavaScript to provide:
+- Dynamic PI selection via dropdown menu
+- Real-time page updates based on selection
+- Smooth transitions between PIs
+- No server backend required
+
+**How it works:**
+- All PI content is pre-rendered during the Quarto build process
+- JavaScript shows/hides the appropriate content based on dropdown selection
+- This approach allows the dashboard to be deployed as a fully static website
+- Fast, responsive, and works without any server infrastructure
+
+This interactivity allows RFD partners to quickly navigate between PIs during meetings without re-rendering the entire document, while maintaining full compatibility with static website hosting.
+
+## Data Privacy
+
+PI data is stored locally in CSV format and never transmitted externally. The dashboard is designed for use within the RFD CAREER Club team and authorized personnel only.
+
+## Future Enhancements
+
+Planned additions to this system:
+
+- **Historical Tracking:** Time-series charts showing meter position over time
+- **Predictive Analytics:** Forecast likely outcomes based on current trajectory
+- **Automated Alerts:** Email notifications when PIs enter red/purple zones or approach critical deadlines
+- **Multi-Cohort Comparison:** Track trends across different program years
+- **Export Functionality:** Generate PDF reports for individual PIs
+- **Mobile Optimization:** Responsive design for tablet/phone access
+- **Integration:** Connect with other IIDS data systems and institutional databases
+
+## Troubleshooting
+
+### Common Issues
+
+**Dashboard won't render:**
+- Verify all R packages are installed
+- Check that Quarto is installed and updated
+- Ensure CSV file has correct column structure
+
+**PI dropdown not working:**
+- Clear browser cache and reload the page
+- Check browser console for JavaScript errors
+- Verify all PI names in CSV are unique
+- Ensure htmltools package is installed
+
+**Gauges not displaying:**
+- Check plotly package installation
+- Clear browser cache and re-render
+- Verify meter position values are between 0-16
+
+## Technical Support
+
+For questions about:
+- **Data updates:** Check CSV file format in README
+- **Calculation logic:** Review `R/meter_logic.R`
+- **Visualizations:** Examine `R/meter_visual.R`
+- **Business rules:** Refer to original rubric document
+
+## Contact
+
+**Institute for Interdisciplinary Data Sciences**  
+University of Idaho  
+[IIDS Website](https://www.uidaho.edu/research/entities/iids)
+
+---
+
+## Version History
+
+**Version 1.0** (November 2025)
+- Initial release with 14 criteria
+- Four-page structure (Home, Cohort, PI Detail, About)
+- Shiny-based interactive PI selection
+- Date-aware trigger logic
+- Comprehensive rubric scoring
+
+---
+
+*Last Updated: November 2025*

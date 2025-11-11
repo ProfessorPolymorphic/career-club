@@ -1,0 +1,352 @@
+[
+  {
+    "objectID": "cohort-overview.html",
+    "href": "cohort-overview.html",
+    "title": "Cohort Overview",
+    "section": "",
+    "text": "Total PIs: 5\nDate: November 11, 2025\n\n\n\n\n\nStatus Zone\nNumber of PIs\n\n\n\n\nGreen\n3\n\n\nYellow\n1\n\n\nRed\n1"
+  },
+  {
+    "objectID": "cohort-overview.html#cohort-summary-statistics",
+    "href": "cohort-overview.html#cohort-summary-statistics",
+    "title": "Cohort Overview",
+    "section": "",
+    "text": "Total PIs: 5\nDate: November 11, 2025\n\n\n\n\n\nStatus Zone\nNumber of PIs\n\n\n\n\nGreen\n3\n\n\nYellow\n1\n\n\nRed\n1"
+  },
+  {
+    "objectID": "cohort-overview.html#all-pis---meter-positions",
+    "href": "cohort-overview.html#all-pis---meter-positions",
+    "title": "Cohort Overview",
+    "section": "All PIs - Meter Positions",
+    "text": "All PIs - Meter Positions"
+  },
+  {
+    "objectID": "cohort-overview.html#detailed-pi-comparison",
+    "href": "cohort-overview.html#detailed-pi-comparison",
+    "title": "Cohort Overview",
+    "section": "Detailed PI Comparison",
+    "text": "Detailed PI Comparison"
+  },
+  {
+    "objectID": "cohort-overview.html#zone-distribution",
+    "href": "cohort-overview.html#zone-distribution",
+    "title": "Cohort Overview",
+    "section": "Zone Distribution",
+    "text": "Zone Distribution"
+  },
+  {
+    "objectID": "cohort-overview.html#critical-metrics-summary",
+    "href": "cohort-overview.html#critical-metrics-summary",
+    "title": "Cohort Overview",
+    "section": "Critical Metrics Summary",
+    "text": "Critical Metrics Summary\n\nProgram Officer Meetings\n\n\n\n\n\nStatus\nNumber of PIs\n\n\n\n\nNot Completed\n1\n\n\nCompleted\n4\n\n\n\n\n\n\n\n\n\n\n\nWarning\n\n\n\nPIs who have not met with a Program Officer by March 27, 2026 will be moved to position 16 (purple zone) and considered for removal.\n\n\n\n\n\nProject Overview Completion\n\n\n\n\n\nStatus\nNumber of PIs\n\n\n\n\nIncomplete\n3\n\n\nComplete\n2\n\n\n\n\n\n\n\n\nRubric Score Distribution"
+  },
+  {
+    "objectID": "cohort-overview.html#engagement-metrics",
+    "href": "cohort-overview.html#engagement-metrics",
+    "title": "Cohort Overview",
+    "section": "Engagement Metrics",
+    "text": "Engagement Metrics\n\nAverage Metrics by Zone\n\n\n\n\n\nZone\nWorkshops\nDeadlines\nMeetings\nReschedules\n\n\n\n\nGreen\n1\n1\n0.3\n1\n\n\nYellow\n3\n4\n2.0\n5\n\n\nRed\n4\n3\n3.0\n6"
+  },
+  {
+    "objectID": "cohort-overview.html#pis-requiring-immediate-attention",
+    "href": "cohort-overview.html#pis-requiring-immediate-attention",
+    "title": "Cohort Overview",
+    "section": "PIs Requiring Immediate Attention",
+    "text": "PIs Requiring Immediate Attention\n\nRed ZonePurple ZoneYellow Zone\n\n\n\n\n\n\n\nPI Name\nMeter Position\nTotal Weight\n\n\n\n\nDr. Lisa Patel\n11\n11\n\n\n\n\n\n\n\n\n\nNo PIs currently in the Purple zone.\n\n\n\n\n\n\n\n\n\nPI Name\nMeter Position\nTotal Weight\n\n\n\n\nDr. Michael Chen\n8\n8"
+  },
+  {
+    "objectID": "cohort-overview.html#action-items",
+    "href": "cohort-overview.html#action-items",
+    "title": "Cohort Overview",
+    "section": "Action Items",
+    "text": "Action Items\n\nFor RFD Partners\nBased on the current cohort status:\n\nImmediate Priority: Schedule meetings with all PIs in Red or Purple zones\nMonitor Closely: Check in with Yellow zone PIs before next deadline\nCritical Deadline: Ensure all PIs have Program Officer meetings scheduled before Mar 27\nRubric Focus: Work with PIs scoring below 50% on Education Plans and below 75% on BI Plans\n\n\n\nData Quality Check\nLast updated: November 11, 2025\nEnsure PI data is current by reviewing: - Recent workshop attendance - Deadline completion status\n- Scheduled 1:1 meetings - Latest rubric scores from draft reviews\n\nFor detailed analysis of individual PIs, use the PI Detail page."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "CAREER Proposal Progress Meter",
+    "section": "",
+    "text": "The CAREER Proposal Progress Meter is a data-driven tool for tracking Principal Investigator (PI) progress through the RFD CAREER Club proposal development process. The system uses a 16-segment meter with 14 weighted criteria to provide objective assessment and early identification of PIs needing support.\nCurrent Date: November 11, 2025"
+  },
+  {
+    "objectID": "index.html#welcome-to-the-career-progress-meter",
+    "href": "index.html#welcome-to-the-career-progress-meter",
+    "title": "CAREER Proposal Progress Meter",
+    "section": "",
+    "text": "The CAREER Proposal Progress Meter is a data-driven tool for tracking Principal Investigator (PI) progress through the RFD CAREER Club proposal development process. The system uses a 16-segment meter with 14 weighted criteria to provide objective assessment and early identification of PIs needing support.\nCurrent Date: November 11, 2025"
+  },
+  {
+    "objectID": "index.html#how-the-progress-meter-works",
+    "href": "index.html#how-the-progress-meter-works",
+    "title": "CAREER Proposal Progress Meter",
+    "section": "How the Progress Meter Works",
+    "text": "How the Progress Meter Works\n\nFour-Zone System\nThe meter divides 16 segments into four color-coded zones:\n\n\n\n\n\n\n\n\n\n\n\nColor Zone\nSegments\nStatus\nDescription\n\n\n\n\nGreen\n1-4\nOn Track\nPI is meeting expectations and on schedule\n\n\nYellow\n5-8\nNeeds Attention\nSome delays or missing items that need attention\n\n\nRed\n9-12\nSerious Concerns\nMultiple serious issues requiring immediate action\n\n\nPurple\n13-16\nCritical Issues\nCritical problems - may result in removal from cohort\n\n\n\n\n\n\n\nWeighted Scoring\nEach criterion is assigned a weight (number of segments) based on its importance to proposal success:\n\n\n\n\n\n\n\n\nWeight\nSeverity\nExample Criteria\n\n\n\n\n16 segments\nCRITICAL\nMissing Program Officer meeting\n\n\n8 segments\nHigh\nIncomplete Project Overview, Low Education Plan score\n\n\n4 segments\nModerate\nMissed Kickoff, Missing Getting Started 1:1\n\n\n2 segments\nLow-Moderate\nMissing home program, Quantity triggers\n\n\n1 segment\nLow\nMinor quantity triggers\n\n\n\n\n\nTwo Types of Triggers\nDate Triggers: Criteria activate on or after specific calendar dates. PIs are only evaluated on requirements that are currently due.\nQuantity Triggers: Criteria activate when a count threshold is reached (e.g., workshops missed, deadlines missed)."
+  },
+  {
+    "objectID": "index.html#key-program-deadlines",
+    "href": "index.html#key-program-deadlines",
+    "title": "CAREER Proposal Progress Meter",
+    "section": "Key Program Deadlines",
+    "text": "Key Program Deadlines\n\n\n\n\n\n\n\nCritical Milestone Schedule\n\n\n\n\n\n\n\n\n\nDate\nMilestone\nWeight Impact\nNotes\n\n\n\n\nDec 18, 2025\nKickoff Meeting\n4 segments\nMust attend or watch recording\n\n\nJan 9, 2026\nGetting Started 1:1\n4 segments\nRequired for first workshop\n\n\nFeb 27, 2026\nProject Overview Draft\n8 segments\nMust include all OPG elements\n\n\nMar 27, 2026\nProgram Officer Meeting\n16 segments\nCRITICAL - Removal if missed\n\n\nApr 6, 2026\nCollaborators Confirmed\n2 segments\nVerbal commitment required\n\n\nApr 24, 2026\nEducation Plan Draft\n2-8 segments\nMultiple metrics evaluated\n\n\nApr 24, 2026\nBI Plan Draft\n0-4 segments\nBased on rubric score\n\n\nMay 29, 2026\nSME Review of 2nd Draft\n1 segment\nReview must be completed\n\n\n\n\n\n\n\n\n\nMost Critical Deadline\n\n\n\nMarch 27, 2026 - Program Officer Meeting\nMissing this meeting automatically moves the PI to the final purple segment (position 16) and triggers removal consideration from the cohort. RFD partners must communicate the importance of this deadline early and often."
+  },
+  {
+    "objectID": "index.html#scoring-rubrics",
+    "href": "index.html#scoring-rubrics",
+    "title": "CAREER Proposal Progress Meter",
+    "section": "Scoring Rubrics",
+    "text": "Scoring Rubrics\n\nEducation Plan Rubric (12 Questions)\nThe Education Plan is evaluated on whether activities are new to the PI and outside normal faculty obligations.\n\n\n\n\n\n\n\n\n\n\n\n\nRating\nPoints per Question\nTotal Possible\nPercentage\nStatus\n\n\n\n\nPoor\n0\n0\n0%\nDoes Not Meet\n\n\nFair\n1\n12\n25%\nDoes Not Meet\n\n\nGood\n2\n24\n50%\nMeets Expectations\n\n\nVery Good\n3\n36\n75%\nExceeds Expectations\n\n\nExcellent\n4\n48\n100%\nExceeds Expectations\n\n\n\n\n\nThreshold: ≥50% (24 points) meets expectations\nWeight Impact: Scores below 50% add 8 segments to the meter\nEvaluation Date: April 24, 2026 (1st draft review)\n\n\n\nBroader Impacts (BI) Plan Rubric (16 Questions)\nThe BI Plan is evaluated using ARIS standards with three performance tiers.\n\n\n\n\n\n\n\n\n\n\n\n\nRating\nPoints per Question\nTotal Possible\nPercentage\nStatus\n\n\n\n\nPoor\n0\n0\n0%\nDoes Not Meet\n\n\nFair\n1\n16\n25%\nDoes Not Meet\n\n\nGood\n2\n32\n50%\nMeets Some\n\n\nVery Good\n3\n48\n75%\nMeets Expectations\n\n\nExcellent\n4\n64\n100%\nExceeds Expectations\n\n\n\n\n\nThresholds: - &lt;50% (0-31 points): Does not meet expectations → 4 segments - 50-74% (32-47 points): Meets some expectations → 2 segments\n- ≥75% (48+ points): Meets/exceeds expectations → 0 segments\nEvaluation Date: April 24, 2026 (1st draft review)"
+  },
+  {
+    "objectID": "index.html#quantity-based-triggers",
+    "href": "index.html#quantity-based-triggers",
+    "title": "CAREER Proposal Progress Meter",
+    "section": "Quantity-Based Triggers",
+    "text": "Quantity-Based Triggers\nSome metrics accumulate throughout the program and trigger penalties when thresholds are reached:\n\nWorkshops Missed\n\nThreshold: Every 2 workshops\nWeight: 1st trigger (at 2 missed) = 1 segment, then +1 for each additional\nExample: 5 workshops missed = 4 segments (1 + 1 + 1 + 1)\n\n\n\nDeadlines Missed\n\nThreshold: Every 2 deadlines\n\nWeight: 1st trigger (at 2 missed) = 1 segment, then +1 for each additional\nExample: 4 deadlines missed = 3 segments (1 + 1 + 1)\n\n\n\n1:1 Meetings Missed\n\nThreshold: Every meeting (starting at 2)\nWeight: 1st trigger (at 2 missed) = 2 segments, then +2 for each additional\nExample: 3 meetings missed = 4 segments (2 + 2)\n\n\n\nMeetings Rescheduled Outside Week\n\nThreshold: Every 3 rescheduled meetings\nWeight: 1 segment per threshold\nExample: 7 reschedules = 2 segments"
+  },
+  {
+    "objectID": "index.html#correction-paths",
+    "href": "index.html#correction-paths",
+    "title": "CAREER Proposal Progress Meter",
+    "section": "Correction Paths",
+    "text": "Correction Paths\nMost criteria include correction paths that allow PIs to remove penalty weights:\n\nMissed Kickoff: Watch recording before first workshop → remove 4 segments\nProject Overview Issues: Submit improved revision by Mar 13 → remove 8 segments\nMissing Collaborators: Develop completion timeline with RFD partner → can reduce 2 segments\nEducation Plan Problems: Improve by 2nd draft (May 29) → remove 2 segments\n\nRFD partners work with PIs to develop action plans for addressing deficiencies before they accumulate into removal-level concerns."
+  },
+  {
+    "objectID": "index.html#navigate-the-dashboard",
+    "href": "index.html#navigate-the-dashboard",
+    "title": "CAREER Proposal Progress Meter",
+    "section": "Navigate the Dashboard",
+    "text": "Navigate the Dashboard\nUse the navigation bar above to explore:\n\nCohort Overview: View all PIs at a glance with comparative metrics\nPI Detail: Deep dive into individual PI progress with interactive selection\nAbout: Technical documentation and system design details"
+  },
+  {
+    "objectID": "index.html#getting-started",
+    "href": "index.html#getting-started",
+    "title": "CAREER Proposal Progress Meter",
+    "section": "Getting Started",
+    "text": "Getting Started\n\nFor RFD Partners\n\nUpdate data/sample_pi_data.csv with current PI information\nReview the Cohort Overview to identify PIs needing attention\nUse the PI Detail page to examine specific PIs in depth\nSchedule intervention meetings with PIs in yellow, red, or purple zones\n\n\n\nFor Principal Investigators\n\nAsk your RFD partner for your current meter position\nReview the deadline schedule above to plan ahead\nUnderstand the rubric scoring to target improvement areas\nCommunicate proactively if deadlines become challenging\n\n\n\n\n\n\n\n\nSystem Philosophy\n\n\n\nThe Progress Meter is designed as an early warning system, not a punitive tool. Its purpose is to:\n\nProvide transparent, objective tracking of progress\nIdentify PIs needing support before problems become critical\nEnable data-driven conversations between PIs and RFD partners\nEnsure all participants understand expectations and deadlines\n\n\n\n\nDashboard developed by the Institute for Interdisciplinary Data Sciences\nUniversity of Idaho"
+  },
+  {
+    "objectID": "pi-detail.html",
+    "href": "pi-detail.html",
+    "title": "PI Detail View",
+    "section": "",
+    "text": "Choose PI:  \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMeter Position: 1 / 16 segments\n\n\nTotal Weight: 1\n\n\nStatus Zone: Green\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCritical DeadlinesRubric ScoresEngagement Metrics\n\n\n\n\n\nDue: Dec 18, 2025\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Jan 9, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Feb 27, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Mar 27, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Apr 6, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Apr 24, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: May 29, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\n\n\nScore: 65%\n\n\nStatus: Meets/Exceeds Expectations\n\n\nWeight Impact: 0 segments\n\n\nThreshold: 50%% (24 points out of 48) meets expectations\n\n\n\n\n\nScore: 70%\n\n\nStatus: Meets Some Expectations\n\n\nWeight Impact: 2 segments\n\n\nThresholds: &lt;50%% does not meet (4 seg), 50-74%% meets some (2 seg), ≥75%% meets (0 seg)\n\n\n\n\n\n\n\n\n\nMetric\n\n\nCount\n\n\nWeight Impact\n\n\n\n\nWorkshops Missed\n\n\n1\n\n\n0 segments\n\n\n\n\nDeadlines Missed\n\n\n2\n\n\n1 segments\n\n\n\n\n1:1 Meetings Missed\n\n\n0\n\n\n0 segments\n\n\n\n\nMeetings Rescheduled\n\n\n1\n\n\n0 segments\n\n\n\n\nTotal from Quantity Triggers\n\n\n\n\n1 segments\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCurrent score: 70% (need 75%+ to fully meet expectations)\n\n\nWork with PI to strengthen broader impacts through ARIS standards\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMeter Position: 8 / 16 segments\n\n\nTotal Weight: 8\n\n\nStatus Zone: Yellow\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCritical DeadlinesRubric ScoresEngagement Metrics\n\n\n\n\n\nDue: Dec 18, 2025\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Jan 9, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Feb 27, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Mar 27, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Apr 6, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Apr 24, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: May 29, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\n\n\nScore: 45%\n\n\nStatus: Does Not Meet Expectations\n\n\nWeight Impact: 8 segments\n\n\nThreshold: 50%% (24 points out of 48) meets expectations\n\n\n\n\n\nScore: 55%\n\n\nStatus: Meets Some Expectations\n\n\nWeight Impact: 2 segments\n\n\nThresholds: &lt;50%% does not meet (4 seg), 50-74%% meets some (2 seg), ≥75%% meets (0 seg)\n\n\n\n\n\n\n\n\n\nMetric\n\n\nCount\n\n\nWeight Impact\n\n\n\n\nWorkshops Missed\n\n\n3\n\n\n2 segments\n\n\n\n\nDeadlines Missed\n\n\n4\n\n\n3 segments\n\n\n\n\n1:1 Meetings Missed\n\n\n2\n\n\n2 segments\n\n\n\n\nMeetings Rescheduled\n\n\n5\n\n\n1 segments\n\n\n\n\nTotal from Quantity Triggers\n\n\n\n\n8 segments\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThis PI is in the Yellow zone. Early intervention recommended.\n\n\n\nCheck in during next scheduled 1:1\n\n\nReview upcoming deadlines\n\n\nAddress specific incomplete items\n\n\n\n\n\n\nCurrent score: 45% (need 50%+)\n\n\nFocus on ensuring activities are:\n\n\n\nNew to the PI\n\n\nOutside normal faculty obligations\n\n\nClearly connected to career development\n\n\n\n\n\n\nCurrent score: 55% (need 75%+ to fully meet expectations)\n\n\nWork with PI to strengthen broader impacts through ARIS standards\n\n\n\n\n\nPI has missed 3 workshops\n\n\nEncourage consistent attendance and provide recordings for missed sessions\n\n\n\n\n\nPI has missed 2 1:1 meetings\n\n\nSchedule more frequent check-ins to maintain engagement\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMeter Position: 0 / 16 segments\n\n\nTotal Weight: 0\n\n\nStatus Zone: Green\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCritical DeadlinesRubric ScoresEngagement Metrics\n\n\n\n\n\nDue: Dec 18, 2025\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Jan 9, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Feb 27, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Mar 27, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Apr 6, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Apr 24, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: May 29, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\n\n\nScore: 85%\n\n\nStatus: Meets/Exceeds Expectations\n\n\nWeight Impact: 0 segments\n\n\nThreshold: 50%% (24 points out of 48) meets expectations\n\n\n\n\n\nScore: 90%\n\n\nStatus: Meets/Exceeds Expectations\n\n\nWeight Impact: 0 segments\n\n\nThresholds: &lt;50%% does not meet (4 seg), 50-74%% meets some (2 seg), ≥75%% meets (0 seg)\n\n\n\n\n\n\n\n\n\nMetric\n\n\nCount\n\n\nWeight Impact\n\n\n\n\nWorkshops Missed\n\n\n0\n\n\n0 segments\n\n\n\n\nDeadlines Missed\n\n\n0\n\n\n0 segments\n\n\n\n\n1:1 Meetings Missed\n\n\n0\n\n\n0 segments\n\n\n\n\nMeetings Rescheduled\n\n\n0\n\n\n0 segments\n\n\n\n\nTotal from Quantity Triggers\n\n\n\n\n0 segments\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThis PI is meeting all current expectations. Continue current support level.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMeter Position: 1 / 16 segments\n\n\nTotal Weight: 1\n\n\nStatus Zone: Green\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCritical DeadlinesRubric ScoresEngagement Metrics\n\n\n\n\n\nDue: Dec 18, 2025\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Jan 9, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Feb 27, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Mar 27, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Apr 6, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Apr 24, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: May 29, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\n\n\nScore: 55%\n\n\nStatus: Meets/Exceeds Expectations\n\n\nWeight Impact: 0 segments\n\n\nThreshold: 50%% (24 points out of 48) meets expectations\n\n\n\n\n\nScore: 48%\n\n\nStatus: Does Not Meet Expectations\n\n\nWeight Impact: 4 segments\n\n\nThresholds: &lt;50%% does not meet (4 seg), 50-74%% meets some (2 seg), ≥75%% meets (0 seg)\n\n\n\n\n\n\n\n\n\nMetric\n\n\nCount\n\n\nWeight Impact\n\n\n\n\nWorkshops Missed\n\n\n2\n\n\n1 segments\n\n\n\n\nDeadlines Missed\n\n\n1\n\n\n0 segments\n\n\n\n\n1:1 Meetings Missed\n\n\n1\n\n\n0 segments\n\n\n\n\nMeetings Rescheduled\n\n\n2\n\n\n0 segments\n\n\n\n\nTotal from Quantity Triggers\n\n\n\n\n1 segments\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCurrent score: 48% (need 50%+ to meet some expectations, 75%+ to meet expectations)\n\n\nWork with PI to strengthen broader impacts through ARIS standards\n\n\n\n\n\nPI has missed 2 workshops\n\n\nEncourage consistent attendance and provide recordings for missed sessions\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMeter Position: 11 / 16 segments\n\n\nTotal Weight: 11\n\n\nStatus Zone: Red\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCritical DeadlinesRubric ScoresEngagement Metrics\n\n\n\n\n\nDue: Dec 18, 2025\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Jan 9, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Feb 27, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Mar 27, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Apr 6, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Apr 24, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: May 29, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\n\n\nScore: 40%\n\n\nStatus: Does Not Meet Expectations\n\n\nWeight Impact: 8 segments\n\n\nThreshold: 50%% (24 points out of 48) meets expectations\n\n\n\n\n\nScore: 60%\n\n\nStatus: Meets Some Expectations\n\n\nWeight Impact: 2 segments\n\n\nThresholds: &lt;50%% does not meet (4 seg), 50-74%% meets some (2 seg), ≥75%% meets (0 seg)\n\n\n\n\n\n\n\n\n\nMetric\n\n\nCount\n\n\nWeight Impact\n\n\n\n\nWorkshops Missed\n\n\n4\n\n\n3 segments\n\n\n\n\nDeadlines Missed\n\n\n3\n\n\n2 segments\n\n\n\n\n1:1 Meetings Missed\n\n\n3\n\n\n4 segments\n\n\n\n\nMeetings Rescheduled\n\n\n6\n\n\n2 segments\n\n\n\n\nTotal from Quantity Triggers\n\n\n\n\n11 segments\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThis PI is in the Red zone and needs immediate intervention.\n\n\n\nSchedule urgent 1:1 meeting\n\n\nIdentify specific barriers to progress\n\n\nCreate detailed correction plan with deadlines\n\n\n\n\n\n\nCurrent score: 40% (need 50%+)\n\n\nFocus on ensuring activities are:\n\n\n\nNew to the PI\n\n\nOutside normal faculty obligations\n\n\nClearly connected to career development\n\n\n\n\n\n\nCurrent score: 60% (need 75%+ to fully meet expectations)\n\n\nWork with PI to strengthen broader impacts through ARIS standards\n\n\n\n\n\nPI has missed 4 workshops\n\n\nEncourage consistent attendance and provide recordings for missed sessions\n\n\n\n\n\nPI has missed 3 1:1 meetings\n\n\nSchedule more frequent check-ins to maintain engagement\n\n\n\n\n\n\n\n\n\n\n\n\nNote on Historical Tracking\n\n\n\nFuture versions of this dashboard will include: - Meter position over time - Trend analysis - Predictive analytics\nCurrently showing point-in-time status as of November 11, 2025.\n\n\n\nUse the dropdown at the top to view details for other PIs, or return to Cohort Overview for comparative analysis."
+  },
+  {
+    "objectID": "pi-detail.html#select-principal-investigator",
+    "href": "pi-detail.html#select-principal-investigator",
+    "title": "PI Detail View",
+    "section": "",
+    "text": "Choose PI:  \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMeter Position: 1 / 16 segments\n\n\nTotal Weight: 1\n\n\nStatus Zone: Green\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCritical DeadlinesRubric ScoresEngagement Metrics\n\n\n\n\n\nDue: Dec 18, 2025\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Jan 9, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Feb 27, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Mar 27, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Apr 6, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Apr 24, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: May 29, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\n\n\nScore: 65%\n\n\nStatus: Meets/Exceeds Expectations\n\n\nWeight Impact: 0 segments\n\n\nThreshold: 50%% (24 points out of 48) meets expectations\n\n\n\n\n\nScore: 70%\n\n\nStatus: Meets Some Expectations\n\n\nWeight Impact: 2 segments\n\n\nThresholds: &lt;50%% does not meet (4 seg), 50-74%% meets some (2 seg), ≥75%% meets (0 seg)\n\n\n\n\n\n\n\n\n\nMetric\n\n\nCount\n\n\nWeight Impact\n\n\n\n\nWorkshops Missed\n\n\n1\n\n\n0 segments\n\n\n\n\nDeadlines Missed\n\n\n2\n\n\n1 segments\n\n\n\n\n1:1 Meetings Missed\n\n\n0\n\n\n0 segments\n\n\n\n\nMeetings Rescheduled\n\n\n1\n\n\n0 segments\n\n\n\n\nTotal from Quantity Triggers\n\n\n\n\n1 segments\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCurrent score: 70% (need 75%+ to fully meet expectations)\n\n\nWork with PI to strengthen broader impacts through ARIS standards\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMeter Position: 8 / 16 segments\n\n\nTotal Weight: 8\n\n\nStatus Zone: Yellow\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCritical DeadlinesRubric ScoresEngagement Metrics\n\n\n\n\n\nDue: Dec 18, 2025\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Jan 9, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Feb 27, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Mar 27, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Apr 6, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Apr 24, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: May 29, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\n\n\nScore: 45%\n\n\nStatus: Does Not Meet Expectations\n\n\nWeight Impact: 8 segments\n\n\nThreshold: 50%% (24 points out of 48) meets expectations\n\n\n\n\n\nScore: 55%\n\n\nStatus: Meets Some Expectations\n\n\nWeight Impact: 2 segments\n\n\nThresholds: &lt;50%% does not meet (4 seg), 50-74%% meets some (2 seg), ≥75%% meets (0 seg)\n\n\n\n\n\n\n\n\n\nMetric\n\n\nCount\n\n\nWeight Impact\n\n\n\n\nWorkshops Missed\n\n\n3\n\n\n2 segments\n\n\n\n\nDeadlines Missed\n\n\n4\n\n\n3 segments\n\n\n\n\n1:1 Meetings Missed\n\n\n2\n\n\n2 segments\n\n\n\n\nMeetings Rescheduled\n\n\n5\n\n\n1 segments\n\n\n\n\nTotal from Quantity Triggers\n\n\n\n\n8 segments\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThis PI is in the Yellow zone. Early intervention recommended.\n\n\n\nCheck in during next scheduled 1:1\n\n\nReview upcoming deadlines\n\n\nAddress specific incomplete items\n\n\n\n\n\n\nCurrent score: 45% (need 50%+)\n\n\nFocus on ensuring activities are:\n\n\n\nNew to the PI\n\n\nOutside normal faculty obligations\n\n\nClearly connected to career development\n\n\n\n\n\n\nCurrent score: 55% (need 75%+ to fully meet expectations)\n\n\nWork with PI to strengthen broader impacts through ARIS standards\n\n\n\n\n\nPI has missed 3 workshops\n\n\nEncourage consistent attendance and provide recordings for missed sessions\n\n\n\n\n\nPI has missed 2 1:1 meetings\n\n\nSchedule more frequent check-ins to maintain engagement\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMeter Position: 0 / 16 segments\n\n\nTotal Weight: 0\n\n\nStatus Zone: Green\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCritical DeadlinesRubric ScoresEngagement Metrics\n\n\n\n\n\nDue: Dec 18, 2025\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Jan 9, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Feb 27, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Mar 27, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Apr 6, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Apr 24, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: May 29, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\n\n\nScore: 85%\n\n\nStatus: Meets/Exceeds Expectations\n\n\nWeight Impact: 0 segments\n\n\nThreshold: 50%% (24 points out of 48) meets expectations\n\n\n\n\n\nScore: 90%\n\n\nStatus: Meets/Exceeds Expectations\n\n\nWeight Impact: 0 segments\n\n\nThresholds: &lt;50%% does not meet (4 seg), 50-74%% meets some (2 seg), ≥75%% meets (0 seg)\n\n\n\n\n\n\n\n\n\nMetric\n\n\nCount\n\n\nWeight Impact\n\n\n\n\nWorkshops Missed\n\n\n0\n\n\n0 segments\n\n\n\n\nDeadlines Missed\n\n\n0\n\n\n0 segments\n\n\n\n\n1:1 Meetings Missed\n\n\n0\n\n\n0 segments\n\n\n\n\nMeetings Rescheduled\n\n\n0\n\n\n0 segments\n\n\n\n\nTotal from Quantity Triggers\n\n\n\n\n0 segments\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThis PI is meeting all current expectations. Continue current support level.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMeter Position: 1 / 16 segments\n\n\nTotal Weight: 1\n\n\nStatus Zone: Green\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCritical DeadlinesRubric ScoresEngagement Metrics\n\n\n\n\n\nDue: Dec 18, 2025\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Jan 9, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Feb 27, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Mar 27, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Apr 6, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Apr 24, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: May 29, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\n\n\nScore: 55%\n\n\nStatus: Meets/Exceeds Expectations\n\n\nWeight Impact: 0 segments\n\n\nThreshold: 50%% (24 points out of 48) meets expectations\n\n\n\n\n\nScore: 48%\n\n\nStatus: Does Not Meet Expectations\n\n\nWeight Impact: 4 segments\n\n\nThresholds: &lt;50%% does not meet (4 seg), 50-74%% meets some (2 seg), ≥75%% meets (0 seg)\n\n\n\n\n\n\n\n\n\nMetric\n\n\nCount\n\n\nWeight Impact\n\n\n\n\nWorkshops Missed\n\n\n2\n\n\n1 segments\n\n\n\n\nDeadlines Missed\n\n\n1\n\n\n0 segments\n\n\n\n\n1:1 Meetings Missed\n\n\n1\n\n\n0 segments\n\n\n\n\nMeetings Rescheduled\n\n\n2\n\n\n0 segments\n\n\n\n\nTotal from Quantity Triggers\n\n\n\n\n1 segments\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCurrent score: 48% (need 50%+ to meet some expectations, 75%+ to meet expectations)\n\n\nWork with PI to strengthen broader impacts through ARIS standards\n\n\n\n\n\nPI has missed 2 workshops\n\n\nEncourage consistent attendance and provide recordings for missed sessions\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nMeter Position: 11 / 16 segments\n\n\nTotal Weight: 11\n\n\nStatus Zone: Red\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCritical DeadlinesRubric ScoresEngagement Metrics\n\n\n\n\n\nDue: Dec 18, 2025\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Jan 9, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Feb 27, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Mar 27, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Apr 6, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Apr 24, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: May 29, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\n\n\nScore: 40%\n\n\nStatus: Does Not Meet Expectations\n\n\nWeight Impact: 8 segments\n\n\nThreshold: 50%% (24 points out of 48) meets expectations\n\n\n\n\n\nScore: 60%\n\n\nStatus: Meets Some Expectations\n\n\nWeight Impact: 2 segments\n\n\nThresholds: &lt;50%% does not meet (4 seg), 50-74%% meets some (2 seg), ≥75%% meets (0 seg)\n\n\n\n\n\n\n\n\n\nMetric\n\n\nCount\n\n\nWeight Impact\n\n\n\n\nWorkshops Missed\n\n\n4\n\n\n3 segments\n\n\n\n\nDeadlines Missed\n\n\n3\n\n\n2 segments\n\n\n\n\n1:1 Meetings Missed\n\n\n3\n\n\n4 segments\n\n\n\n\nMeetings Rescheduled\n\n\n6\n\n\n2 segments\n\n\n\n\nTotal from Quantity Triggers\n\n\n\n\n11 segments\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nThis PI is in the Red zone and needs immediate intervention.\n\n\n\nSchedule urgent 1:1 meeting\n\n\nIdentify specific barriers to progress\n\n\nCreate detailed correction plan with deadlines\n\n\n\n\n\n\nCurrent score: 40% (need 50%+)\n\n\nFocus on ensuring activities are:\n\n\n\nNew to the PI\n\n\nOutside normal faculty obligations\n\n\nClearly connected to career development\n\n\n\n\n\n\nCurrent score: 60% (need 75%+ to fully meet expectations)\n\n\nWork with PI to strengthen broader impacts through ARIS standards\n\n\n\n\n\nPI has missed 4 workshops\n\n\nEncourage consistent attendance and provide recordings for missed sessions\n\n\n\n\n\nPI has missed 3 1:1 meetings\n\n\nSchedule more frequent check-ins to maintain engagement\n\n\n\n\n\n\n\n\n\n\n\n\nNote on Historical Tracking\n\n\n\nFuture versions of this dashboard will include: - Meter position over time - Trend analysis - Predictive analytics\nCurrently showing point-in-time status as of November 11, 2025.\n\n\n\nUse the dropdown at the top to view details for other PIs, or return to Cohort Overview for comparative analysis."
+  },
+  {
+    "objectID": "pi-detail.html#current-status-summary",
+    "href": "pi-detail.html#current-status-summary",
+    "title": "PI Detail View",
+    "section": "",
+    "text": "Meter Position: 1 / 16 segments\n\n\nTotal Weight: 1\n\n\nStatus Zone: Green"
+  },
+  {
+    "objectID": "pi-detail.html#key-milestones",
+    "href": "pi-detail.html#key-milestones",
+    "title": "PI Detail View",
+    "section": "",
+    "text": "Critical DeadlinesRubric ScoresEngagement Metrics\n\n\n\n\n\nDue: Dec 18, 2025\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Jan 9, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Feb 27, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Mar 27, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Apr 6, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Apr 24, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: May 29, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\n\n\nScore: 65%\n\n\nStatus: Meets/Exceeds Expectations\n\n\nWeight Impact: 0 segments\n\n\nThreshold: 50%% (24 points out of 48) meets expectations\n\n\n\n\n\nScore: 70%\n\n\nStatus: Meets Some Expectations\n\n\nWeight Impact: 2 segments\n\n\nThresholds: &lt;50%% does not meet (4 seg), 50-74%% meets some (2 seg), ≥75%% meets (0 seg)\n\n\n\n\n\n\n\n\n\nMetric\n\n\nCount\n\n\nWeight Impact\n\n\n\n\nWorkshops Missed\n\n\n1\n\n\n0 segments\n\n\n\n\nDeadlines Missed\n\n\n2\n\n\n1 segments\n\n\n\n\n1:1 Meetings Missed\n\n\n0\n\n\n0 segments\n\n\n\n\nMeetings Rescheduled\n\n\n1\n\n\n0 segments\n\n\n\n\nTotal from Quantity Triggers\n\n\n\n\n1 segments"
+  },
+  {
+    "objectID": "pi-detail.html#recommendations",
+    "href": "pi-detail.html#recommendations",
+    "title": "PI Detail View",
+    "section": "",
+    "text": "Current score: 70% (need 75%+ to fully meet expectations)\n\n\nWork with PI to strengthen broader impacts through ARIS standards"
+  },
+  {
+    "objectID": "pi-detail.html#current-status-summary-1",
+    "href": "pi-detail.html#current-status-summary-1",
+    "title": "PI Detail View",
+    "section": "",
+    "text": "Meter Position: 8 / 16 segments\n\n\nTotal Weight: 8\n\n\nStatus Zone: Yellow"
+  },
+  {
+    "objectID": "pi-detail.html#key-milestones-1",
+    "href": "pi-detail.html#key-milestones-1",
+    "title": "PI Detail View",
+    "section": "",
+    "text": "Critical DeadlinesRubric ScoresEngagement Metrics\n\n\n\n\n\nDue: Dec 18, 2025\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Jan 9, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Feb 27, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Mar 27, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Apr 6, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Apr 24, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: May 29, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\n\n\nScore: 45%\n\n\nStatus: Does Not Meet Expectations\n\n\nWeight Impact: 8 segments\n\n\nThreshold: 50%% (24 points out of 48) meets expectations\n\n\n\n\n\nScore: 55%\n\n\nStatus: Meets Some Expectations\n\n\nWeight Impact: 2 segments\n\n\nThresholds: &lt;50%% does not meet (4 seg), 50-74%% meets some (2 seg), ≥75%% meets (0 seg)\n\n\n\n\n\n\n\n\n\nMetric\n\n\nCount\n\n\nWeight Impact\n\n\n\n\nWorkshops Missed\n\n\n3\n\n\n2 segments\n\n\n\n\nDeadlines Missed\n\n\n4\n\n\n3 segments\n\n\n\n\n1:1 Meetings Missed\n\n\n2\n\n\n2 segments\n\n\n\n\nMeetings Rescheduled\n\n\n5\n\n\n1 segments\n\n\n\n\nTotal from Quantity Triggers\n\n\n\n\n8 segments"
+  },
+  {
+    "objectID": "pi-detail.html#recommendations-1",
+    "href": "pi-detail.html#recommendations-1",
+    "title": "PI Detail View",
+    "section": "",
+    "text": "This PI is in the Yellow zone. Early intervention recommended.\n\n\n\nCheck in during next scheduled 1:1\n\n\nReview upcoming deadlines\n\n\nAddress specific incomplete items\n\n\n\n\n\n\nCurrent score: 45% (need 50%+)\n\n\nFocus on ensuring activities are:\n\n\n\nNew to the PI\n\n\nOutside normal faculty obligations\n\n\nClearly connected to career development\n\n\n\n\n\n\nCurrent score: 55% (need 75%+ to fully meet expectations)\n\n\nWork with PI to strengthen broader impacts through ARIS standards\n\n\n\n\n\nPI has missed 3 workshops\n\n\nEncourage consistent attendance and provide recordings for missed sessions\n\n\n\n\n\nPI has missed 2 1:1 meetings\n\n\nSchedule more frequent check-ins to maintain engagement"
+  },
+  {
+    "objectID": "pi-detail.html#current-status-summary-2",
+    "href": "pi-detail.html#current-status-summary-2",
+    "title": "PI Detail View",
+    "section": "",
+    "text": "Meter Position: 0 / 16 segments\n\n\nTotal Weight: 0\n\n\nStatus Zone: Green"
+  },
+  {
+    "objectID": "pi-detail.html#key-milestones-2",
+    "href": "pi-detail.html#key-milestones-2",
+    "title": "PI Detail View",
+    "section": "",
+    "text": "Critical DeadlinesRubric ScoresEngagement Metrics\n\n\n\n\n\nDue: Dec 18, 2025\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Jan 9, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Feb 27, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Mar 27, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Apr 6, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Apr 24, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: May 29, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\n\n\nScore: 85%\n\n\nStatus: Meets/Exceeds Expectations\n\n\nWeight Impact: 0 segments\n\n\nThreshold: 50%% (24 points out of 48) meets expectations\n\n\n\n\n\nScore: 90%\n\n\nStatus: Meets/Exceeds Expectations\n\n\nWeight Impact: 0 segments\n\n\nThresholds: &lt;50%% does not meet (4 seg), 50-74%% meets some (2 seg), ≥75%% meets (0 seg)\n\n\n\n\n\n\n\n\n\nMetric\n\n\nCount\n\n\nWeight Impact\n\n\n\n\nWorkshops Missed\n\n\n0\n\n\n0 segments\n\n\n\n\nDeadlines Missed\n\n\n0\n\n\n0 segments\n\n\n\n\n1:1 Meetings Missed\n\n\n0\n\n\n0 segments\n\n\n\n\nMeetings Rescheduled\n\n\n0\n\n\n0 segments\n\n\n\n\nTotal from Quantity Triggers\n\n\n\n\n0 segments"
+  },
+  {
+    "objectID": "pi-detail.html#recommendations-2",
+    "href": "pi-detail.html#recommendations-2",
+    "title": "PI Detail View",
+    "section": "",
+    "text": "This PI is meeting all current expectations. Continue current support level."
+  },
+  {
+    "objectID": "pi-detail.html#current-status-summary-3",
+    "href": "pi-detail.html#current-status-summary-3",
+    "title": "PI Detail View",
+    "section": "",
+    "text": "Meter Position: 1 / 16 segments\n\n\nTotal Weight: 1\n\n\nStatus Zone: Green"
+  },
+  {
+    "objectID": "pi-detail.html#key-milestones-3",
+    "href": "pi-detail.html#key-milestones-3",
+    "title": "PI Detail View",
+    "section": "",
+    "text": "Critical DeadlinesRubric ScoresEngagement Metrics\n\n\n\n\n\nDue: Dec 18, 2025\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Jan 9, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Feb 27, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Mar 27, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Apr 6, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Apr 24, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: May 29, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\n\n\nScore: 55%\n\n\nStatus: Meets/Exceeds Expectations\n\n\nWeight Impact: 0 segments\n\n\nThreshold: 50%% (24 points out of 48) meets expectations\n\n\n\n\n\nScore: 48%\n\n\nStatus: Does Not Meet Expectations\n\n\nWeight Impact: 4 segments\n\n\nThresholds: &lt;50%% does not meet (4 seg), 50-74%% meets some (2 seg), ≥75%% meets (0 seg)\n\n\n\n\n\n\n\n\n\nMetric\n\n\nCount\n\n\nWeight Impact\n\n\n\n\nWorkshops Missed\n\n\n2\n\n\n1 segments\n\n\n\n\nDeadlines Missed\n\n\n1\n\n\n0 segments\n\n\n\n\n1:1 Meetings Missed\n\n\n1\n\n\n0 segments\n\n\n\n\nMeetings Rescheduled\n\n\n2\n\n\n0 segments\n\n\n\n\nTotal from Quantity Triggers\n\n\n\n\n1 segments"
+  },
+  {
+    "objectID": "pi-detail.html#recommendations-3",
+    "href": "pi-detail.html#recommendations-3",
+    "title": "PI Detail View",
+    "section": "",
+    "text": "Current score: 48% (need 50%+ to meet some expectations, 75%+ to meet expectations)\n\n\nWork with PI to strengthen broader impacts through ARIS standards\n\n\n\n\n\nPI has missed 2 workshops\n\n\nEncourage consistent attendance and provide recordings for missed sessions"
+  },
+  {
+    "objectID": "pi-detail.html#current-status-summary-4",
+    "href": "pi-detail.html#current-status-summary-4",
+    "title": "PI Detail View",
+    "section": "",
+    "text": "Meter Position: 11 / 16 segments\n\n\nTotal Weight: 11\n\n\nStatus Zone: Red"
+  },
+  {
+    "objectID": "pi-detail.html#key-milestones-4",
+    "href": "pi-detail.html#key-milestones-4",
+    "title": "PI Detail View",
+    "section": "",
+    "text": "Critical DeadlinesRubric ScoresEngagement Metrics\n\n\n\n\n\nDue: Dec 18, 2025\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Jan 9, 2026\n\n\nStatus: ✓ Complete\n\n\n\n\n\nDue: Feb 27, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Mar 27, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Apr 6, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: Apr 24, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\nDue: May 29, 2026\n\n\nStatus: ✗ Incomplete\n\n\n\n\n\n\n\nScore: 40%\n\n\nStatus: Does Not Meet Expectations\n\n\nWeight Impact: 8 segments\n\n\nThreshold: 50%% (24 points out of 48) meets expectations\n\n\n\n\n\nScore: 60%\n\n\nStatus: Meets Some Expectations\n\n\nWeight Impact: 2 segments\n\n\nThresholds: &lt;50%% does not meet (4 seg), 50-74%% meets some (2 seg), ≥75%% meets (0 seg)\n\n\n\n\n\n\n\n\n\nMetric\n\n\nCount\n\n\nWeight Impact\n\n\n\n\nWorkshops Missed\n\n\n4\n\n\n3 segments\n\n\n\n\nDeadlines Missed\n\n\n3\n\n\n2 segments\n\n\n\n\n1:1 Meetings Missed\n\n\n3\n\n\n4 segments\n\n\n\n\nMeetings Rescheduled\n\n\n6\n\n\n2 segments\n\n\n\n\nTotal from Quantity Triggers\n\n\n\n\n11 segments"
+  },
+  {
+    "objectID": "pi-detail.html#recommendations-4",
+    "href": "pi-detail.html#recommendations-4",
+    "title": "PI Detail View",
+    "section": "",
+    "text": "This PI is in the Red zone and needs immediate intervention.\n\n\n\nSchedule urgent 1:1 meeting\n\n\nIdentify specific barriers to progress\n\n\nCreate detailed correction plan with deadlines\n\n\n\n\n\n\nCurrent score: 40% (need 50%+)\n\n\nFocus on ensuring activities are:\n\n\n\nNew to the PI\n\n\nOutside normal faculty obligations\n\n\nClearly connected to career development\n\n\n\n\n\n\nCurrent score: 60% (need 75%+ to fully meet expectations)\n\n\nWork with PI to strengthen broader impacts through ARIS standards\n\n\n\n\n\nPI has missed 4 workshops\n\n\nEncourage consistent attendance and provide recordings for missed sessions\n\n\n\n\n\nPI has missed 3 1:1 meetings\n\n\nSchedule more frequent check-ins to maintain engagement"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About the Progress Meter",
+    "section": "",
+    "text": "The CAREER Proposal Progress Meter is a data-driven tool developed by the Institute for Interdisciplinary Data Sciences (IIDS) at the University of Idaho to support the RFD CAREER Club program."
+  },
+  {
+    "objectID": "about.html#overview",
+    "href": "about.html#overview",
+    "title": "About the Progress Meter",
+    "section": "",
+    "text": "The CAREER Proposal Progress Meter is a data-driven tool developed by the Institute for Interdisciplinary Data Sciences (IIDS) at the University of Idaho to support the RFD CAREER Club program."
+  },
+  {
+    "objectID": "about.html#purpose",
+    "href": "about.html#purpose",
+    "title": "About the Progress Meter",
+    "section": "Purpose",
+    "text": "Purpose\nThis dashboard provides:\n\nObjective Assessment: Standardized evaluation of PI progress across 14 key criteria\nEarly Warning System: Visual identification of PIs who need additional support\nTransparent Tracking: Clear communication of expectations and deadlines\nData-Driven Decisions: Evidence-based approach to cohort management"
+  },
+  {
+    "objectID": "about.html#dashboard-structure",
+    "href": "about.html#dashboard-structure",
+    "title": "About the Progress Meter",
+    "section": "Dashboard Structure",
+    "text": "Dashboard Structure\nThe Progress Meter dashboard is organized into four main pages:\n\nHome Page\n\nOverview of the meter system and scoring methodology\nTimeline of key deadlines throughout the program\nDetailed explanation of Education Plan and BI Plan rubrics\nQuantity-based trigger thresholds\nGeneral navigation and getting started information\n\n\n\nCohort Overview\n\nSummary statistics for all PIs in the cohort\nVisual gauges showing each PI’s current meter position\nComparative table with key metrics across all PIs\nZone distribution charts and rubric score comparisons\nIdentification of PIs requiring immediate attention\n\n\n\nPI Detail\n\nInteractive dropdown to select individual PIs\nComprehensive progress meter for selected PI\nDetailed metrics breakdown table\nCritical deadline status tracking\nRubric scores with specific thresholds\nEngagement metrics summary\nPersonalized recommendations based on current status\n\n\n\nAbout (This Page)\n\nTechnical documentation\nSystem design details\nUsage instructions"
+  },
+  {
+    "objectID": "about.html#meter-design",
+    "href": "about.html#meter-design",
+    "title": "About the Progress Meter",
+    "section": "Meter Design",
+    "text": "Meter Design\n\nFour-Zone System\nThe meter uses color-coded zones to indicate PI status:\n\nGreen (Segments 1-4): On track - meeting all expectations\nYellow (Segments 5-8): Needs attention - some delays or missing items\nRed (Segments 9-12): Serious concerns - multiple issues requiring immediate action\nPurple (Segments 13-16): Critical problems - at risk of removal from cohort\n\n\n\nWeighted Criteria\nEach criterion is assigned a weight based on its importance:\n\n16 segments: Missing Program Officer meeting (automatic removal consideration)\n8 segments: Incomplete Project Overview, Low Education Plan score\n4 segments: Missed Kickoff, Missing Getting Started 1:1, Low BI score\n2 segments: Missing home program, collaborators not confirmed, multiple quantity triggers\n1 segment: Minor quantity triggers, SME review"
+  },
+  {
+    "objectID": "about.html#implementation",
+    "href": "about.html#implementation",
+    "title": "About the Progress Meter",
+    "section": "Implementation",
+    "text": "Implementation\n\nTechnology Stack\n\nR: Core programming language for calculations and analysis\nQuarto: Multi-page document and dashboard creation\nJavaScript: Interactive components (PI selection dropdown)\nplotly: Interactive visualizations\nDT: Interactive data tables\ntidyverse: Data manipulation and workflow\nhtmltools: HTML generation for dynamic content\n\n\n\nData Structure\nPI progress is tracked through a CSV file containing: - Binary indicators (TRUE/FALSE) for milestone completion - Percentage scores for rubric evaluations - Count variables for quantity-based triggers\n\n\nDate Awareness\nThe system automatically activates criteria based on trigger dates, ensuring PIs are only evaluated on requirements that are currently due."
+  },
+  {
+    "objectID": "about.html#using-the-dashboard",
+    "href": "about.html#using-the-dashboard",
+    "title": "About the Progress Meter",
+    "section": "Using the Dashboard",
+    "text": "Using the Dashboard\n\nFor RFD Partners\nWorkflow:\n\nUpdate PI Data: Edit data/sample_pi_data.csv with current information\nReview Cohort: Start with Cohort Overview to identify PIs needing attention\nDeep Dive: Use PI Detail to examine specific PIs and generate recommendations\nPlan Interventions: Focus on high-weight criteria in yellow/red/purple zones\nTrack Progress: Update data after PIs complete correction paths\n\nNavigation Tips:\n\nUse Cohort Overview for weekly team meetings\nReference Home page when explaining system to new PIs\nBookmark PI Detail page for individual PI check-ins\nExport tables and charts for reports and presentations\n\n\n\nFor PIs\nThis dashboard provides transparency about: - Current standing in the program - Specific criteria affecting your status - Upcoming deadlines and their relative importance - Steps needed to improve your position\nYour RFD partner will: - Share your current meter position regularly - Walk you through the metrics table - Develop correction plans for incomplete items - Celebrate your progress as you move toward the green zone"
+  },
+  {
+    "objectID": "about.html#correction-paths",
+    "href": "about.html#correction-paths",
+    "title": "About the Progress Meter",
+    "section": "Correction Paths",
+    "text": "Correction Paths\nMost criteria include correction paths that allow PIs to remove penalty weights by completing overdue requirements within specified timeframes. The PI Detail page provides specific recommendations based on each PI’s status."
+  },
+  {
+    "objectID": "about.html#interactive-features",
+    "href": "about.html#interactive-features",
+    "title": "About the Progress Meter",
+    "section": "Interactive Features",
+    "text": "Interactive Features\n\nJavaScript-Based Interactivity\nThe PI Detail page uses JavaScript to provide: - Dynamic PI selection via dropdown menu - Real-time page updates based on selection - Smooth transitions between PIs - No server backend required\nHow it works: - All PI content is pre-rendered during the Quarto build process - JavaScript shows/hides the appropriate content based on dropdown selection - This approach allows the dashboard to be deployed as a fully static website - Fast, responsive, and works without any server infrastructure\nThis interactivity allows RFD partners to quickly navigate between PIs during meetings without re-rendering the entire document, while maintaining full compatibility with static website hosting."
+  },
+  {
+    "objectID": "about.html#data-privacy",
+    "href": "about.html#data-privacy",
+    "title": "About the Progress Meter",
+    "section": "Data Privacy",
+    "text": "Data Privacy\nPI data is stored locally in CSV format and never transmitted externally. The dashboard is designed for use within the RFD CAREER Club team and authorized personnel only."
+  },
+  {
+    "objectID": "about.html#future-enhancements",
+    "href": "about.html#future-enhancements",
+    "title": "About the Progress Meter",
+    "section": "Future Enhancements",
+    "text": "Future Enhancements\nPlanned additions to this system:\n\nHistorical Tracking: Time-series charts showing meter position over time\nPredictive Analytics: Forecast likely outcomes based on current trajectory\nAutomated Alerts: Email notifications when PIs enter red/purple zones or approach critical deadlines\nMulti-Cohort Comparison: Track trends across different program years\nExport Functionality: Generate PDF reports for individual PIs\nMobile Optimization: Responsive design for tablet/phone access\nIntegration: Connect with other IIDS data systems and institutional databases"
+  },
+  {
+    "objectID": "about.html#troubleshooting",
+    "href": "about.html#troubleshooting",
+    "title": "About the Progress Meter",
+    "section": "Troubleshooting",
+    "text": "Troubleshooting\n\nCommon Issues\nDashboard won’t render: - Verify all R packages are installed - Check that Quarto is installed and updated - Ensure CSV file has correct column structure\nPI dropdown not working: - Clear browser cache and reload the page - Check browser console for JavaScript errors - Verify all PI names in CSV are unique - Ensure htmltools package is installed\nGauges not displaying: - Check plotly package installation - Clear browser cache and re-render - Verify meter position values are between 0-16"
+  },
+  {
+    "objectID": "about.html#technical-support",
+    "href": "about.html#technical-support",
+    "title": "About the Progress Meter",
+    "section": "Technical Support",
+    "text": "Technical Support\nFor questions about: - Data updates: Check CSV file format in README - Calculation logic: Review R/meter_logic.R - Visualizations: Examine R/meter_visual.R - Business rules: Refer to original rubric document"
+  },
+  {
+    "objectID": "about.html#contact",
+    "href": "about.html#contact",
+    "title": "About the Progress Meter",
+    "section": "Contact",
+    "text": "Contact\nInstitute for Interdisciplinary Data Sciences\nUniversity of Idaho\nIIDS Website"
+  },
+  {
+    "objectID": "about.html#version-history",
+    "href": "about.html#version-history",
+    "title": "About the Progress Meter",
+    "section": "Version History",
+    "text": "Version History\nVersion 1.0 (November 2025) - Initial release with 14 criteria - Four-page structure (Home, Cohort, PI Detail, About) - Shiny-based interactive PI selection - Date-aware trigger logic - Comprehensive rubric scoring\n\nLast Updated: November 2025"
+  }
+]

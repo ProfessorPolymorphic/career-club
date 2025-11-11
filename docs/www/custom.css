@@ -1,0 +1,63 @@
+/* Custom CSS for CAREER Progress Meter Dashboard */
+
+/* Improve callout boxes */
+.callout {
+  border-left-width: 5px;
+  border-left-style: solid;
+  padding: 1em;
+  margin: 1em 0;
+}
+
+.callout-note {
+  border-left-color: #007bff;
+  background-color: #e7f3ff;
+}
+
+.callout-tip {
+  border-left-color: #28a745;
+  background-color: #e8f5e9;
+}
+
+/* Table styling */
+table {
+  margin: 1em 0;
+}
+
+/* Improve header spacing */
+h2 {
+  margin-top: 2em;
+  margin-bottom: 1em;
+  border-bottom: 2px solid #dee2e6;
+  padding-bottom: 0.5em;
+}
+
+h3 {
+  margin-top: 1.5em;
+  margin-bottom: 0.75em;
+}
+
+/* Status indicators */
+.status-green {
+  color: #28a745;
+  font-weight: bold;
+}
+
+.status-yellow {
+  color: #ffc107;
+  font-weight: bold;
+}
+
+.status-red {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+.status-purple {
+  color: #6f42c1;
+  font-weight: bold;
+}
+
+/* Center plotly charts */
+.plotly {
+  margin: 0 auto;
+}

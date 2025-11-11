@@ -1,0 +1,251 @@
+---
+title: "CAREER Proposal Progress Meter"
+subtitle: "RFD CAREER Club - Institute for Interdisciplinary Data Sciences"
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 2
+    page-layout: full
+execute:
+  warning: false
+  message: false
+---
+
+```{r setup, include=FALSE}
+# Load required libraries
+library(tidyverse)
+library(plotly)
+library(knitr)
+
+# Source custom functions
+source("R/meter_logic.R")
+source("R/meter_visual.R")
+```
+
+## Welcome to the CAREER Progress Meter
+
+The CAREER Proposal Progress Meter is a data-driven tool for tracking Principal Investigator (PI) progress through the RFD CAREER Club proposal development process. The system uses a **16-segment meter** with **14 weighted criteria** to provide objective assessment and early identification of PIs needing support.
+
+**Current Date:** `r format(Sys.Date(), "%B %d, %Y")`
+
+---
+
+## How the Progress Meter Works
+
+### Four-Zone System
+
+The meter divides 16 segments into four color-coded zones:
+
+```{r zone-overview}
+#| echo: false
+
+zones <- create_zone_legend()
+
+kable(zones, 
+      col.names = c("Color Zone", "Segments", "Status", "Description"),
+      align = c("l", "c", "l", "l"))
+```
+
+### Weighted Scoring
+
+Each criterion is assigned a weight (number of segments) based on its importance to proposal success:
+
+| Weight | Severity | Example Criteria |
+|--------|----------|------------------|
+| **16 segments** | CRITICAL | Missing Program Officer meeting |
+| **8 segments** | High | Incomplete Project Overview, Low Education Plan score |
+| **4 segments** | Moderate | Missed Kickoff, Missing Getting Started 1:1 |
+| **2 segments** | Low-Moderate | Missing home program, Quantity triggers |
+| **1 segment** | Low | Minor quantity triggers |
+
+### Two Types of Triggers
+
+**Date Triggers:** Criteria activate on or after specific calendar dates. PIs are only evaluated on requirements that are currently due.
+
+**Quantity Triggers:** Criteria activate when a count threshold is reached (e.g., workshops missed, deadlines missed).
+
+---
+
+## Key Program Deadlines
+
+```{r timeline-display}
+#| echo: false
+#| fig-width: 10
+#| fig-height: 5
+
+create_trigger_timeline()
+```
+
+### Critical Milestone Schedule
+
+| Date | Milestone | Weight Impact | Notes |
+|------|-----------|---------------|-------|
+| **Dec 18, 2025** | Kickoff Meeting | 4 segments | Must attend or watch recording |
+| **Jan 9, 2026** | Getting Started 1:1 | 4 segments | Required for first workshop |
+| **Feb 27, 2026** | Project Overview Draft | 8 segments | Must include all OPG elements |
+| **Mar 27, 2026** | **Program Officer Meeting** | **16 segments** | **CRITICAL - Removal if missed** |
+| **Apr 6, 2026** | Collaborators Confirmed | 2 segments | Verbal commitment required |
+| **Apr 24, 2026** | Education Plan Draft | 2-8 segments | Multiple metrics evaluated |
+| **Apr 24, 2026** | BI Plan Draft | 0-4 segments | Based on rubric score |
+| **May 29, 2026** | SME Review of 2nd Draft | 1 segment | Review must be completed |
+
+::: {.callout-warning}
+## Most Critical Deadline
+
+**March 27, 2026 - Program Officer Meeting**
+
+Missing this meeting automatically moves the PI to the final purple segment (position 16) and triggers removal consideration from the cohort. RFD partners must communicate the importance of this deadline early and often.
+:::
+
+---
+
+## Scoring Rubrics
+
+### Education Plan Rubric (12 Questions)
+
+The Education Plan is evaluated on whether activities are new to the PI and outside normal faculty obligations.
+
+```{r edu-rubric-overview}
+#| echo: false
+
+edu_rubric <- data.frame(
+  Rating = c("Poor", "Fair", "Good", "Very Good", "Excellent"),
+  `Points per Question` = c(0, 1, 2, 3, 4),
+  `Total Possible` = c(0, 12, 24, 36, 48),
+  Percentage = c("0%", "25%", "50%", "75%", "100%"),
+  Status = c(
+    "Does Not Meet",
+    "Does Not Meet",
+    "Meets Expectations",
+    "Exceeds Expectations",
+    "Exceeds Expectations"
+  ),
+  check.names = FALSE
+)
+
+kable(edu_rubric, align = c("l", "c", "c", "c", "l"))
+```
+
+**Threshold:** ≥50% (24 points) meets expectations  
+**Weight Impact:** Scores below 50% add 8 segments to the meter  
+**Evaluation Date:** April 24, 2026 (1st draft review)
+
+---
+
+### Broader Impacts (BI) Plan Rubric (16 Questions)
+
+The BI Plan is evaluated using ARIS standards with three performance tiers.
+
+```{r bi-rubric-overview}
+#| echo: false
+
+bi_rubric <- data.frame(
+  Rating = c("Poor", "Fair", "Good", "Very Good", "Excellent"),
+  `Points per Question` = c(0, 1, 2, 3, 4),
+  `Total Possible` = c(0, 16, 32, 48, 64),
+  Percentage = c("0%", "25%", "50%", "75%", "100%"),
+  Status = c(
+    "Does Not Meet",
+    "Does Not Meet",
+    "Meets Some",
+    "Meets Expectations",
+    "Exceeds Expectations"
+  ),
+  check.names = FALSE
+)
+
+kable(bi_rubric, align = c("l", "c", "c", "c", "l"))
+```
+
+**Thresholds:**
+- <50% (0-31 points): Does not meet expectations → 4 segments
+- 50-74% (32-47 points): Meets some expectations → 2 segments  
+- ≥75% (48+ points): Meets/exceeds expectations → 0 segments
+
+**Evaluation Date:** April 24, 2026 (1st draft review)
+
+---
+
+## Quantity-Based Triggers
+
+Some metrics accumulate throughout the program and trigger penalties when thresholds are reached:
+
+### Workshops Missed
+- **Threshold:** Every 2 workshops
+- **Weight:** 1st trigger (at 2 missed) = 1 segment, then +1 for each additional
+- **Example:** 5 workshops missed = 4 segments (1 + 1 + 1 + 1)
+
+### Deadlines Missed
+- **Threshold:** Every 2 deadlines  
+- **Weight:** 1st trigger (at 2 missed) = 1 segment, then +1 for each additional
+- **Example:** 4 deadlines missed = 3 segments (1 + 1 + 1)
+
+### 1:1 Meetings Missed
+- **Threshold:** Every meeting (starting at 2)
+- **Weight:** 1st trigger (at 2 missed) = 2 segments, then +2 for each additional
+- **Example:** 3 meetings missed = 4 segments (2 + 2)
+
+### Meetings Rescheduled Outside Week
+- **Threshold:** Every 3 rescheduled meetings
+- **Weight:** 1 segment per threshold
+- **Example:** 7 reschedules = 2 segments
+
+---
+
+## Correction Paths
+
+Most criteria include **correction paths** that allow PIs to remove penalty weights:
+
+- **Missed Kickoff:** Watch recording before first workshop → remove 4 segments
+- **Project Overview Issues:** Submit improved revision by Mar 13 → remove 8 segments
+- **Missing Collaborators:** Develop completion timeline with RFD partner → can reduce 2 segments
+- **Education Plan Problems:** Improve by 2nd draft (May 29) → remove 2 segments
+
+RFD partners work with PIs to develop action plans for addressing deficiencies before they accumulate into removal-level concerns.
+
+---
+
+## Navigate the Dashboard
+
+Use the navigation bar above to explore:
+
+- **[Cohort Overview](cohort-overview.html):** View all PIs at a glance with comparative metrics
+- **[PI Detail](pi-detail.html):** Deep dive into individual PI progress with interactive selection
+- **[About](about.html):** Technical documentation and system design details
+
+---
+
+## Getting Started
+
+### For RFD Partners
+
+1. Update `data/sample_pi_data.csv` with current PI information
+2. Review the [Cohort Overview](cohort-overview.html) to identify PIs needing attention
+3. Use the [PI Detail](pi-detail.html) page to examine specific PIs in depth
+4. Schedule intervention meetings with PIs in yellow, red, or purple zones
+
+### For Principal Investigators
+
+1. Ask your RFD partner for your current meter position
+2. Review the deadline schedule above to plan ahead
+3. Understand the rubric scoring to target improvement areas
+4. Communicate proactively if deadlines become challenging
+
+---
+
+::: {.callout-tip}
+## System Philosophy
+
+The Progress Meter is designed as an **early warning system**, not a punitive tool. Its purpose is to:
+
+- Provide transparent, objective tracking of progress
+- Identify PIs needing support before problems become critical
+- Enable data-driven conversations between PIs and RFD partners
+- Ensure all participants understand expectations and deadlines
+:::
+
+---
+
+*Dashboard developed by the Institute for Interdisciplinary Data Sciences*  
+*University of Idaho*
