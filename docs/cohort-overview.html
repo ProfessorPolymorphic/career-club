@@ -20,41 +20,6 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for syntax highlighting */
-html { -webkit-text-size-adjust: 100%; }
-pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
-pre > code.sourceCode > span:empty { height: 1.2em; }
-.sourceCode { overflow: visible; }
-code.sourceCode > span { color: inherit; text-decoration: inherit; }
-div.sourceCode { margin: 1em 0; }
-pre.sourceCode { margin: 0; }
-@media screen {
-div.sourceCode { overflow: auto; }
-}
-@media print {
-pre > code.sourceCode { white-space: pre-wrap; }
-pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
-}
-pre.numberSource code
-  { counter-reset: source-line 0; }
-pre.numberSource code > span
-  { position: relative; left: -4em; counter-increment: source-line; }
-pre.numberSource code > span > a:first-child::before
-  { content: counter(source-line);
-    position: relative; left: -1em; text-align: right; vertical-align: baseline;
-    border: none; display: inline-block;
-    -webkit-touch-callout: none; -webkit-user-select: none;
-    -khtml-user-select: none; -moz-user-select: none;
-    -ms-user-select: none; user-select: none;
-    padding: 0 4px; width: 4em;
-  }
-pre.numberSource { margin-left: 3em;  padding-left: 4px; }
-div.sourceCode
-  {   }
-@media screen {
-pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
-}
 </style>
 
 
@@ -188,7 +153,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<div class="quarto-title-block"><div><h1 class="title">Cohort Overview</h1><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
+<h1 class="title">Cohort Overview</h1>
 <p class="subtitle lead">All Principal Investigators - Progress Summary</p>
 </div>
 
@@ -242,8 +207,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h2 class="anchored" data-anchor-id="all-pis---meter-positions">All PIs - Meter Positions</h2>
 <div class="cell">
 <div class="cell-output-display">
-<div id="htmlwidget-d677774b65a3e08987fb" style="width:100%;height:169px;" class="plotly html-widget"></div>
-<script type="application/json" data-for="htmlwidget-d677774b65a3e08987fb">{"x":{"data":[{"mode":"gauge+number","value":1,"title":{"text":"Dr. Sarah Johnson","font":{"size":16}},"number":{"suffix":" / 16","font":{"size":14}},"gauge":{"axis":{"range":[0,16],"tickwidth":1,"tickcolor":"darkgray","tickmode":"linear","tick0":0,"dtick":4},"bar":{"color":"black","thickness":0.25},"bgcolor":"white","borderwidth":2,"bordercolor":"gray","steps":[{"range":[0,4],"color":"#90EE90"},{"range":[4,8],"color":"#FFD700"},{"range":[8,12],"color":"#FF6B6B"},{"range":[12,16],"color":"#9370DB"}],"threshold":{"line":{"color":"red","width":3},"thickness":0.75,"value":1}},"type":"indicator","frame":null},{"mode":"gauge+number","value":8,"title":{"text":"Dr. Michael Chen","font":{"size":16}},"number":{"suffix":" / 16","font":{"size":14}},"gauge":{"axis":{"range":[0,16],"tickwidth":1,"tickcolor":"darkgray","tickmode":"linear","tick0":0,"dtick":4},"bar":{"color":"black","thickness":0.25},"bgcolor":"white","borderwidth":2,"bordercolor":"gray","steps":[{"range":[0,4],"color":"#90EE90"},{"range":[4,8],"color":"#FFD700"},{"range":[8,12],"color":"#FF6B6B"},{"range":[12,16],"color":"#9370DB"}],"threshold":{"line":{"color":"red","width":3},"thickness":0.75,"value":8}},"type":"indicator","frame":null},{"mode":"gauge+number","value":0,"title":{"text":"Dr. Emily Rodriguez","font":{"size":16}},"number":{"suffix":" / 16","font":{"size":14}},"gauge":{"axis":{"range":[0,16],"tickwidth":1,"tickcolor":"darkgray","tickmode":"linear","tick0":0,"dtick":4},"bar":{"color":"black","thickness":0.25},"bgcolor":"white","borderwidth":2,"bordercolor":"gray","steps":[{"range":[0,4],"color":"#90EE90"},{"range":[4,8],"color":"#FFD700"},{"range":[8,12],"color":"#FF6B6B"},{"range":[12,16],"color":"#9370DB"}],"threshold":{"line":{"color":"red","width":3},"thickness":0.75,"value":0}},"type":"indicator","frame":null},{"mode":"gauge+number","value":1,"title":{"text":"Dr. James Wilson","font":{"size":16}},"number":{"suffix":" / 16","font":{"size":14}},"gauge":{"axis":{"range":[0,16],"tickwidth":1,"tickcolor":"darkgray","tickmode":"linear","tick0":0,"dtick":4},"bar":{"color":"black","thickness":0.25},"bgcolor":"white","borderwidth":2,"bordercolor":"gray","steps":[{"range":[0,4],"color":"#90EE90"},{"range":[4,8],"color":"#FFD700"},{"range":[8,12],"color":"#FF6B6B"},{"range":[12,16],"color":"#9370DB"}],"threshold":{"line":{"color":"red","width":3},"thickness":0.75,"value":1}},"type":"indicator","frame":null},{"mode":"gauge+number","value":11,"title":{"text":"Dr. Lisa Patel","font":{"size":16}},"number":{"suffix":" / 16","font":{"size":14}},"gauge":{"axis":{"range":[0,16],"tickwidth":1,"tickcolor":"darkgray","tickmode":"linear","tick0":0,"dtick":4},"bar":{"color":"black","thickness":0.25},"bgcolor":"white","borderwidth":2,"bordercolor":"gray","steps":[{"range":[0,4],"color":"#90EE90"},{"range":[4,8],"color":"#FFD700"},{"range":[8,12],"color":"#FF6B6B"},{"range":[12,16],"color":"#9370DB"}],"threshold":{"line":{"color":"red","width":3},"thickness":0.75,"value":11}},"type":"indicator","frame":null}],"layout":{"NA":{"anchor":[],"domain":[0.71666666666666679,1]},"NA2":{"anchor":[],"domain":[0.71666666666666679,1]},"NA3":{"anchor":[],"domain":[0.38333333333333336,0.6166666666666667]},"NA4":{"anchor":[],"domain":[0.38333333333333336,0.6166666666666667]},"NA5":{"anchor":[],"domain":[0,0.28333333333333338]},"height":250,"margin":{"b":10,"l":10,"t":60,"r":10},"hovermode":"closest","showlegend":true},"attrs":{"2bda1e3740aa":{"mode":"gauge+number","value":1,"title":{"text":"Dr. Sarah Johnson","font":{"size":16}},"number":{"suffix":" / 16","font":{"size":14}},"gauge":{"axis":{"range":[0,16],"tickwidth":1,"tickcolor":"darkgray","tickmode":"linear","tick0":0,"dtick":4},"bar":{"color":"black","thickness":0.25},"bgcolor":"white","borderwidth":2,"bordercolor":"gray","steps":[{"range":[0,4],"color":"#90EE90"},{"range":[4,8],"color":"#FFD700"},{"range":[8,12],"color":"#FF6B6B"},{"range":[12,16],"color":"#9370DB"}],"threshold":{"line":{"color":"red","width":3},"thickness":0.75,"value":1}},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"indicator"},"2bda3d766865":{"mode":"gauge+number","value":8,"title":{"text":"Dr. Michael Chen","font":{"size":16}},"number":{"suffix":" / 16","font":{"size":14}},"gauge":{"axis":{"range":[0,16],"tickwidth":1,"tickcolor":"darkgray","tickmode":"linear","tick0":0,"dtick":4},"bar":{"color":"black","thickness":0.25},"bgcolor":"white","borderwidth":2,"bordercolor":"gray","steps":[{"range":[0,4],"color":"#90EE90"},{"range":[4,8],"color":"#FFD700"},{"range":[8,12],"color":"#FF6B6B"},{"range":[12,16],"color":"#9370DB"}],"threshold":{"line":{"color":"red","width":3},"thickness":0.75,"value":8}},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"indicator"},"2bda28bfde69":{"mode":"gauge+number","value":0,"title":{"text":"Dr. Emily Rodriguez","font":{"size":16}},"number":{"suffix":" / 16","font":{"size":14}},"gauge":{"axis":{"range":[0,16],"tickwidth":1,"tickcolor":"darkgray","tickmode":"linear","tick0":0,"dtick":4},"bar":{"color":"black","thickness":0.25},"bgcolor":"white","borderwidth":2,"bordercolor":"gray","steps":[{"range":[0,4],"color":"#90EE90"},{"range":[4,8],"color":"#FFD700"},{"range":[8,12],"color":"#FF6B6B"},{"range":[12,16],"color":"#9370DB"}],"threshold":{"line":{"color":"red","width":3},"thickness":0.75,"value":0}},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"indicator"},"2bda4ca2d465":{"mode":"gauge+number","value":1,"title":{"text":"Dr. James Wilson","font":{"size":16}},"number":{"suffix":" / 16","font":{"size":14}},"gauge":{"axis":{"range":[0,16],"tickwidth":1,"tickcolor":"darkgray","tickmode":"linear","tick0":0,"dtick":4},"bar":{"color":"black","thickness":0.25},"bgcolor":"white","borderwidth":2,"bordercolor":"gray","steps":[{"range":[0,4],"color":"#90EE90"},{"range":[4,8],"color":"#FFD700"},{"range":[8,12],"color":"#FF6B6B"},{"range":[12,16],"color":"#9370DB"}],"threshold":{"line":{"color":"red","width":3},"thickness":0.75,"value":1}},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"indicator"},"2bda56265a31":{"mode":"gauge+number","value":11,"title":{"text":"Dr. Lisa Patel","font":{"size":16}},"number":{"suffix":" / 16","font":{"size":14}},"gauge":{"axis":{"range":[0,16],"tickwidth":1,"tickcolor":"darkgray","tickmode":"linear","tick0":0,"dtick":4},"bar":{"color":"black","thickness":0.25},"bgcolor":"white","borderwidth":2,"bordercolor":"gray","steps":[{"range":[0,4],"color":"#90EE90"},{"range":[4,8],"color":"#FFD700"},{"range":[8,12],"color":"#FF6B6B"},{"range":[12,16],"color":"#9370DB"}],"threshold":{"line":{"color":"red","width":3},"thickness":0.75,"value":11}},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"indicator"}},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"subplot":true,"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<div id="htmlwidget-a9bc9afc2469d442a035" style="width:100%;height:169px;" class="plotly html-widget"></div>
+<script type="application/json" data-for="htmlwidget-a9bc9afc2469d442a035">{"x":{"data":[{"mode":"gauge+number","value":1,"title":{"text":"Dr. Sarah Johnson","font":{"size":16}},"number":{"suffix":" / 16","font":{"size":14}},"gauge":{"axis":{"range":[0,16],"tickwidth":1,"tickcolor":"darkgray","tickmode":"linear","tick0":0,"dtick":4},"bar":{"color":"black","thickness":0.25},"bgcolor":"white","borderwidth":2,"bordercolor":"gray","steps":[{"range":[0,4],"color":"#90EE90"},{"range":[4,8],"color":"#FFD700"},{"range":[8,12],"color":"#FF6B6B"},{"range":[12,16],"color":"#9370DB"}],"threshold":{"line":{"color":"red","width":3},"thickness":0.75,"value":1}},"type":"indicator","frame":null},{"mode":"gauge+number","value":8,"title":{"text":"Dr. Michael Chen","font":{"size":16}},"number":{"suffix":" / 16","font":{"size":14}},"gauge":{"axis":{"range":[0,16],"tickwidth":1,"tickcolor":"darkgray","tickmode":"linear","tick0":0,"dtick":4},"bar":{"color":"black","thickness":0.25},"bgcolor":"white","borderwidth":2,"bordercolor":"gray","steps":[{"range":[0,4],"color":"#90EE90"},{"range":[4,8],"color":"#FFD700"},{"range":[8,12],"color":"#FF6B6B"},{"range":[12,16],"color":"#9370DB"}],"threshold":{"line":{"color":"red","width":3},"thickness":0.75,"value":8}},"type":"indicator","frame":null},{"mode":"gauge+number","value":0,"title":{"text":"Dr. Emily Rodriguez","font":{"size":16}},"number":{"suffix":" / 16","font":{"size":14}},"gauge":{"axis":{"range":[0,16],"tickwidth":1,"tickcolor":"darkgray","tickmode":"linear","tick0":0,"dtick":4},"bar":{"color":"black","thickness":0.25},"bgcolor":"white","borderwidth":2,"bordercolor":"gray","steps":[{"range":[0,4],"color":"#90EE90"},{"range":[4,8],"color":"#FFD700"},{"range":[8,12],"color":"#FF6B6B"},{"range":[12,16],"color":"#9370DB"}],"threshold":{"line":{"color":"red","width":3},"thickness":0.75,"value":0}},"type":"indicator","frame":null},{"mode":"gauge+number","value":1,"title":{"text":"Dr. James Wilson","font":{"size":16}},"number":{"suffix":" / 16","font":{"size":14}},"gauge":{"axis":{"range":[0,16],"tickwidth":1,"tickcolor":"darkgray","tickmode":"linear","tick0":0,"dtick":4},"bar":{"color":"black","thickness":0.25},"bgcolor":"white","borderwidth":2,"bordercolor":"gray","steps":[{"range":[0,4],"color":"#90EE90"},{"range":[4,8],"color":"#FFD700"},{"range":[8,12],"color":"#FF6B6B"},{"range":[12,16],"color":"#9370DB"}],"threshold":{"line":{"color":"red","width":3},"thickness":0.75,"value":1}},"type":"indicator","frame":null},{"mode":"gauge+number","value":11,"title":{"text":"Dr. Lisa Patel","font":{"size":16}},"number":{"suffix":" / 16","font":{"size":14}},"gauge":{"axis":{"range":[0,16],"tickwidth":1,"tickcolor":"darkgray","tickmode":"linear","tick0":0,"dtick":4},"bar":{"color":"black","thickness":0.25},"bgcolor":"white","borderwidth":2,"bordercolor":"gray","steps":[{"range":[0,4],"color":"#90EE90"},{"range":[4,8],"color":"#FFD700"},{"range":[8,12],"color":"#FF6B6B"},{"range":[12,16],"color":"#9370DB"}],"threshold":{"line":{"color":"red","width":3},"thickness":0.75,"value":11}},"type":"indicator","frame":null}],"layout":{"NA":{"anchor":[],"domain":[0.71666666666666679,1]},"NA2":{"anchor":[],"domain":[0.71666666666666679,1]},"NA3":{"anchor":[],"domain":[0.38333333333333336,0.6166666666666667]},"NA4":{"anchor":[],"domain":[0.38333333333333336,0.6166666666666667]},"NA5":{"anchor":[],"domain":[0,0.28333333333333338]},"height":250,"margin":{"b":10,"l":10,"t":60,"r":10},"hovermode":"closest","showlegend":true},"attrs":{"37dd30bccd9e":{"mode":"gauge+number","value":1,"title":{"text":"Dr. Sarah Johnson","font":{"size":16}},"number":{"suffix":" / 16","font":{"size":14}},"gauge":{"axis":{"range":[0,16],"tickwidth":1,"tickcolor":"darkgray","tickmode":"linear","tick0":0,"dtick":4},"bar":{"color":"black","thickness":0.25},"bgcolor":"white","borderwidth":2,"bordercolor":"gray","steps":[{"range":[0,4],"color":"#90EE90"},{"range":[4,8],"color":"#FFD700"},{"range":[8,12],"color":"#FF6B6B"},{"range":[12,16],"color":"#9370DB"}],"threshold":{"line":{"color":"red","width":3},"thickness":0.75,"value":1}},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"indicator"},"37dd3b5f5911":{"mode":"gauge+number","value":8,"title":{"text":"Dr. Michael Chen","font":{"size":16}},"number":{"suffix":" / 16","font":{"size":14}},"gauge":{"axis":{"range":[0,16],"tickwidth":1,"tickcolor":"darkgray","tickmode":"linear","tick0":0,"dtick":4},"bar":{"color":"black","thickness":0.25},"bgcolor":"white","borderwidth":2,"bordercolor":"gray","steps":[{"range":[0,4],"color":"#90EE90"},{"range":[4,8],"color":"#FFD700"},{"range":[8,12],"color":"#FF6B6B"},{"range":[12,16],"color":"#9370DB"}],"threshold":{"line":{"color":"red","width":3},"thickness":0.75,"value":8}},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"indicator"},"37dd70d0898a":{"mode":"gauge+number","value":0,"title":{"text":"Dr. Emily Rodriguez","font":{"size":16}},"number":{"suffix":" / 16","font":{"size":14}},"gauge":{"axis":{"range":[0,16],"tickwidth":1,"tickcolor":"darkgray","tickmode":"linear","tick0":0,"dtick":4},"bar":{"color":"black","thickness":0.25},"bgcolor":"white","borderwidth":2,"bordercolor":"gray","steps":[{"range":[0,4],"color":"#90EE90"},{"range":[4,8],"color":"#FFD700"},{"range":[8,12],"color":"#FF6B6B"},{"range":[12,16],"color":"#9370DB"}],"threshold":{"line":{"color":"red","width":3},"thickness":0.75,"value":0}},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"indicator"},"37ddaf5fce3":{"mode":"gauge+number","value":1,"title":{"text":"Dr. James Wilson","font":{"size":16}},"number":{"suffix":" / 16","font":{"size":14}},"gauge":{"axis":{"range":[0,16],"tickwidth":1,"tickcolor":"darkgray","tickmode":"linear","tick0":0,"dtick":4},"bar":{"color":"black","thickness":0.25},"bgcolor":"white","borderwidth":2,"bordercolor":"gray","steps":[{"range":[0,4],"color":"#90EE90"},{"range":[4,8],"color":"#FFD700"},{"range":[8,12],"color":"#FF6B6B"},{"range":[12,16],"color":"#9370DB"}],"threshold":{"line":{"color":"red","width":3},"thickness":0.75,"value":1}},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"indicator"},"37dd1bada0b4":{"mode":"gauge+number","value":11,"title":{"text":"Dr. Lisa Patel","font":{"size":16}},"number":{"suffix":" / 16","font":{"size":14}},"gauge":{"axis":{"range":[0,16],"tickwidth":1,"tickcolor":"darkgray","tickmode":"linear","tick0":0,"dtick":4},"bar":{"color":"black","thickness":0.25},"bgcolor":"white","borderwidth":2,"bordercolor":"gray","steps":[{"range":[0,4],"color":"#90EE90"},{"range":[4,8],"color":"#FFD700"},{"range":[8,12],"color":"#FF6B6B"},{"range":[12,16],"color":"#9370DB"}],"threshold":{"line":{"color":"red","width":3},"thickness":0.75,"value":11}},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"indicator"}},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"subplot":true,"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
 </div>
 </div>
 <hr>
@@ -252,8 +217,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h2 class="anchored" data-anchor-id="detailed-pi-comparison">Detailed PI Comparison</h2>
 <div class="cell">
 <div class="cell-output-display">
-<div class="datatables html-widget html-fill-item" id="htmlwidget-4b0e517a906e00f547c0" style="width:100%;height:auto;"></div>
-<script type="application/json" data-for="htmlwidget-4b0e517a906e00f547c0">{"x":{"filter":"none","vertical":false,"data":[["Dr. Sarah Johnson","Dr. Michael Chen","Dr. Emily Rodriguez","Dr. James Wilson","Dr. Lisa Patel"],[1,8,0,1,11],["Green","Yellow","Green","Green","Red"],[true,false,true,true,true],[true,false,true,true,false],[true,true,true,true,false],[false,false,true,true,false],[65,45,85,55,40],[70,55,90,48,60],[1,3,0,2,4],[2,4,0,1,3],[0,2,0,1,3]],"container":"<table class=\"cell-border stripe compact\">\n  <thead>\n    <tr>\n      <th>PI Name<\/th>\n      <th>Position<\/th>\n      <th>Zone<\/th>\n      <th>Getting Started<\/th>\n      <th>Home Program<\/th>\n      <th>Met PO<\/th>\n      <th>Project Overview<\/th>\n      <th>Edu Plan %<\/th>\n      <th>BI Plan %<\/th>\n      <th>Workshops Missed<\/th>\n      <th>Deadlines Missed<\/th>\n      <th>Meetings Missed<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":20,"dom":"Bfrtip","scrollX":true,"columnDefs":[{"className":"dt-center","targets":[1,2,3,4,5,6,7,8,9,10,11]},{"name":"pi_name","targets":0},{"name":"meter_position","targets":1},{"name":"status_zone","targets":2},{"name":"completed_getting_started","targets":3},{"name":"has_home_program","targets":4},{"name":"met_with_po","targets":5},{"name":"project_overview_complete","targets":6},{"name":"edu_plan_score","targets":7},{"name":"bi_plan_score","targets":8},{"name":"workshops_missed","targets":9},{"name":"deadlines_missed","targets":10},{"name":"meetings_missed","targets":11}],"order":[],"autoWidth":false,"orderClasses":false,"lengthMenu":[10,20,25,50,100],"rowCallback":"function(row, data, displayNum, displayIndex, dataIndex) {\nvar value=data[2]; $(this.api().cell(row, 2).node()).css({'font-weight':'bold','background-color':value == \"Green\" ? \"#90EE90\" : value == \"Yellow\" ? \"#FFD700\" : value == \"Red\" ? \"#FF6B6B\" : value == \"Purple\" ? \"#9370DB\" : null});\nvar value=data[1]; $(this.api().cell(row, 1).node()).css({'font-weight':'bold','background-color':isNaN(parseFloat(value)) ? '' : value <= 4 ? \"#90EE90\" : value <= 8 ? \"#FFD700\" : value <= 12 ? \"#FF6B6B\" : \"#9370DB\"});\nvar value=data[3]; $(this.api().cell(row, 3).node()).css({'font-weight':'bold','color':value == true ? \"green\" : value == false ? \"red\" : null});\nvar value=data[4]; $(this.api().cell(row, 4).node()).css({'font-weight':'bold','color':value == true ? \"green\" : value == false ? \"red\" : null});\nvar value=data[5]; $(this.api().cell(row, 5).node()).css({'font-weight':'bold','color':value == true ? \"green\" : value == false ? \"red\" : null});\nvar value=data[6]; $(this.api().cell(row, 6).node()).css({'font-weight':'bold','color':value == true ? \"green\" : value == false ? \"red\" : null});\nvar value=data[7]; $(this.api().cell(row, 7).node()).css({'background-color':isNaN(parseFloat(value)) ? '' : value <= 50 ? \"#ffcccc\" : value <= 75 ? \"#fff3cd\" : \"#d4edda\"});\nvar value=data[8]; $(this.api().cell(row, 8).node()).css({'background-color':isNaN(parseFloat(value)) ? '' : value <= 50 ? \"#ffcccc\" : value <= 75 ? \"#fff3cd\" : \"#d4edda\"});\n}"}},"evals":["options.rowCallback"],"jsHooks":[]}</script>
+<div class="datatables html-widget html-fill-item" id="htmlwidget-a7ff1908ad1ba5e4e11e" style="width:100%;height:auto;"></div>
+<script type="application/json" data-for="htmlwidget-a7ff1908ad1ba5e4e11e">{"x":{"filter":"none","vertical":false,"data":[["Dr. Sarah Johnson","Dr. Michael Chen","Dr. Emily Rodriguez","Dr. James Wilson","Dr. Lisa Patel"],[1,8,0,1,11],["Green","Yellow","Green","Green","Red"],[true,false,true,true,true],[true,false,true,true,false],[true,true,true,true,false],[false,false,true,true,false],[65,45,85,55,40],[70,55,90,48,60],[1,3,0,2,4],[2,4,0,1,3],[0,2,0,1,3]],"container":"<table class=\"cell-border stripe compact\">\n  <thead>\n    <tr>\n      <th>PI Name<\/th>\n      <th>Position<\/th>\n      <th>Zone<\/th>\n      <th>Getting Started<\/th>\n      <th>Home Program<\/th>\n      <th>Met PO<\/th>\n      <th>Project Overview<\/th>\n      <th>Edu Plan %<\/th>\n      <th>BI Plan %<\/th>\n      <th>Workshops Missed<\/th>\n      <th>Deadlines Missed<\/th>\n      <th>Meetings Missed<\/th>\n    <\/tr>\n  <\/thead>\n<\/table>","options":{"pageLength":20,"dom":"Bfrtip","scrollX":true,"columnDefs":[{"className":"dt-center","targets":[1,2,3,4,5,6,7,8,9,10,11]},{"name":"pi_name","targets":0},{"name":"meter_position","targets":1},{"name":"status_zone","targets":2},{"name":"completed_getting_started","targets":3},{"name":"has_home_program","targets":4},{"name":"met_with_po","targets":5},{"name":"project_overview_complete","targets":6},{"name":"edu_plan_score","targets":7},{"name":"bi_plan_score","targets":8},{"name":"workshops_missed","targets":9},{"name":"deadlines_missed","targets":10},{"name":"meetings_missed","targets":11}],"order":[],"autoWidth":false,"orderClasses":false,"lengthMenu":[10,20,25,50,100],"rowCallback":"function(row, data, displayNum, displayIndex, dataIndex) {\nvar value=data[2]; $(this.api().cell(row, 2).node()).css({'font-weight':'bold','background-color':value == \"Green\" ? \"#90EE90\" : value == \"Yellow\" ? \"#FFD700\" : value == \"Red\" ? \"#FF6B6B\" : value == \"Purple\" ? \"#9370DB\" : null});\nvar value=data[1]; $(this.api().cell(row, 1).node()).css({'font-weight':'bold','background-color':isNaN(parseFloat(value)) ? '' : value <= 4 ? \"#90EE90\" : value <= 8 ? \"#FFD700\" : value <= 12 ? \"#FF6B6B\" : \"#9370DB\"});\nvar value=data[3]; $(this.api().cell(row, 3).node()).css({'font-weight':'bold','color':value == true ? \"green\" : value == false ? \"red\" : null});\nvar value=data[4]; $(this.api().cell(row, 4).node()).css({'font-weight':'bold','color':value == true ? \"green\" : value == false ? \"red\" : null});\nvar value=data[5]; $(this.api().cell(row, 5).node()).css({'font-weight':'bold','color':value == true ? \"green\" : value == false ? \"red\" : null});\nvar value=data[6]; $(this.api().cell(row, 6).node()).css({'font-weight':'bold','color':value == true ? \"green\" : value == false ? \"red\" : null});\nvar value=data[7]; $(this.api().cell(row, 7).node()).css({'background-color':isNaN(parseFloat(value)) ? '' : value <= 50 ? \"#ffcccc\" : value <= 75 ? \"#fff3cd\" : \"#d4edda\"});\nvar value=data[8]; $(this.api().cell(row, 8).node()).css({'background-color':isNaN(parseFloat(value)) ? '' : value <= 50 ? \"#ffcccc\" : value <= 75 ? \"#fff3cd\" : \"#d4edda\"});\n}"}},"evals":["options.rowCallback"],"jsHooks":[]}</script>
 </div>
 </div>
 <hr>
@@ -262,8 +227,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <h2 class="anchored" data-anchor-id="zone-distribution">Zone Distribution</h2>
 <div class="cell">
 <div class="cell-output-display">
-<div class="plotly html-widget html-fill-item" id="htmlwidget-869b8919d96baa491dd5" style="width:100%;height:325px;"></div>
-<script type="application/json" data-for="htmlwidget-869b8919d96baa491dd5">{"x":{"visdat":{"2bda1f39a9fd":["function () ","plotlyVisDat"]},"cur_data":"2bda1f39a9fd","attrs":{"2bda1f39a9fd":{"x":{},"y":{},"marker":{"color":["#90EE90","#FFD700","#FF6B6B"]},"text":{},"textposition":"outside","hoverinfo":"text","hovertext":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"title":"PIs by Status Zone","xaxis":{"domain":[0,1],"automargin":true,"title":"Status Zone","categoryorder":"array","categoryarray":["Green","Yellow","Red","Purple"],"type":"category"},"yaxis":{"domain":[0,1],"automargin":true,"title":"Number of PIs"},"showlegend":false,"hovermode":"closest"},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":["Green","Yellow","Red"],"y":[3,1,1],"marker":{"color":["#90EE90","#FFD700","#FF6B6B"],"line":{"color":"rgba(31,119,180,1)"}},"text":[3,1,1],"textposition":["outside","outside","outside"],"hoverinfo":["text","text","text"],"hovertext":["Green Zone<br>3 PIs","Yellow Zone<br>1 PIs","Red Zone<br>1 PIs"],"type":"bar","error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<div class="plotly html-widget html-fill-item" id="htmlwidget-12ce5f9e093493b6b2f6" style="width:100%;height:325px;"></div>
+<script type="application/json" data-for="htmlwidget-12ce5f9e093493b6b2f6">{"x":{"visdat":{"37dd4d3f44ed":["function () ","plotlyVisDat"]},"cur_data":"37dd4d3f44ed","attrs":{"37dd4d3f44ed":{"x":{},"y":{},"marker":{"color":["#90EE90","#FFD700","#FF6B6B"]},"text":{},"textposition":"outside","hoverinfo":"text","hovertext":{},"alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"title":"PIs by Status Zone","xaxis":{"domain":[0,1],"automargin":true,"title":"Status Zone","categoryorder":"array","categoryarray":["Green","Yellow","Red","Purple"],"type":"category"},"yaxis":{"domain":[0,1],"automargin":true,"title":"Number of PIs"},"showlegend":false,"hovermode":"closest"},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":["Green","Yellow","Red"],"y":[3,1,1],"marker":{"color":["#90EE90","#FFD700","#FF6B6B"],"line":{"color":"rgba(31,119,180,1)"}},"text":[3,1,1],"textposition":["outside","outside","outside"],"hoverinfo":["text","text","text"],"hovertext":["Green Zone<br>3 PIs","Yellow Zone<br>1 PIs","Red Zone<br>1 PIs"],"type":"bar","error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
 </div>
 </div>
 <hr>
@@ -339,8 +304,8 @@ Warning
 <h3 class="anchored" data-anchor-id="rubric-score-distribution">Rubric Score Distribution</h3>
 <div class="cell">
 <div class="cell-output-display">
-<div class="plotly html-widget html-fill-item" id="htmlwidget-db313faaabade13fee3f" style="width:100%;height:325px;"></div>
-<script type="application/json" data-for="htmlwidget-db313faaabade13fee3f">{"x":{"visdat":{"2bda165ad289":["function () ","plotlyVisDat"]},"cur_data":"2bda165ad289","attrs":{"2bda165ad289":{"x":{},"y":{},"marker":{"color":{}},"hoverinfo":"text","hovertext":{},"name":"Education Plan","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"},"2bda165ad289.1":{"x":{},"y":{},"marker":{"color":{}},"hoverinfo":"text","hovertext":{},"name":"BI Plan","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar","inherit":true}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"title":"Rubric Scores by PI","xaxis":{"domain":[0,1],"automargin":true,"title":"PI Name","type":"category","categoryorder":"array","categoryarray":["Dr. Emily Rodriguez","Dr. James Wilson","Dr. Lisa Patel","Dr. Michael Chen","Dr. Sarah Johnson"]},"yaxis":{"domain":[0,1],"automargin":true,"title":"Score (%)","range":[0,100]},"barmode":"group","hovermode":"x unified","shapes":[{"type":"line","x0":-0.5,"x1":4.5,"y0":50,"y1":50,"line":{"color":"red","dash":"dash","width":2}},{"type":"line","x0":-0.5,"x1":4.5,"y0":75,"y1":75,"line":{"color":"orange","dash":"dash","width":2}}],"annotations":[{"x":4,"y":50,"text":"Edu Plan Threshold (50%)","showarrow":false,"xanchor":"left","yanchor":"bottom"},{"x":4,"y":75,"text":"BI Plan Threshold (75%)","showarrow":false,"xanchor":"left","yanchor":"bottom"}],"showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":["Dr. Sarah Johnson","Dr. Michael Chen","Dr. Emily Rodriguez","Dr. James Wilson","Dr. Lisa Patel"],"y":[65,45,85,55,40],"marker":{"color":["#90EE90","#FF6B6B","#90EE90","#90EE90","#FF6B6B"],"line":{"color":"rgba(31,119,180,1)"}},"hoverinfo":["text","text","text","text","text"],"hovertext":["Dr. Sarah Johnson<br>Education Plan: 65%","Dr. Michael Chen<br>Education Plan: 45%","Dr. Emily Rodriguez<br>Education Plan: 85%","Dr. James Wilson<br>Education Plan: 55%","Dr. Lisa Patel<br>Education Plan: 40%"],"name":"Education Plan","type":"bar","error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["Dr. Sarah Johnson","Dr. Michael Chen","Dr. Emily Rodriguez","Dr. James Wilson","Dr. Lisa Patel"],"y":[70,55,90,48,60],"marker":{"color":["#FFD700","#FFD700","#90EE90","#FF6B6B","#FFD700"],"line":{"color":"rgba(255,127,14,1)"}},"hoverinfo":["text","text","text","text","text"],"hovertext":["Dr. Sarah Johnson<br>BI Plan: 70%","Dr. Michael Chen<br>BI Plan: 55%","Dr. Emily Rodriguez<br>BI Plan: 90%","Dr. James Wilson<br>BI Plan: 48%","Dr. Lisa Patel<br>BI Plan: 60%"],"name":"BI Plan","type":"bar","error_y":{"color":"rgba(255,127,14,1)"},"error_x":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
+<div class="plotly html-widget html-fill-item" id="htmlwidget-aa3cd42593107aa28f9d" style="width:100%;height:325px;"></div>
+<script type="application/json" data-for="htmlwidget-aa3cd42593107aa28f9d">{"x":{"visdat":{"37dd2fe0efe0":["function () ","plotlyVisDat"]},"cur_data":"37dd2fe0efe0","attrs":{"37dd2fe0efe0":{"x":{},"y":{},"marker":{"color":{}},"hoverinfo":"text","hovertext":{},"name":"Education Plan","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar"},"37dd2fe0efe0.1":{"x":{},"y":{},"marker":{"color":{}},"hoverinfo":"text","hovertext":{},"name":"BI Plan","alpha_stroke":1,"sizes":[10,100],"spans":[1,20],"type":"bar","inherit":true}},"layout":{"margin":{"b":40,"l":60,"t":25,"r":10},"title":"Rubric Scores by PI","xaxis":{"domain":[0,1],"automargin":true,"title":"PI Name","type":"category","categoryorder":"array","categoryarray":["Dr. Emily Rodriguez","Dr. James Wilson","Dr. Lisa Patel","Dr. Michael Chen","Dr. Sarah Johnson"]},"yaxis":{"domain":[0,1],"automargin":true,"title":"Score (%)","range":[0,100]},"barmode":"group","hovermode":"x unified","shapes":[{"type":"line","x0":-0.5,"x1":4.5,"y0":50,"y1":50,"line":{"color":"red","dash":"dash","width":2}},{"type":"line","x0":-0.5,"x1":4.5,"y0":75,"y1":75,"line":{"color":"orange","dash":"dash","width":2}}],"annotations":[{"x":4,"y":50,"text":"Edu Plan Threshold (50%)","showarrow":false,"xanchor":"left","yanchor":"bottom"},{"x":4,"y":75,"text":"BI Plan Threshold (75%)","showarrow":false,"xanchor":"left","yanchor":"bottom"}],"showlegend":true},"source":"A","config":{"modeBarButtonsToAdd":["hoverclosest","hovercompare"],"showSendToCloud":false},"data":[{"x":["Dr. Sarah Johnson","Dr. Michael Chen","Dr. Emily Rodriguez","Dr. James Wilson","Dr. Lisa Patel"],"y":[65,45,85,55,40],"marker":{"color":["#90EE90","#FF6B6B","#90EE90","#90EE90","#FF6B6B"],"line":{"color":"rgba(31,119,180,1)"}},"hoverinfo":["text","text","text","text","text"],"hovertext":["Dr. Sarah Johnson<br>Education Plan: 65%","Dr. Michael Chen<br>Education Plan: 45%","Dr. Emily Rodriguez<br>Education Plan: 85%","Dr. James Wilson<br>Education Plan: 55%","Dr. Lisa Patel<br>Education Plan: 40%"],"name":"Education Plan","type":"bar","error_y":{"color":"rgba(31,119,180,1)"},"error_x":{"color":"rgba(31,119,180,1)"},"xaxis":"x","yaxis":"y","frame":null},{"x":["Dr. Sarah Johnson","Dr. Michael Chen","Dr. Emily Rodriguez","Dr. James Wilson","Dr. Lisa Patel"],"y":[70,55,90,48,60],"marker":{"color":["#FFD700","#FFD700","#90EE90","#FF6B6B","#FFD700"],"line":{"color":"rgba(255,127,14,1)"}},"hoverinfo":["text","text","text","text","text"],"hovertext":["Dr. Sarah Johnson<br>BI Plan: 70%","Dr. Michael Chen<br>BI Plan: 55%","Dr. Emily Rodriguez<br>BI Plan: 90%","Dr. James Wilson<br>BI Plan: 48%","Dr. Lisa Patel<br>BI Plan: 60%"],"name":"BI Plan","type":"bar","error_y":{"color":"rgba(255,127,14,1)"},"error_x":{"color":"rgba(255,127,14,1)"},"xaxis":"x","yaxis":"y","frame":null}],"highlight":{"on":"plotly_click","persistent":false,"dynamic":false,"selectize":false,"opacityDim":0.20000000000000001,"selected":{"opacity":1},"debounce":0},"shinyEvents":["plotly_hover","plotly_click","plotly_selected","plotly_relayout","plotly_brushed","plotly_brushing","plotly_clickannotation","plotly_doubleclick","plotly_deselect","plotly_afterplot","plotly_sunburstclick"],"base_url":"https://plot.ly"},"evals":[],"jsHooks":[]}</script>
 </div>
 </div>
 <hr>
@@ -472,8 +437,6 @@ Warning
 <p><em>For detailed analysis of individual PIs, use the <a href="pi-detail.html">PI Detail</a> page.</em></p>
 
 
-<!-- -->
-
 </section>
 </section>
 
@@ -547,57 +510,6 @@ Warning
         container: window.document.getElementById('quarto-embedded-source-code-modal')
       });
       clipboardModal.on('success', onCopySuccess);
-    }
-    const viewSource = window.document.getElementById('quarto-view-source') ||
-                       window.document.getElementById('quarto-code-tools-source');
-    if (viewSource) {
-      const sourceUrl = viewSource.getAttribute("data-quarto-source-url");
-      viewSource.addEventListener("click", function(e) {
-        if (sourceUrl) {
-          // rstudio viewer pane
-          if (/\bcapabilities=\b/.test(window.location)) {
-            window.open(sourceUrl);
-          } else {
-            window.location.href = sourceUrl;
-          }
-        } else {
-          const modal = new bootstrap.Modal(document.getElementById('quarto-embedded-source-code-modal'));
-          modal.show();
-        }
-        return false;
-      });
-    }
-    function toggleCodeHandler(show) {
-      return function(e) {
-        const detailsSrc = window.document.querySelectorAll(".cell > details > .sourceCode");
-        for (let i=0; i<detailsSrc.length; i++) {
-          const details = detailsSrc[i].parentElement;
-          if (show) {
-            details.open = true;
-          } else {
-            details.removeAttribute("open");
-          }
-        }
-        const cellCodeDivs = window.document.querySelectorAll(".cell > .sourceCode");
-        const fromCls = show ? "hidden" : "unhidden";
-        const toCls = show ? "unhidden" : "hidden";
-        for (let i=0; i<cellCodeDivs.length; i++) {
-          const codeDiv = cellCodeDivs[i];
-          if (codeDiv.classList.contains(fromCls)) {
-            codeDiv.classList.remove(fromCls);
-            codeDiv.classList.add(toCls);
-          } 
-        }
-        return false;
-      }
-    }
-    const hideAllCode = window.document.getElementById("quarto-hide-all-code");
-    if (hideAllCode) {
-      hideAllCode.addEventListener("click", toggleCodeHandler(false));
-    }
-    const showAllCode = window.document.getElementById("quarto-show-all-code");
-    if (showAllCode) {
-      showAllCode.addEventListener("click", toggleCodeHandler(true));
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
@@ -932,477 +844,7 @@ Warning
       }
     }
   });
-  </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
-<div class="sourceCode" id="cb2" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "Cohort Overview"</span></span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="an">subtitle:</span><span class="co"> "All Principal Investigators - Progress Summary"</span></span>
-<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="an">format:</span></span>
-<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="co">  html:</span></span>
-<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="co">    theme: cosmo</span></span>
-<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="co">    toc: true</span></span>
-<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="co">    toc-depth: 2</span></span>
-<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a><span class="co">    page-layout: full</span></span>
-<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a><span class="an">execute:</span></span>
-<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="co">  warning: false</span></span>
-<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a><span class="co">  message: false</span></span>
-<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a><span class="in">```{r setup, include=FALSE}</span></span>
-<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a><span class="co"># Load required libraries</span></span>
-<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span>
-<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(plotly)</span>
-<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(DT)</span>
-<span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(knitr)</span>
-<span id="cb2-21"><a href="#cb2-21" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-22"><a href="#cb2-22" aria-hidden="true" tabindex="-1"></a><span class="co"># Source custom functions</span></span>
-<span id="cb2-23"><a href="#cb2-23" aria-hidden="true" tabindex="-1"></a><span class="fu">source</span>(<span class="st">"R/meter_logic.R"</span>)</span>
-<span id="cb2-24"><a href="#cb2-24" aria-hidden="true" tabindex="-1"></a><span class="fu">source</span>(<span class="st">"R/meter_visual.R"</span>)</span>
-<span id="cb2-25"><a href="#cb2-25" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-26"><a href="#cb2-26" aria-hidden="true" tabindex="-1"></a><span class="co"># Load PI data</span></span>
-<span id="cb2-27"><a href="#cb2-27" aria-hidden="true" tabindex="-1"></a>pi_data <span class="ot">&lt;-</span> <span class="fu">read_csv</span>(<span class="st">"data/sample_pi_data.csv"</span>, <span class="at">show_col_types =</span> <span class="cn">FALSE</span>)</span>
-<span id="cb2-28"><a href="#cb2-28" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-29"><a href="#cb2-29" aria-hidden="true" tabindex="-1"></a><span class="co"># Calculate metrics for all PIs</span></span>
-<span id="cb2-30"><a href="#cb2-30" aria-hidden="true" tabindex="-1"></a>cohort_results <span class="ot">&lt;-</span> pi_data <span class="sc">%&gt;%</span></span>
-<span id="cb2-31"><a href="#cb2-31" aria-hidden="true" tabindex="-1"></a>  <span class="fu">rowwise</span>() <span class="sc">%&gt;%</span></span>
-<span id="cb2-32"><a href="#cb2-32" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
-<span id="cb2-33"><a href="#cb2-33" aria-hidden="true" tabindex="-1"></a>    <span class="at">meter_position =</span> <span class="fu">calculate_meter_position</span>(<span class="fu">cur_data</span>())<span class="sc">$</span>position,</span>
-<span id="cb2-34"><a href="#cb2-34" aria-hidden="true" tabindex="-1"></a>    <span class="at">meter_weight =</span> <span class="fu">calculate_meter_position</span>(<span class="fu">cur_data</span>())<span class="sc">$</span>weight,</span>
-<span id="cb2-35"><a href="#cb2-35" aria-hidden="true" tabindex="-1"></a>    <span class="at">status_zone =</span> <span class="fu">calculate_meter_position</span>(<span class="fu">cur_data</span>())<span class="sc">$</span>color_name</span>
-<span id="cb2-36"><a href="#cb2-36" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span></span>
-<span id="cb2-37"><a href="#cb2-37" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ungroup</span>()</span>
-<span id="cb2-38"><a href="#cb2-38" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb2-39"><a href="#cb2-39" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-40"><a href="#cb2-40" aria-hidden="true" tabindex="-1"></a><span class="fu">## Cohort Summary Statistics</span></span>
-<span id="cb2-41"><a href="#cb2-41" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-42"><a href="#cb2-42" aria-hidden="true" tabindex="-1"></a>**Total PIs:** <span class="in">`r nrow(pi_data)`</span>  </span>
-<span id="cb2-43"><a href="#cb2-43" aria-hidden="true" tabindex="-1"></a>**Date:** <span class="in">`r format(Sys.Date(), "%B %d, %Y")`</span></span>
-<span id="cb2-44"><a href="#cb2-44" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-45"><a href="#cb2-45" aria-hidden="true" tabindex="-1"></a><span class="in">```{r zone-statistics}</span></span>
-<span id="cb2-46"><a href="#cb2-46" aria-hidden="true" tabindex="-1"></a><span class="co">#| echo: false</span></span>
-<span id="cb2-47"><a href="#cb2-47" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-48"><a href="#cb2-48" aria-hidden="true" tabindex="-1"></a>zone_summary <span class="ot">&lt;-</span> cohort_results <span class="sc">%&gt;%</span></span>
-<span id="cb2-49"><a href="#cb2-49" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(status_zone) <span class="sc">%&gt;%</span></span>
-<span id="cb2-50"><a href="#cb2-50" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">factor</span>(status_zone, <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">"Green"</span>, <span class="st">"Yellow"</span>, <span class="st">"Red"</span>, <span class="st">"Purple"</span>)))</span>
-<span id="cb2-51"><a href="#cb2-51" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-52"><a href="#cb2-52" aria-hidden="true" tabindex="-1"></a><span class="fu">kable</span>(zone_summary,</span>
-<span id="cb2-53"><a href="#cb2-53" aria-hidden="true" tabindex="-1"></a>      <span class="at">col.names =</span> <span class="fu">c</span>(<span class="st">"Status Zone"</span>, <span class="st">"Number of PIs"</span>),</span>
-<span id="cb2-54"><a href="#cb2-54" aria-hidden="true" tabindex="-1"></a>      <span class="at">align =</span> <span class="fu">c</span>(<span class="st">"l"</span>, <span class="st">"c"</span>)) <span class="sc">%&gt;%</span></span>
-<span id="cb2-55"><a href="#cb2-55" aria-hidden="true" tabindex="-1"></a>  kableExtra<span class="sc">::</span><span class="fu">kable_styling</span>(<span class="at">bootstrap_options =</span> <span class="fu">c</span>(<span class="st">"striped"</span>, <span class="st">"hover"</span>))</span>
-<span id="cb2-56"><a href="#cb2-56" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb2-57"><a href="#cb2-57" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-58"><a href="#cb2-58" aria-hidden="true" tabindex="-1"></a>---</span>
-<span id="cb2-59"><a href="#cb2-59" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-60"><a href="#cb2-60" aria-hidden="true" tabindex="-1"></a><span class="fu">## All PIs - Meter Positions</span></span>
-<span id="cb2-61"><a href="#cb2-61" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-62"><a href="#cb2-62" aria-hidden="true" tabindex="-1"></a><span class="in">```{r all-meters}</span></span>
-<span id="cb2-63"><a href="#cb2-63" aria-hidden="true" tabindex="-1"></a><span class="co">#| echo: false</span></span>
-<span id="cb2-64"><a href="#cb2-64" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 12</span></span>
-<span id="cb2-65"><a href="#cb2-65" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 10</span></span>
-<span id="cb2-66"><a href="#cb2-66" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-67"><a href="#cb2-67" aria-hidden="true" tabindex="-1"></a><span class="co"># Create individual meters for each PI in a grid</span></span>
-<span id="cb2-68"><a href="#cb2-68" aria-hidden="true" tabindex="-1"></a>plots_list <span class="ot">&lt;-</span> <span class="fu">list</span>()</span>
-<span id="cb2-69"><a href="#cb2-69" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-70"><a href="#cb2-70" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> (i <span class="cf">in</span> <span class="fu">seq_len</span>(<span class="fu">nrow</span>(cohort_results))) {</span>
-<span id="cb2-71"><a href="#cb2-71" aria-hidden="true" tabindex="-1"></a>  pi <span class="ot">&lt;-</span> cohort_results[i, ]</span>
-<span id="cb2-72"><a href="#cb2-72" aria-hidden="true" tabindex="-1"></a>  </span>
-<span id="cb2-73"><a href="#cb2-73" aria-hidden="true" tabindex="-1"></a>  plots_list[[i]] <span class="ot">&lt;-</span> <span class="fu">plot_ly</span>(</span>
-<span id="cb2-74"><a href="#cb2-74" aria-hidden="true" tabindex="-1"></a>    <span class="at">type =</span> <span class="st">"indicator"</span>,</span>
-<span id="cb2-75"><a href="#cb2-75" aria-hidden="true" tabindex="-1"></a>    <span class="at">mode =</span> <span class="st">"gauge+number"</span>,</span>
-<span id="cb2-76"><a href="#cb2-76" aria-hidden="true" tabindex="-1"></a>    <span class="at">value =</span> pi<span class="sc">$</span>meter_position,</span>
-<span id="cb2-77"><a href="#cb2-77" aria-hidden="true" tabindex="-1"></a>    <span class="at">title =</span> <span class="fu">list</span>(<span class="at">text =</span> pi<span class="sc">$</span>pi_name, <span class="at">font =</span> <span class="fu">list</span>(<span class="at">size =</span> <span class="dv">16</span>)),</span>
-<span id="cb2-78"><a href="#cb2-78" aria-hidden="true" tabindex="-1"></a>    <span class="at">number =</span> <span class="fu">list</span>(<span class="at">suffix =</span> <span class="st">" / 16"</span>, <span class="at">font =</span> <span class="fu">list</span>(<span class="at">size =</span> <span class="dv">14</span>)),</span>
-<span id="cb2-79"><a href="#cb2-79" aria-hidden="true" tabindex="-1"></a>    <span class="at">gauge =</span> <span class="fu">list</span>(</span>
-<span id="cb2-80"><a href="#cb2-80" aria-hidden="true" tabindex="-1"></a>      <span class="at">axis =</span> <span class="fu">list</span>(</span>
-<span id="cb2-81"><a href="#cb2-81" aria-hidden="true" tabindex="-1"></a>        <span class="at">range =</span> <span class="fu">list</span>(<span class="dv">0</span>, <span class="dv">16</span>), </span>
-<span id="cb2-82"><a href="#cb2-82" aria-hidden="true" tabindex="-1"></a>        <span class="at">tickwidth =</span> <span class="dv">1</span>, </span>
-<span id="cb2-83"><a href="#cb2-83" aria-hidden="true" tabindex="-1"></a>        <span class="at">tickcolor =</span> <span class="st">"darkgray"</span>,</span>
-<span id="cb2-84"><a href="#cb2-84" aria-hidden="true" tabindex="-1"></a>        <span class="at">tickmode =</span> <span class="st">"linear"</span>,</span>
-<span id="cb2-85"><a href="#cb2-85" aria-hidden="true" tabindex="-1"></a>        <span class="at">tick0 =</span> <span class="dv">0</span>,</span>
-<span id="cb2-86"><a href="#cb2-86" aria-hidden="true" tabindex="-1"></a>        <span class="at">dtick =</span> <span class="dv">4</span></span>
-<span id="cb2-87"><a href="#cb2-87" aria-hidden="true" tabindex="-1"></a>      ),</span>
-<span id="cb2-88"><a href="#cb2-88" aria-hidden="true" tabindex="-1"></a>      <span class="at">bar =</span> <span class="fu">list</span>(<span class="at">color =</span> <span class="st">"black"</span>, <span class="at">thickness =</span> <span class="fl">0.25</span>),</span>
-<span id="cb2-89"><a href="#cb2-89" aria-hidden="true" tabindex="-1"></a>      <span class="at">bgcolor =</span> <span class="st">"white"</span>,</span>
-<span id="cb2-90"><a href="#cb2-90" aria-hidden="true" tabindex="-1"></a>      <span class="at">borderwidth =</span> <span class="dv">2</span>,</span>
-<span id="cb2-91"><a href="#cb2-91" aria-hidden="true" tabindex="-1"></a>      <span class="at">bordercolor =</span> <span class="st">"gray"</span>,</span>
-<span id="cb2-92"><a href="#cb2-92" aria-hidden="true" tabindex="-1"></a>      <span class="at">steps =</span> <span class="fu">list</span>(</span>
-<span id="cb2-93"><a href="#cb2-93" aria-hidden="true" tabindex="-1"></a>        <span class="fu">list</span>(<span class="at">range =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">4</span>), <span class="at">color =</span> <span class="st">"#90EE90"</span>),</span>
-<span id="cb2-94"><a href="#cb2-94" aria-hidden="true" tabindex="-1"></a>        <span class="fu">list</span>(<span class="at">range =</span> <span class="fu">c</span>(<span class="dv">4</span>, <span class="dv">8</span>), <span class="at">color =</span> <span class="st">"#FFD700"</span>),</span>
-<span id="cb2-95"><a href="#cb2-95" aria-hidden="true" tabindex="-1"></a>        <span class="fu">list</span>(<span class="at">range =</span> <span class="fu">c</span>(<span class="dv">8</span>, <span class="dv">12</span>), <span class="at">color =</span> <span class="st">"#FF6B6B"</span>),</span>
-<span id="cb2-96"><a href="#cb2-96" aria-hidden="true" tabindex="-1"></a>        <span class="fu">list</span>(<span class="at">range =</span> <span class="fu">c</span>(<span class="dv">12</span>, <span class="dv">16</span>), <span class="at">color =</span> <span class="st">"#9370DB"</span>)</span>
-<span id="cb2-97"><a href="#cb2-97" aria-hidden="true" tabindex="-1"></a>      ),</span>
-<span id="cb2-98"><a href="#cb2-98" aria-hidden="true" tabindex="-1"></a>      <span class="at">threshold =</span> <span class="fu">list</span>(</span>
-<span id="cb2-99"><a href="#cb2-99" aria-hidden="true" tabindex="-1"></a>        <span class="at">line =</span> <span class="fu">list</span>(<span class="at">color =</span> <span class="st">"red"</span>, <span class="at">width =</span> <span class="dv">3</span>),</span>
-<span id="cb2-100"><a href="#cb2-100" aria-hidden="true" tabindex="-1"></a>        <span class="at">thickness =</span> <span class="fl">0.75</span>,</span>
-<span id="cb2-101"><a href="#cb2-101" aria-hidden="true" tabindex="-1"></a>        <span class="at">value =</span> pi<span class="sc">$</span>meter_position</span>
-<span id="cb2-102"><a href="#cb2-102" aria-hidden="true" tabindex="-1"></a>      )</span>
-<span id="cb2-103"><a href="#cb2-103" aria-hidden="true" tabindex="-1"></a>    )</span>
-<span id="cb2-104"><a href="#cb2-104" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span></span>
-<span id="cb2-105"><a href="#cb2-105" aria-hidden="true" tabindex="-1"></a>    <span class="fu">layout</span>(</span>
-<span id="cb2-106"><a href="#cb2-106" aria-hidden="true" tabindex="-1"></a>      <span class="at">margin =</span> <span class="fu">list</span>(<span class="at">l =</span> <span class="dv">10</span>, <span class="at">r =</span> <span class="dv">10</span>, <span class="at">t =</span> <span class="dv">60</span>, <span class="at">b =</span> <span class="dv">10</span>),</span>
-<span id="cb2-107"><a href="#cb2-107" aria-hidden="true" tabindex="-1"></a>      <span class="at">height =</span> <span class="dv">250</span></span>
-<span id="cb2-108"><a href="#cb2-108" aria-hidden="true" tabindex="-1"></a>    )</span>
-<span id="cb2-109"><a href="#cb2-109" aria-hidden="true" tabindex="-1"></a>}</span>
-<span id="cb2-110"><a href="#cb2-110" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-111"><a href="#cb2-111" aria-hidden="true" tabindex="-1"></a><span class="co"># Arrange in grid</span></span>
-<span id="cb2-112"><a href="#cb2-112" aria-hidden="true" tabindex="-1"></a><span class="fu">subplot</span>(plots_list, <span class="at">nrows =</span> <span class="fu">ceiling</span>(<span class="fu">nrow</span>(cohort_results) <span class="sc">/</span> <span class="dv">2</span>), </span>
-<span id="cb2-113"><a href="#cb2-113" aria-hidden="true" tabindex="-1"></a>        <span class="at">margin =</span> <span class="fl">0.05</span>, <span class="at">shareX =</span> <span class="cn">FALSE</span>, <span class="at">shareY =</span> <span class="cn">FALSE</span>)</span>
-<span id="cb2-114"><a href="#cb2-114" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb2-115"><a href="#cb2-115" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-116"><a href="#cb2-116" aria-hidden="true" tabindex="-1"></a>---</span>
-<span id="cb2-117"><a href="#cb2-117" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-118"><a href="#cb2-118" aria-hidden="true" tabindex="-1"></a><span class="fu">## Detailed PI Comparison</span></span>
-<span id="cb2-119"><a href="#cb2-119" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-120"><a href="#cb2-120" aria-hidden="true" tabindex="-1"></a><span class="in">```{r comparison-table}</span></span>
-<span id="cb2-121"><a href="#cb2-121" aria-hidden="true" tabindex="-1"></a><span class="co">#| echo: false</span></span>
-<span id="cb2-122"><a href="#cb2-122" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-123"><a href="#cb2-123" aria-hidden="true" tabindex="-1"></a><span class="co"># Create comprehensive comparison table</span></span>
-<span id="cb2-124"><a href="#cb2-124" aria-hidden="true" tabindex="-1"></a>comparison_data <span class="ot">&lt;-</span> cohort_results <span class="sc">%&gt;%</span></span>
-<span id="cb2-125"><a href="#cb2-125" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(</span>
-<span id="cb2-126"><a href="#cb2-126" aria-hidden="true" tabindex="-1"></a>    pi_name,</span>
-<span id="cb2-127"><a href="#cb2-127" aria-hidden="true" tabindex="-1"></a>    meter_position,</span>
-<span id="cb2-128"><a href="#cb2-128" aria-hidden="true" tabindex="-1"></a>    status_zone,</span>
-<span id="cb2-129"><a href="#cb2-129" aria-hidden="true" tabindex="-1"></a>    completed_getting_started,</span>
-<span id="cb2-130"><a href="#cb2-130" aria-hidden="true" tabindex="-1"></a>    has_home_program,</span>
-<span id="cb2-131"><a href="#cb2-131" aria-hidden="true" tabindex="-1"></a>    met_with_po,</span>
-<span id="cb2-132"><a href="#cb2-132" aria-hidden="true" tabindex="-1"></a>    project_overview_complete,</span>
-<span id="cb2-133"><a href="#cb2-133" aria-hidden="true" tabindex="-1"></a>    edu_plan_score,</span>
-<span id="cb2-134"><a href="#cb2-134" aria-hidden="true" tabindex="-1"></a>    bi_plan_score,</span>
-<span id="cb2-135"><a href="#cb2-135" aria-hidden="true" tabindex="-1"></a>    workshops_missed,</span>
-<span id="cb2-136"><a href="#cb2-136" aria-hidden="true" tabindex="-1"></a>    deadlines_missed,</span>
-<span id="cb2-137"><a href="#cb2-137" aria-hidden="true" tabindex="-1"></a>    meetings_missed</span>
-<span id="cb2-138"><a href="#cb2-138" aria-hidden="true" tabindex="-1"></a>  )</span>
-<span id="cb2-139"><a href="#cb2-139" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-140"><a href="#cb2-140" aria-hidden="true" tabindex="-1"></a><span class="fu">datatable</span>(comparison_data,</span>
-<span id="cb2-141"><a href="#cb2-141" aria-hidden="true" tabindex="-1"></a>          <span class="at">colnames =</span> <span class="fu">c</span>(</span>
-<span id="cb2-142"><a href="#cb2-142" aria-hidden="true" tabindex="-1"></a>            <span class="st">"PI Name"</span>,</span>
-<span id="cb2-143"><a href="#cb2-143" aria-hidden="true" tabindex="-1"></a>            <span class="st">"Position"</span>,</span>
-<span id="cb2-144"><a href="#cb2-144" aria-hidden="true" tabindex="-1"></a>            <span class="st">"Zone"</span>,</span>
-<span id="cb2-145"><a href="#cb2-145" aria-hidden="true" tabindex="-1"></a>            <span class="st">"Getting Started"</span>,</span>
-<span id="cb2-146"><a href="#cb2-146" aria-hidden="true" tabindex="-1"></a>            <span class="st">"Home Program"</span>,</span>
-<span id="cb2-147"><a href="#cb2-147" aria-hidden="true" tabindex="-1"></a>            <span class="st">"Met PO"</span>,</span>
-<span id="cb2-148"><a href="#cb2-148" aria-hidden="true" tabindex="-1"></a>            <span class="st">"Project Overview"</span>,</span>
-<span id="cb2-149"><a href="#cb2-149" aria-hidden="true" tabindex="-1"></a>            <span class="st">"Edu Plan %"</span>,</span>
-<span id="cb2-150"><a href="#cb2-150" aria-hidden="true" tabindex="-1"></a>            <span class="st">"BI Plan %"</span>,</span>
-<span id="cb2-151"><a href="#cb2-151" aria-hidden="true" tabindex="-1"></a>            <span class="st">"Workshops Missed"</span>,</span>
-<span id="cb2-152"><a href="#cb2-152" aria-hidden="true" tabindex="-1"></a>            <span class="st">"Deadlines Missed"</span>,</span>
-<span id="cb2-153"><a href="#cb2-153" aria-hidden="true" tabindex="-1"></a>            <span class="st">"Meetings Missed"</span></span>
-<span id="cb2-154"><a href="#cb2-154" aria-hidden="true" tabindex="-1"></a>          ),</span>
-<span id="cb2-155"><a href="#cb2-155" aria-hidden="true" tabindex="-1"></a>          <span class="at">options =</span> <span class="fu">list</span>(</span>
-<span id="cb2-156"><a href="#cb2-156" aria-hidden="true" tabindex="-1"></a>            <span class="at">pageLength =</span> <span class="dv">20</span>,</span>
-<span id="cb2-157"><a href="#cb2-157" aria-hidden="true" tabindex="-1"></a>            <span class="at">dom =</span> <span class="st">'Bfrtip'</span>,</span>
-<span id="cb2-158"><a href="#cb2-158" aria-hidden="true" tabindex="-1"></a>            <span class="at">scrollX =</span> <span class="cn">TRUE</span>,</span>
-<span id="cb2-159"><a href="#cb2-159" aria-hidden="true" tabindex="-1"></a>            <span class="at">columnDefs =</span> <span class="fu">list</span>(</span>
-<span id="cb2-160"><a href="#cb2-160" aria-hidden="true" tabindex="-1"></a>              <span class="fu">list</span>(<span class="at">className =</span> <span class="st">'dt-center'</span>, <span class="at">targets =</span> <span class="dv">1</span><span class="sc">:</span><span class="dv">11</span>)</span>
-<span id="cb2-161"><a href="#cb2-161" aria-hidden="true" tabindex="-1"></a>            )</span>
-<span id="cb2-162"><a href="#cb2-162" aria-hidden="true" tabindex="-1"></a>          ),</span>
-<span id="cb2-163"><a href="#cb2-163" aria-hidden="true" tabindex="-1"></a>          <span class="at">rownames =</span> <span class="cn">FALSE</span>,</span>
-<span id="cb2-164"><a href="#cb2-164" aria-hidden="true" tabindex="-1"></a>          <span class="at">class =</span> <span class="st">'cell-border stripe compact'</span>) <span class="sc">%&gt;%</span></span>
-<span id="cb2-165"><a href="#cb2-165" aria-hidden="true" tabindex="-1"></a>  <span class="fu">formatStyle</span>(</span>
-<span id="cb2-166"><a href="#cb2-166" aria-hidden="true" tabindex="-1"></a>    <span class="st">'status_zone'</span>,</span>
-<span id="cb2-167"><a href="#cb2-167" aria-hidden="true" tabindex="-1"></a>    <span class="at">backgroundColor =</span> <span class="fu">styleEqual</span>(</span>
-<span id="cb2-168"><a href="#cb2-168" aria-hidden="true" tabindex="-1"></a>      <span class="fu">c</span>(<span class="st">'Green'</span>, <span class="st">'Yellow'</span>, <span class="st">'Red'</span>, <span class="st">'Purple'</span>),</span>
-<span id="cb2-169"><a href="#cb2-169" aria-hidden="true" tabindex="-1"></a>      <span class="fu">c</span>(<span class="st">'#90EE90'</span>, <span class="st">'#FFD700'</span>, <span class="st">'#FF6B6B'</span>, <span class="st">'#9370DB'</span>)</span>
-<span id="cb2-170"><a href="#cb2-170" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb2-171"><a href="#cb2-171" aria-hidden="true" tabindex="-1"></a>    <span class="at">fontWeight =</span> <span class="st">'bold'</span></span>
-<span id="cb2-172"><a href="#cb2-172" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span></span>
-<span id="cb2-173"><a href="#cb2-173" aria-hidden="true" tabindex="-1"></a>  <span class="fu">formatStyle</span>(</span>
-<span id="cb2-174"><a href="#cb2-174" aria-hidden="true" tabindex="-1"></a>    <span class="st">'meter_position'</span>,</span>
-<span id="cb2-175"><a href="#cb2-175" aria-hidden="true" tabindex="-1"></a>    <span class="at">backgroundColor =</span> <span class="fu">styleInterval</span>(</span>
-<span id="cb2-176"><a href="#cb2-176" aria-hidden="true" tabindex="-1"></a>      <span class="fu">c</span>(<span class="dv">4</span>, <span class="dv">8</span>, <span class="dv">12</span>),</span>
-<span id="cb2-177"><a href="#cb2-177" aria-hidden="true" tabindex="-1"></a>      <span class="fu">c</span>(<span class="st">'#90EE90'</span>, <span class="st">'#FFD700'</span>, <span class="st">'#FF6B6B'</span>, <span class="st">'#9370DB'</span>)</span>
-<span id="cb2-178"><a href="#cb2-178" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb2-179"><a href="#cb2-179" aria-hidden="true" tabindex="-1"></a>    <span class="at">fontWeight =</span> <span class="st">'bold'</span></span>
-<span id="cb2-180"><a href="#cb2-180" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span></span>
-<span id="cb2-181"><a href="#cb2-181" aria-hidden="true" tabindex="-1"></a>  <span class="fu">formatStyle</span>(</span>
-<span id="cb2-182"><a href="#cb2-182" aria-hidden="true" tabindex="-1"></a>    <span class="fu">c</span>(<span class="st">'completed_getting_started'</span>, <span class="st">'has_home_program'</span>, <span class="st">'met_with_po'</span>, <span class="st">'project_overview_complete'</span>),</span>
-<span id="cb2-183"><a href="#cb2-183" aria-hidden="true" tabindex="-1"></a>    <span class="at">color =</span> <span class="fu">styleEqual</span>(<span class="fu">c</span>(<span class="cn">TRUE</span>, <span class="cn">FALSE</span>), <span class="fu">c</span>(<span class="st">'green'</span>, <span class="st">'red'</span>)),</span>
-<span id="cb2-184"><a href="#cb2-184" aria-hidden="true" tabindex="-1"></a>    <span class="at">fontWeight =</span> <span class="st">'bold'</span></span>
-<span id="cb2-185"><a href="#cb2-185" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span></span>
-<span id="cb2-186"><a href="#cb2-186" aria-hidden="true" tabindex="-1"></a>  <span class="fu">formatStyle</span>(</span>
-<span id="cb2-187"><a href="#cb2-187" aria-hidden="true" tabindex="-1"></a>    <span class="st">'edu_plan_score'</span>,</span>
-<span id="cb2-188"><a href="#cb2-188" aria-hidden="true" tabindex="-1"></a>    <span class="at">backgroundColor =</span> <span class="fu">styleInterval</span>(</span>
-<span id="cb2-189"><a href="#cb2-189" aria-hidden="true" tabindex="-1"></a>      <span class="fu">c</span>(<span class="dv">50</span>, <span class="dv">75</span>),</span>
-<span id="cb2-190"><a href="#cb2-190" aria-hidden="true" tabindex="-1"></a>      <span class="fu">c</span>(<span class="st">'#ffcccc'</span>, <span class="st">'#fff3cd'</span>, <span class="st">'#d4edda'</span>)</span>
-<span id="cb2-191"><a href="#cb2-191" aria-hidden="true" tabindex="-1"></a>    )</span>
-<span id="cb2-192"><a href="#cb2-192" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span></span>
-<span id="cb2-193"><a href="#cb2-193" aria-hidden="true" tabindex="-1"></a>  <span class="fu">formatStyle</span>(</span>
-<span id="cb2-194"><a href="#cb2-194" aria-hidden="true" tabindex="-1"></a>    <span class="st">'bi_plan_score'</span>,</span>
-<span id="cb2-195"><a href="#cb2-195" aria-hidden="true" tabindex="-1"></a>    <span class="at">backgroundColor =</span> <span class="fu">styleInterval</span>(</span>
-<span id="cb2-196"><a href="#cb2-196" aria-hidden="true" tabindex="-1"></a>      <span class="fu">c</span>(<span class="dv">50</span>, <span class="dv">75</span>),</span>
-<span id="cb2-197"><a href="#cb2-197" aria-hidden="true" tabindex="-1"></a>      <span class="fu">c</span>(<span class="st">'#ffcccc'</span>, <span class="st">'#fff3cd'</span>, <span class="st">'#d4edda'</span>)</span>
-<span id="cb2-198"><a href="#cb2-198" aria-hidden="true" tabindex="-1"></a>    )</span>
-<span id="cb2-199"><a href="#cb2-199" aria-hidden="true" tabindex="-1"></a>  )</span>
-<span id="cb2-200"><a href="#cb2-200" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb2-201"><a href="#cb2-201" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-202"><a href="#cb2-202" aria-hidden="true" tabindex="-1"></a>---</span>
-<span id="cb2-203"><a href="#cb2-203" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-204"><a href="#cb2-204" aria-hidden="true" tabindex="-1"></a><span class="fu">## Zone Distribution</span></span>
-<span id="cb2-205"><a href="#cb2-205" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-206"><a href="#cb2-206" aria-hidden="true" tabindex="-1"></a><span class="in">```{r zone-distribution}</span></span>
-<span id="cb2-207"><a href="#cb2-207" aria-hidden="true" tabindex="-1"></a><span class="co">#| echo: false</span></span>
-<span id="cb2-208"><a href="#cb2-208" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 8</span></span>
-<span id="cb2-209"><a href="#cb2-209" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 4</span></span>
-<span id="cb2-210"><a href="#cb2-210" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-211"><a href="#cb2-211" aria-hidden="true" tabindex="-1"></a>zone_counts <span class="ot">&lt;-</span> cohort_results <span class="sc">%&gt;%</span></span>
-<span id="cb2-212"><a href="#cb2-212" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(status_zone) <span class="sc">%&gt;%</span></span>
-<span id="cb2-213"><a href="#cb2-213" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">factor</span>(status_zone, <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">"Green"</span>, <span class="st">"Yellow"</span>, <span class="st">"Red"</span>, <span class="st">"Purple"</span>)))</span>
-<span id="cb2-214"><a href="#cb2-214" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-215"><a href="#cb2-215" aria-hidden="true" tabindex="-1"></a>color_map <span class="ot">&lt;-</span> <span class="fu">c</span>(</span>
-<span id="cb2-216"><a href="#cb2-216" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Green"</span> <span class="ot">=</span> <span class="st">"#90EE90"</span>,</span>
-<span id="cb2-217"><a href="#cb2-217" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Yellow"</span> <span class="ot">=</span> <span class="st">"#FFD700"</span>,</span>
-<span id="cb2-218"><a href="#cb2-218" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Red"</span> <span class="ot">=</span> <span class="st">"#FF6B6B"</span>,</span>
-<span id="cb2-219"><a href="#cb2-219" aria-hidden="true" tabindex="-1"></a>  <span class="st">"Purple"</span> <span class="ot">=</span> <span class="st">"#9370DB"</span></span>
-<span id="cb2-220"><a href="#cb2-220" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb2-221"><a href="#cb2-221" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-222"><a href="#cb2-222" aria-hidden="true" tabindex="-1"></a><span class="fu">plot_ly</span>(zone_counts,</span>
-<span id="cb2-223"><a href="#cb2-223" aria-hidden="true" tabindex="-1"></a>        <span class="at">x =</span> <span class="sc">~</span>status_zone,</span>
-<span id="cb2-224"><a href="#cb2-224" aria-hidden="true" tabindex="-1"></a>        <span class="at">y =</span> <span class="sc">~</span>n,</span>
-<span id="cb2-225"><a href="#cb2-225" aria-hidden="true" tabindex="-1"></a>        <span class="at">type =</span> <span class="st">"bar"</span>,</span>
-<span id="cb2-226"><a href="#cb2-226" aria-hidden="true" tabindex="-1"></a>        <span class="at">marker =</span> <span class="fu">list</span>(<span class="at">color =</span> color_map[zone_counts<span class="sc">$</span>status_zone]),</span>
-<span id="cb2-227"><a href="#cb2-227" aria-hidden="true" tabindex="-1"></a>        <span class="at">text =</span> <span class="sc">~</span>n,</span>
-<span id="cb2-228"><a href="#cb2-228" aria-hidden="true" tabindex="-1"></a>        <span class="at">textposition =</span> <span class="st">"outside"</span>,</span>
-<span id="cb2-229"><a href="#cb2-229" aria-hidden="true" tabindex="-1"></a>        <span class="at">hoverinfo =</span> <span class="st">"text"</span>,</span>
-<span id="cb2-230"><a href="#cb2-230" aria-hidden="true" tabindex="-1"></a>        <span class="at">hovertext =</span> <span class="sc">~</span><span class="fu">paste0</span>(status_zone, <span class="st">" Zone&lt;br&gt;"</span>, n, <span class="st">" PIs"</span>)) <span class="sc">%&gt;%</span></span>
-<span id="cb2-231"><a href="#cb2-231" aria-hidden="true" tabindex="-1"></a>  <span class="fu">layout</span>(</span>
-<span id="cb2-232"><a href="#cb2-232" aria-hidden="true" tabindex="-1"></a>    <span class="at">title =</span> <span class="st">"PIs by Status Zone"</span>,</span>
-<span id="cb2-233"><a href="#cb2-233" aria-hidden="true" tabindex="-1"></a>    <span class="at">xaxis =</span> <span class="fu">list</span>(</span>
-<span id="cb2-234"><a href="#cb2-234" aria-hidden="true" tabindex="-1"></a>      <span class="at">title =</span> <span class="st">"Status Zone"</span>,</span>
-<span id="cb2-235"><a href="#cb2-235" aria-hidden="true" tabindex="-1"></a>      <span class="at">categoryorder =</span> <span class="st">"array"</span>,</span>
-<span id="cb2-236"><a href="#cb2-236" aria-hidden="true" tabindex="-1"></a>      <span class="at">categoryarray =</span> <span class="fu">c</span>(<span class="st">"Green"</span>, <span class="st">"Yellow"</span>, <span class="st">"Red"</span>, <span class="st">"Purple"</span>)</span>
-<span id="cb2-237"><a href="#cb2-237" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb2-238"><a href="#cb2-238" aria-hidden="true" tabindex="-1"></a>    <span class="at">yaxis =</span> <span class="fu">list</span>(<span class="at">title =</span> <span class="st">"Number of PIs"</span>),</span>
-<span id="cb2-239"><a href="#cb2-239" aria-hidden="true" tabindex="-1"></a>    <span class="at">showlegend =</span> <span class="cn">FALSE</span></span>
-<span id="cb2-240"><a href="#cb2-240" aria-hidden="true" tabindex="-1"></a>  )</span>
-<span id="cb2-241"><a href="#cb2-241" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb2-242"><a href="#cb2-242" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-243"><a href="#cb2-243" aria-hidden="true" tabindex="-1"></a>---</span>
-<span id="cb2-244"><a href="#cb2-244" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-245"><a href="#cb2-245" aria-hidden="true" tabindex="-1"></a><span class="fu">## Critical Metrics Summary</span></span>
-<span id="cb2-246"><a href="#cb2-246" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-247"><a href="#cb2-247" aria-hidden="true" tabindex="-1"></a><span class="fu">### Program Officer Meetings</span></span>
-<span id="cb2-248"><a href="#cb2-248" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-249"><a href="#cb2-249" aria-hidden="true" tabindex="-1"></a><span class="in">```{r po-meetings}</span></span>
-<span id="cb2-250"><a href="#cb2-250" aria-hidden="true" tabindex="-1"></a><span class="co">#| echo: false</span></span>
-<span id="cb2-251"><a href="#cb2-251" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-252"><a href="#cb2-252" aria-hidden="true" tabindex="-1"></a>po_summary <span class="ot">&lt;-</span> cohort_results <span class="sc">%&gt;%</span></span>
-<span id="cb2-253"><a href="#cb2-253" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(met_with_po) <span class="sc">%&gt;%</span></span>
-<span id="cb2-254"><a href="#cb2-254" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">status =</span> <span class="fu">ifelse</span>(met_with_po, <span class="st">"Completed"</span>, <span class="st">"Not Completed"</span>))</span>
-<span id="cb2-255"><a href="#cb2-255" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-256"><a href="#cb2-256" aria-hidden="true" tabindex="-1"></a><span class="fu">kable</span>(po_summary <span class="sc">%&gt;%</span> <span class="fu">select</span>(status, n),</span>
-<span id="cb2-257"><a href="#cb2-257" aria-hidden="true" tabindex="-1"></a>      <span class="at">col.names =</span> <span class="fu">c</span>(<span class="st">"Status"</span>, <span class="st">"Number of PIs"</span>),</span>
-<span id="cb2-258"><a href="#cb2-258" aria-hidden="true" tabindex="-1"></a>      <span class="at">align =</span> <span class="fu">c</span>(<span class="st">"l"</span>, <span class="st">"c"</span>))</span>
-<span id="cb2-259"><a href="#cb2-259" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb2-260"><a href="#cb2-260" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-261"><a href="#cb2-261" aria-hidden="true" tabindex="-1"></a>::: {.callout-warning}</span>
-<span id="cb2-262"><a href="#cb2-262" aria-hidden="true" tabindex="-1"></a>**PIs who have not met with a Program Officer by March 27, 2026 will be moved to position 16 (purple zone) and considered for removal.**</span>
-<span id="cb2-263"><a href="#cb2-263" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb2-264"><a href="#cb2-264" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-265"><a href="#cb2-265" aria-hidden="true" tabindex="-1"></a>---</span>
-<span id="cb2-266"><a href="#cb2-266" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-267"><a href="#cb2-267" aria-hidden="true" tabindex="-1"></a><span class="fu">### Project Overview Completion</span></span>
-<span id="cb2-268"><a href="#cb2-268" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-269"><a href="#cb2-269" aria-hidden="true" tabindex="-1"></a><span class="in">```{r project-overview}</span></span>
-<span id="cb2-270"><a href="#cb2-270" aria-hidden="true" tabindex="-1"></a><span class="co">#| echo: false</span></span>
-<span id="cb2-271"><a href="#cb2-271" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-272"><a href="#cb2-272" aria-hidden="true" tabindex="-1"></a>po_summary <span class="ot">&lt;-</span> cohort_results <span class="sc">%&gt;%</span></span>
-<span id="cb2-273"><a href="#cb2-273" aria-hidden="true" tabindex="-1"></a>  <span class="fu">count</span>(project_overview_complete) <span class="sc">%&gt;%</span></span>
-<span id="cb2-274"><a href="#cb2-274" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">status =</span> <span class="fu">ifelse</span>(project_overview_complete, <span class="st">"Complete"</span>, <span class="st">"Incomplete"</span>))</span>
-<span id="cb2-275"><a href="#cb2-275" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-276"><a href="#cb2-276" aria-hidden="true" tabindex="-1"></a><span class="fu">kable</span>(po_summary <span class="sc">%&gt;%</span> <span class="fu">select</span>(status, n),</span>
-<span id="cb2-277"><a href="#cb2-277" aria-hidden="true" tabindex="-1"></a>      <span class="at">col.names =</span> <span class="fu">c</span>(<span class="st">"Status"</span>, <span class="st">"Number of PIs"</span>),</span>
-<span id="cb2-278"><a href="#cb2-278" aria-hidden="true" tabindex="-1"></a>      <span class="at">align =</span> <span class="fu">c</span>(<span class="st">"l"</span>, <span class="st">"c"</span>))</span>
-<span id="cb2-279"><a href="#cb2-279" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb2-280"><a href="#cb2-280" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-281"><a href="#cb2-281" aria-hidden="true" tabindex="-1"></a>---</span>
-<span id="cb2-282"><a href="#cb2-282" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-283"><a href="#cb2-283" aria-hidden="true" tabindex="-1"></a><span class="fu">### Rubric Score Distribution</span></span>
-<span id="cb2-284"><a href="#cb2-284" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-285"><a href="#cb2-285" aria-hidden="true" tabindex="-1"></a><span class="in">```{r rubric-scores}</span></span>
-<span id="cb2-286"><a href="#cb2-286" aria-hidden="true" tabindex="-1"></a><span class="co">#| echo: false</span></span>
-<span id="cb2-287"><a href="#cb2-287" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-width: 10</span></span>
-<span id="cb2-288"><a href="#cb2-288" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-height: 5</span></span>
-<span id="cb2-289"><a href="#cb2-289" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-290"><a href="#cb2-290" aria-hidden="true" tabindex="-1"></a><span class="co"># Education Plan scores</span></span>
-<span id="cb2-291"><a href="#cb2-291" aria-hidden="true" tabindex="-1"></a>edu_plot <span class="ot">&lt;-</span> <span class="fu">plot_ly</span>(cohort_results,</span>
-<span id="cb2-292"><a href="#cb2-292" aria-hidden="true" tabindex="-1"></a>                    <span class="at">x =</span> <span class="sc">~</span>pi_name,</span>
-<span id="cb2-293"><a href="#cb2-293" aria-hidden="true" tabindex="-1"></a>                    <span class="at">y =</span> <span class="sc">~</span>edu_plan_score,</span>
-<span id="cb2-294"><a href="#cb2-294" aria-hidden="true" tabindex="-1"></a>                    <span class="at">type =</span> <span class="st">"bar"</span>,</span>
-<span id="cb2-295"><a href="#cb2-295" aria-hidden="true" tabindex="-1"></a>                    <span class="at">name =</span> <span class="st">"Education Plan"</span>,</span>
-<span id="cb2-296"><a href="#cb2-296" aria-hidden="true" tabindex="-1"></a>                    <span class="at">marker =</span> <span class="fu">list</span>(</span>
-<span id="cb2-297"><a href="#cb2-297" aria-hidden="true" tabindex="-1"></a>                      <span class="at">color =</span> <span class="sc">~</span><span class="fu">ifelse</span>(edu_plan_score <span class="sc">&gt;=</span> <span class="dv">50</span>, <span class="st">"#90EE90"</span>, <span class="st">"#FF6B6B"</span>)</span>
-<span id="cb2-298"><a href="#cb2-298" aria-hidden="true" tabindex="-1"></a>                    ),</span>
-<span id="cb2-299"><a href="#cb2-299" aria-hidden="true" tabindex="-1"></a>                    <span class="at">hoverinfo =</span> <span class="st">"text"</span>,</span>
-<span id="cb2-300"><a href="#cb2-300" aria-hidden="true" tabindex="-1"></a>                    <span class="at">hovertext =</span> <span class="sc">~</span><span class="fu">paste0</span>(pi_name, <span class="st">"&lt;br&gt;Education Plan: "</span>, edu_plan_score, <span class="st">"%"</span>)) <span class="sc">%&gt;%</span></span>
-<span id="cb2-301"><a href="#cb2-301" aria-hidden="true" tabindex="-1"></a>  <span class="fu">add_trace</span>(</span>
-<span id="cb2-302"><a href="#cb2-302" aria-hidden="true" tabindex="-1"></a>    <span class="at">y =</span> <span class="sc">~</span>bi_plan_score,</span>
-<span id="cb2-303"><a href="#cb2-303" aria-hidden="true" tabindex="-1"></a>    <span class="at">name =</span> <span class="st">"BI Plan"</span>,</span>
-<span id="cb2-304"><a href="#cb2-304" aria-hidden="true" tabindex="-1"></a>    <span class="at">marker =</span> <span class="fu">list</span>(</span>
-<span id="cb2-305"><a href="#cb2-305" aria-hidden="true" tabindex="-1"></a>      <span class="at">color =</span> <span class="sc">~</span><span class="fu">ifelse</span>(bi_plan_score <span class="sc">&gt;=</span> <span class="dv">75</span>, <span class="st">"#90EE90"</span>, </span>
-<span id="cb2-306"><a href="#cb2-306" aria-hidden="true" tabindex="-1"></a>                     <span class="fu">ifelse</span>(bi_plan_score <span class="sc">&gt;=</span> <span class="dv">50</span>, <span class="st">"#FFD700"</span>, <span class="st">"#FF6B6B"</span>))</span>
-<span id="cb2-307"><a href="#cb2-307" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb2-308"><a href="#cb2-308" aria-hidden="true" tabindex="-1"></a>    <span class="at">hovertext =</span> <span class="sc">~</span><span class="fu">paste0</span>(pi_name, <span class="st">"&lt;br&gt;BI Plan: "</span>, bi_plan_score, <span class="st">"%"</span>)</span>
-<span id="cb2-309"><a href="#cb2-309" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span></span>
-<span id="cb2-310"><a href="#cb2-310" aria-hidden="true" tabindex="-1"></a>  <span class="fu">layout</span>(</span>
-<span id="cb2-311"><a href="#cb2-311" aria-hidden="true" tabindex="-1"></a>    <span class="at">title =</span> <span class="st">"Rubric Scores by PI"</span>,</span>
-<span id="cb2-312"><a href="#cb2-312" aria-hidden="true" tabindex="-1"></a>    <span class="at">xaxis =</span> <span class="fu">list</span>(<span class="at">title =</span> <span class="st">"PI Name"</span>),</span>
-<span id="cb2-313"><a href="#cb2-313" aria-hidden="true" tabindex="-1"></a>    <span class="at">yaxis =</span> <span class="fu">list</span>(<span class="at">title =</span> <span class="st">"Score (%)"</span>, <span class="at">range =</span> <span class="fu">c</span>(<span class="dv">0</span>, <span class="dv">100</span>)),</span>
-<span id="cb2-314"><a href="#cb2-314" aria-hidden="true" tabindex="-1"></a>    <span class="at">barmode =</span> <span class="st">"group"</span>,</span>
-<span id="cb2-315"><a href="#cb2-315" aria-hidden="true" tabindex="-1"></a>    <span class="at">hovermode =</span> <span class="st">"x unified"</span>,</span>
-<span id="cb2-316"><a href="#cb2-316" aria-hidden="true" tabindex="-1"></a>    <span class="at">shapes =</span> <span class="fu">list</span>(</span>
-<span id="cb2-317"><a href="#cb2-317" aria-hidden="true" tabindex="-1"></a>      <span class="co"># Education Plan threshold</span></span>
-<span id="cb2-318"><a href="#cb2-318" aria-hidden="true" tabindex="-1"></a>      <span class="fu">list</span>(</span>
-<span id="cb2-319"><a href="#cb2-319" aria-hidden="true" tabindex="-1"></a>        <span class="at">type =</span> <span class="st">"line"</span>,</span>
-<span id="cb2-320"><a href="#cb2-320" aria-hidden="true" tabindex="-1"></a>        <span class="at">x0 =</span> <span class="sc">-</span><span class="fl">0.5</span>, <span class="at">x1 =</span> <span class="fu">nrow</span>(cohort_results) <span class="sc">-</span> <span class="fl">0.5</span>,</span>
-<span id="cb2-321"><a href="#cb2-321" aria-hidden="true" tabindex="-1"></a>        <span class="at">y0 =</span> <span class="dv">50</span>, <span class="at">y1 =</span> <span class="dv">50</span>,</span>
-<span id="cb2-322"><a href="#cb2-322" aria-hidden="true" tabindex="-1"></a>        <span class="at">line =</span> <span class="fu">list</span>(<span class="at">color =</span> <span class="st">"red"</span>, <span class="at">dash =</span> <span class="st">"dash"</span>, <span class="at">width =</span> <span class="dv">2</span>)</span>
-<span id="cb2-323"><a href="#cb2-323" aria-hidden="true" tabindex="-1"></a>      ),</span>
-<span id="cb2-324"><a href="#cb2-324" aria-hidden="true" tabindex="-1"></a>      <span class="co"># BI Plan threshold</span></span>
-<span id="cb2-325"><a href="#cb2-325" aria-hidden="true" tabindex="-1"></a>      <span class="fu">list</span>(</span>
-<span id="cb2-326"><a href="#cb2-326" aria-hidden="true" tabindex="-1"></a>        <span class="at">type =</span> <span class="st">"line"</span>,</span>
-<span id="cb2-327"><a href="#cb2-327" aria-hidden="true" tabindex="-1"></a>        <span class="at">x0 =</span> <span class="sc">-</span><span class="fl">0.5</span>, <span class="at">x1 =</span> <span class="fu">nrow</span>(cohort_results) <span class="sc">-</span> <span class="fl">0.5</span>,</span>
-<span id="cb2-328"><a href="#cb2-328" aria-hidden="true" tabindex="-1"></a>        <span class="at">y0 =</span> <span class="dv">75</span>, <span class="at">y1 =</span> <span class="dv">75</span>,</span>
-<span id="cb2-329"><a href="#cb2-329" aria-hidden="true" tabindex="-1"></a>        <span class="at">line =</span> <span class="fu">list</span>(<span class="at">color =</span> <span class="st">"orange"</span>, <span class="at">dash =</span> <span class="st">"dash"</span>, <span class="at">width =</span> <span class="dv">2</span>)</span>
-<span id="cb2-330"><a href="#cb2-330" aria-hidden="true" tabindex="-1"></a>      )</span>
-<span id="cb2-331"><a href="#cb2-331" aria-hidden="true" tabindex="-1"></a>    ),</span>
-<span id="cb2-332"><a href="#cb2-332" aria-hidden="true" tabindex="-1"></a>    <span class="at">annotations =</span> <span class="fu">list</span>(</span>
-<span id="cb2-333"><a href="#cb2-333" aria-hidden="true" tabindex="-1"></a>      <span class="fu">list</span>(</span>
-<span id="cb2-334"><a href="#cb2-334" aria-hidden="true" tabindex="-1"></a>        <span class="at">x =</span> <span class="fu">nrow</span>(cohort_results) <span class="sc">-</span> <span class="dv">1</span>,</span>
-<span id="cb2-335"><a href="#cb2-335" aria-hidden="true" tabindex="-1"></a>        <span class="at">y =</span> <span class="dv">50</span>,</span>
-<span id="cb2-336"><a href="#cb2-336" aria-hidden="true" tabindex="-1"></a>        <span class="at">text =</span> <span class="st">"Edu Plan Threshold (50%)"</span>,</span>
-<span id="cb2-337"><a href="#cb2-337" aria-hidden="true" tabindex="-1"></a>        <span class="at">showarrow =</span> <span class="cn">FALSE</span>,</span>
-<span id="cb2-338"><a href="#cb2-338" aria-hidden="true" tabindex="-1"></a>        <span class="at">xanchor =</span> <span class="st">"left"</span>,</span>
-<span id="cb2-339"><a href="#cb2-339" aria-hidden="true" tabindex="-1"></a>        <span class="at">yanchor =</span> <span class="st">"bottom"</span></span>
-<span id="cb2-340"><a href="#cb2-340" aria-hidden="true" tabindex="-1"></a>      ),</span>
-<span id="cb2-341"><a href="#cb2-341" aria-hidden="true" tabindex="-1"></a>      <span class="fu">list</span>(</span>
-<span id="cb2-342"><a href="#cb2-342" aria-hidden="true" tabindex="-1"></a>        <span class="at">x =</span> <span class="fu">nrow</span>(cohort_results) <span class="sc">-</span> <span class="dv">1</span>,</span>
-<span id="cb2-343"><a href="#cb2-343" aria-hidden="true" tabindex="-1"></a>        <span class="at">y =</span> <span class="dv">75</span>,</span>
-<span id="cb2-344"><a href="#cb2-344" aria-hidden="true" tabindex="-1"></a>        <span class="at">text =</span> <span class="st">"BI Plan Threshold (75%)"</span>,</span>
-<span id="cb2-345"><a href="#cb2-345" aria-hidden="true" tabindex="-1"></a>        <span class="at">showarrow =</span> <span class="cn">FALSE</span>,</span>
-<span id="cb2-346"><a href="#cb2-346" aria-hidden="true" tabindex="-1"></a>        <span class="at">xanchor =</span> <span class="st">"left"</span>,</span>
-<span id="cb2-347"><a href="#cb2-347" aria-hidden="true" tabindex="-1"></a>        <span class="at">yanchor =</span> <span class="st">"bottom"</span></span>
-<span id="cb2-348"><a href="#cb2-348" aria-hidden="true" tabindex="-1"></a>      )</span>
-<span id="cb2-349"><a href="#cb2-349" aria-hidden="true" tabindex="-1"></a>    )</span>
-<span id="cb2-350"><a href="#cb2-350" aria-hidden="true" tabindex="-1"></a>  )</span>
-<span id="cb2-351"><a href="#cb2-351" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-352"><a href="#cb2-352" aria-hidden="true" tabindex="-1"></a>edu_plot</span>
-<span id="cb2-353"><a href="#cb2-353" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb2-354"><a href="#cb2-354" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-355"><a href="#cb2-355" aria-hidden="true" tabindex="-1"></a>---</span>
-<span id="cb2-356"><a href="#cb2-356" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-357"><a href="#cb2-357" aria-hidden="true" tabindex="-1"></a><span class="fu">## Engagement Metrics</span></span>
-<span id="cb2-358"><a href="#cb2-358" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-359"><a href="#cb2-359" aria-hidden="true" tabindex="-1"></a><span class="fu">### Average Metrics by Zone</span></span>
-<span id="cb2-360"><a href="#cb2-360" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-361"><a href="#cb2-361" aria-hidden="true" tabindex="-1"></a><span class="in">```{r engagement-by-zone}</span></span>
-<span id="cb2-362"><a href="#cb2-362" aria-hidden="true" tabindex="-1"></a><span class="co">#| echo: false</span></span>
-<span id="cb2-363"><a href="#cb2-363" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-364"><a href="#cb2-364" aria-hidden="true" tabindex="-1"></a>engagement_summary <span class="ot">&lt;-</span> cohort_results <span class="sc">%&gt;%</span></span>
-<span id="cb2-365"><a href="#cb2-365" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(status_zone) <span class="sc">%&gt;%</span></span>
-<span id="cb2-366"><a href="#cb2-366" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(</span>
-<span id="cb2-367"><a href="#cb2-367" aria-hidden="true" tabindex="-1"></a>    <span class="st">`</span><span class="at">Avg Workshops Missed</span><span class="st">`</span> <span class="ot">=</span> <span class="fu">mean</span>(workshops_missed, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
-<span id="cb2-368"><a href="#cb2-368" aria-hidden="true" tabindex="-1"></a>    <span class="st">`</span><span class="at">Avg Deadlines Missed</span><span class="st">`</span> <span class="ot">=</span> <span class="fu">mean</span>(deadlines_missed, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
-<span id="cb2-369"><a href="#cb2-369" aria-hidden="true" tabindex="-1"></a>    <span class="st">`</span><span class="at">Avg Meetings Missed</span><span class="st">`</span> <span class="ot">=</span> <span class="fu">mean</span>(meetings_missed, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
-<span id="cb2-370"><a href="#cb2-370" aria-hidden="true" tabindex="-1"></a>    <span class="st">`</span><span class="at">Avg Reschedules</span><span class="st">`</span> <span class="ot">=</span> <span class="fu">mean</span>(reschedules, <span class="at">na.rm =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb2-371"><a href="#cb2-371" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">%&gt;%</span></span>
-<span id="cb2-372"><a href="#cb2-372" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">factor</span>(status_zone, <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">"Green"</span>, <span class="st">"Yellow"</span>, <span class="st">"Red"</span>, <span class="st">"Purple"</span>)))</span>
-<span id="cb2-373"><a href="#cb2-373" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-374"><a href="#cb2-374" aria-hidden="true" tabindex="-1"></a><span class="fu">kable</span>(engagement_summary,</span>
-<span id="cb2-375"><a href="#cb2-375" aria-hidden="true" tabindex="-1"></a>      <span class="at">digits =</span> <span class="dv">1</span>,</span>
-<span id="cb2-376"><a href="#cb2-376" aria-hidden="true" tabindex="-1"></a>      <span class="at">col.names =</span> <span class="fu">c</span>(<span class="st">"Zone"</span>, <span class="st">"Workshops"</span>, <span class="st">"Deadlines"</span>, <span class="st">"Meetings"</span>, <span class="st">"Reschedules"</span>),</span>
-<span id="cb2-377"><a href="#cb2-377" aria-hidden="true" tabindex="-1"></a>      <span class="at">align =</span> <span class="fu">c</span>(<span class="st">"l"</span>, <span class="st">"c"</span>, <span class="st">"c"</span>, <span class="st">"c"</span>, <span class="st">"c"</span>))</span>
-<span id="cb2-378"><a href="#cb2-378" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb2-379"><a href="#cb2-379" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-380"><a href="#cb2-380" aria-hidden="true" tabindex="-1"></a>---</span>
-<span id="cb2-381"><a href="#cb2-381" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-382"><a href="#cb2-382" aria-hidden="true" tabindex="-1"></a><span class="fu">## PIs Requiring Immediate Attention</span></span>
-<span id="cb2-383"><a href="#cb2-383" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-384"><a href="#cb2-384" aria-hidden="true" tabindex="-1"></a>::: {.panel-tabset}</span>
-<span id="cb2-385"><a href="#cb2-385" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-386"><a href="#cb2-386" aria-hidden="true" tabindex="-1"></a><span class="fu">### Red Zone</span></span>
-<span id="cb2-387"><a href="#cb2-387" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-388"><a href="#cb2-388" aria-hidden="true" tabindex="-1"></a><span class="in">```{r red-zone}</span></span>
-<span id="cb2-389"><a href="#cb2-389" aria-hidden="true" tabindex="-1"></a><span class="co">#| echo: false</span></span>
-<span id="cb2-390"><a href="#cb2-390" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-391"><a href="#cb2-391" aria-hidden="true" tabindex="-1"></a>red_pis <span class="ot">&lt;-</span> cohort_results <span class="sc">%&gt;%</span></span>
-<span id="cb2-392"><a href="#cb2-392" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(status_zone <span class="sc">==</span> <span class="st">"Red"</span>) <span class="sc">%&gt;%</span></span>
-<span id="cb2-393"><a href="#cb2-393" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(pi_name, meter_position, meter_weight)</span>
-<span id="cb2-394"><a href="#cb2-394" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-395"><a href="#cb2-395" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (<span class="fu">nrow</span>(red_pis) <span class="sc">&gt;</span> <span class="dv">0</span>) {</span>
-<span id="cb2-396"><a href="#cb2-396" aria-hidden="true" tabindex="-1"></a>  <span class="fu">kable</span>(red_pis,</span>
-<span id="cb2-397"><a href="#cb2-397" aria-hidden="true" tabindex="-1"></a>        <span class="at">col.names =</span> <span class="fu">c</span>(<span class="st">"PI Name"</span>, <span class="st">"Meter Position"</span>, <span class="st">"Total Weight"</span>),</span>
-<span id="cb2-398"><a href="#cb2-398" aria-hidden="true" tabindex="-1"></a>        <span class="at">align =</span> <span class="fu">c</span>(<span class="st">"l"</span>, <span class="st">"c"</span>, <span class="st">"c"</span>))</span>
-<span id="cb2-399"><a href="#cb2-399" aria-hidden="true" tabindex="-1"></a>} <span class="cf">else</span> {</span>
-<span id="cb2-400"><a href="#cb2-400" aria-hidden="true" tabindex="-1"></a>  <span class="fu">cat</span>(<span class="st">"No PIs currently in the Red zone."</span>)</span>
-<span id="cb2-401"><a href="#cb2-401" aria-hidden="true" tabindex="-1"></a>}</span>
-<span id="cb2-402"><a href="#cb2-402" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb2-403"><a href="#cb2-403" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-404"><a href="#cb2-404" aria-hidden="true" tabindex="-1"></a><span class="fu">### Purple Zone</span></span>
-<span id="cb2-405"><a href="#cb2-405" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-406"><a href="#cb2-406" aria-hidden="true" tabindex="-1"></a><span class="in">```{r purple-zone}</span></span>
-<span id="cb2-407"><a href="#cb2-407" aria-hidden="true" tabindex="-1"></a><span class="co">#| echo: false</span></span>
-<span id="cb2-408"><a href="#cb2-408" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-409"><a href="#cb2-409" aria-hidden="true" tabindex="-1"></a>purple_pis <span class="ot">&lt;-</span> cohort_results <span class="sc">%&gt;%</span></span>
-<span id="cb2-410"><a href="#cb2-410" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(status_zone <span class="sc">==</span> <span class="st">"Purple"</span>) <span class="sc">%&gt;%</span></span>
-<span id="cb2-411"><a href="#cb2-411" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(pi_name, meter_position, meter_weight)</span>
-<span id="cb2-412"><a href="#cb2-412" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-413"><a href="#cb2-413" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (<span class="fu">nrow</span>(purple_pis) <span class="sc">&gt;</span> <span class="dv">0</span>) {</span>
-<span id="cb2-414"><a href="#cb2-414" aria-hidden="true" tabindex="-1"></a>  <span class="fu">kable</span>(purple_pis,</span>
-<span id="cb2-415"><a href="#cb2-415" aria-hidden="true" tabindex="-1"></a>        <span class="at">col.names =</span> <span class="fu">c</span>(<span class="st">"PI Name"</span>, <span class="st">"Meter Position"</span>, <span class="st">"Total Weight"</span>),</span>
-<span id="cb2-416"><a href="#cb2-416" aria-hidden="true" tabindex="-1"></a>        <span class="at">align =</span> <span class="fu">c</span>(<span class="st">"l"</span>, <span class="st">"c"</span>, <span class="st">"c"</span>))</span>
-<span id="cb2-417"><a href="#cb2-417" aria-hidden="true" tabindex="-1"></a>  </span>
-<span id="cb2-418"><a href="#cb2-418" aria-hidden="true" tabindex="-1"></a>  <span class="fu">cat</span>(<span class="st">"</span><span class="sc">\n\n</span><span class="st">**These PIs are at critical risk and require immediate intervention.**"</span>)</span>
-<span id="cb2-419"><a href="#cb2-419" aria-hidden="true" tabindex="-1"></a>} <span class="cf">else</span> {</span>
-<span id="cb2-420"><a href="#cb2-420" aria-hidden="true" tabindex="-1"></a>  <span class="fu">cat</span>(<span class="st">"No PIs currently in the Purple zone."</span>)</span>
-<span id="cb2-421"><a href="#cb2-421" aria-hidden="true" tabindex="-1"></a>}</span>
-<span id="cb2-422"><a href="#cb2-422" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb2-423"><a href="#cb2-423" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-424"><a href="#cb2-424" aria-hidden="true" tabindex="-1"></a><span class="fu">### Yellow Zone</span></span>
-<span id="cb2-425"><a href="#cb2-425" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-426"><a href="#cb2-426" aria-hidden="true" tabindex="-1"></a><span class="in">```{r yellow-zone}</span></span>
-<span id="cb2-427"><a href="#cb2-427" aria-hidden="true" tabindex="-1"></a><span class="co">#| echo: false</span></span>
-<span id="cb2-428"><a href="#cb2-428" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-429"><a href="#cb2-429" aria-hidden="true" tabindex="-1"></a>yellow_pis <span class="ot">&lt;-</span> cohort_results <span class="sc">%&gt;%</span></span>
-<span id="cb2-430"><a href="#cb2-430" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(status_zone <span class="sc">==</span> <span class="st">"Yellow"</span>) <span class="sc">%&gt;%</span></span>
-<span id="cb2-431"><a href="#cb2-431" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(pi_name, meter_position, meter_weight)</span>
-<span id="cb2-432"><a href="#cb2-432" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-433"><a href="#cb2-433" aria-hidden="true" tabindex="-1"></a><span class="cf">if</span> (<span class="fu">nrow</span>(yellow_pis) <span class="sc">&gt;</span> <span class="dv">0</span>) {</span>
-<span id="cb2-434"><a href="#cb2-434" aria-hidden="true" tabindex="-1"></a>  <span class="fu">kable</span>(yellow_pis,</span>
-<span id="cb2-435"><a href="#cb2-435" aria-hidden="true" tabindex="-1"></a>        <span class="at">col.names =</span> <span class="fu">c</span>(<span class="st">"PI Name"</span>, <span class="st">"Meter Position"</span>, <span class="st">"Total Weight"</span>),</span>
-<span id="cb2-436"><a href="#cb2-436" aria-hidden="true" tabindex="-1"></a>        <span class="at">align =</span> <span class="fu">c</span>(<span class="st">"l"</span>, <span class="st">"c"</span>, <span class="st">"c"</span>))</span>
-<span id="cb2-437"><a href="#cb2-437" aria-hidden="true" tabindex="-1"></a>} <span class="cf">else</span> {</span>
-<span id="cb2-438"><a href="#cb2-438" aria-hidden="true" tabindex="-1"></a>  <span class="fu">cat</span>(<span class="st">"No PIs currently in the Yellow zone."</span>)</span>
-<span id="cb2-439"><a href="#cb2-439" aria-hidden="true" tabindex="-1"></a>}</span>
-<span id="cb2-440"><a href="#cb2-440" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb2-441"><a href="#cb2-441" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-442"><a href="#cb2-442" aria-hidden="true" tabindex="-1"></a>:::</span>
-<span id="cb2-443"><a href="#cb2-443" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-444"><a href="#cb2-444" aria-hidden="true" tabindex="-1"></a>---</span>
-<span id="cb2-445"><a href="#cb2-445" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-446"><a href="#cb2-446" aria-hidden="true" tabindex="-1"></a><span class="fu">## Action Items</span></span>
-<span id="cb2-447"><a href="#cb2-447" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-448"><a href="#cb2-448" aria-hidden="true" tabindex="-1"></a><span class="fu">### For RFD Partners</span></span>
-<span id="cb2-449"><a href="#cb2-449" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-450"><a href="#cb2-450" aria-hidden="true" tabindex="-1"></a>Based on the current cohort status:</span>
-<span id="cb2-451"><a href="#cb2-451" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-452"><a href="#cb2-452" aria-hidden="true" tabindex="-1"></a><span class="ss">1. </span>**Immediate Priority:** Schedule meetings with all PIs in Red or Purple zones</span>
-<span id="cb2-453"><a href="#cb2-453" aria-hidden="true" tabindex="-1"></a><span class="ss">2. </span>**Monitor Closely:** Check in with Yellow zone PIs before next deadline</span>
-<span id="cb2-454"><a href="#cb2-454" aria-hidden="true" tabindex="-1"></a><span class="ss">3. </span>**Critical Deadline:** Ensure all PIs have Program Officer meetings scheduled before Mar 27</span>
-<span id="cb2-455"><a href="#cb2-455" aria-hidden="true" tabindex="-1"></a><span class="ss">4. </span>**Rubric Focus:** Work with PIs scoring below 50% on Education Plans and below 75% on BI Plans</span>
-<span id="cb2-456"><a href="#cb2-456" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-457"><a href="#cb2-457" aria-hidden="true" tabindex="-1"></a><span class="fu">### Data Quality Check</span></span>
-<span id="cb2-458"><a href="#cb2-458" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-459"><a href="#cb2-459" aria-hidden="true" tabindex="-1"></a>Last updated: <span class="in">`r format(Sys.Date(), "%B %d, %Y")`</span></span>
-<span id="cb2-460"><a href="#cb2-460" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-461"><a href="#cb2-461" aria-hidden="true" tabindex="-1"></a>Ensure PI data is current by reviewing:</span>
-<span id="cb2-462"><a href="#cb2-462" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Recent workshop attendance</span>
-<span id="cb2-463"><a href="#cb2-463" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Deadline completion status  </span>
-<span id="cb2-464"><a href="#cb2-464" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Scheduled 1:1 meetings</span>
-<span id="cb2-465"><a href="#cb2-465" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Latest rubric scores from draft reviews</span>
-<span id="cb2-466"><a href="#cb2-466" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-467"><a href="#cb2-467" aria-hidden="true" tabindex="-1"></a>---</span>
-<span id="cb2-468"><a href="#cb2-468" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-469"><a href="#cb2-469" aria-hidden="true" tabindex="-1"></a>*For detailed analysis of individual PIs, use the [PI Detail](pi-detail.html) page.*</span></code><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></pre></div>
-</div></div></div></div></div>
+  </script>
 </div> <!-- /content -->
 
 
